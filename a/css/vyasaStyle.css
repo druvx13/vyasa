@@ -1,0 +1,1274 @@
+/* ================================================================
+   VYASA BRANDING - EARTHY HERITAGE PALETTE
+   ================================================================
+   ROLE               | HEX CODE   | DESCRIPTION
+   ------------------|------------|------------------------------
+   Primary Brand      | #894327    | Headings, Active Tabs, Bold UI
+   Primary Action     | #b2603b    | Buttons, Links, Main Callouts
+   Highlight/Accent  | #ba8075    | Placeholders, Hover accents
+   Soft Accent        | #e8c47c    | Item highlights, Selected states
+   Page Background    | #e7e5db    | Body background, Main canvas
+   UI Background      | #c6c4ab    | Inactive tabs, Dropdown headers
+   Borders/Muted      | #9c9b7e    | Textarea borders, Dividers
+   Deep Text/UI       | #5b5a42    | Main body text, Tooltips
+   ================================================================
+*/
+
+/* ==========================================================================
+   1. CORE VARIABLES & FONTS
+   ========================================================================== */
+
+:root {
+  --color-primary: #894327;
+  --color-action: #b2603b;
+  --color-highlight: #ba8075;
+  --color-accent: #e8c47c;
+  --color-bg-page: #e7e5db;
+  --color-bg-ui: #c6c4ab;
+  --color-border: #9c9b7e;
+  --color-text-deep: #5b5a42;
+
+  --roman-size: 20px;
+  --dev-size: 22px;
+}
+
+@font-face { 
+  src: url('../fonts/shobhika.eot') format('embedded-opentype'),
+       url('../fonts/shobhika.woff2') format('woff2'),
+       url('../fonts/shobhika.woff') format('woff'),
+       url('../fonts/shobhika.ttf') format('truetype'),
+       url('../fonts/shobhika.svg') format('svg');
+  src: url('../fonts/shobhika.otf') format('opentype');
+  
+  font-family: 'shobhika';
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'siddhanta';
+  src: url('../fonts/siddhanta.ttf') format('truetype'), 
+       url('../fonts/siddhanta.woff2') format('woff2'),
+       url('../fonts/siddhanta.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+A8E0-A8FF, U+200C-200D, U+0300-036F;
+}
+
+@font-face { 
+  src: url('../fonts/sanskrit_2003.eot') format('embedded-opentype'),
+       url('../fonts/sanskrit_2003.woff2') format('woff2'),
+       url('../fonts/sanskrit_2003.woff') format('woff'),
+       url('../fonts/sanskrit_2003.svg') format('svg');
+  src: url('../fonts/sanskrit_2003.ttf') format('truetype');
+   
+  font-family: 'sanskrit_2003';
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {  
+  src: url('../fonts/urw_palladio_itu.eot') format('embedded-opentype'),
+       url('../fonts/urw_palladio_itu.woff2') format('woff2'),
+       url('../fonts/urw_palladio_itu.woff') format('woff'),
+       url('../fonts/urw_palladio_itu.svg') format('svg');
+  src: url('../fonts/urw_palladio_itu.ttf') format('truetype');
+
+  font-family: 'urw_palladio_itu';
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+    src: url('../fonts/chandas.woff2') format('woff2'),
+         url('../fonts/chandas.woff') format('woff'),
+         url('../fonts/chandas.ttf') format('truetype'),
+         url('../fonts/chandas.svg') format('svg'),
+         url('../fonts/chandas.eot') format('embedded-opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-family: 'chandas';
+}
+
+
+/* ==========================================================================
+   2. GLOBAL BODY & MAIN CONTAINERS
+   ========================================================================== */
+
+body {
+    padding-top: 60px; 
+}
+
+#container {
+    width: 80%;  
+    margin: 40px auto;
+}
+
+@media screen and (max-width:780px) {
+    #container {
+        width:90%;
+        margin: 10px auto;
+    }
+}
+
+.BOX {
+  margin-top: 0px;
+  clear: both;
+}
+
+a:link, a:visited {
+     color: var(--color-action);
+     text-decoration: none;
+}
+
+a:hover, a:active { 
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   3. HEADER, BRANDING & NAVIGATION
+   ========================================================================== */
+
+.top-toolbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: var(--color-bg-page); 
+    border-bottom: 1px solid var(--color-bg-ui);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    width: 100%;
+    max-width: 900px; /* adjust to taste, or remove for full-width tabs */
+    gap: 0;
+}
+
+.nav-links a {
+    flex: 1 1 0;
+    justify-content: center;
+    text-decoration: none;
+    font-family: "urw_palladio_itu", serif;
+    font-size: 16px;
+    color: var(--color-text-deep);
+    display: inline-flex;
+    align-items: center;
+    height: 50px;
+    padding: 0 16px;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a span {
+    letter-spacing: 2px;
+    margin-right: -2px;
+}
+
+.nav-links a:hover {
+    opacity: 0.6;
+    text-decoration: none !important;
+}
+
+.nav-links a.active {
+    background-color: var(--color-primary);
+    color: var(--color-bg-page);
+}
+
+.nav-links a.active:hover {
+    opacity: 1;
+}
+
+.app-header {
+    width: 100%;
+    margin: 60px 0 40px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.app-header a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    text-decoration: none;
+    color: inherit;
+}
+
+.app-header a:hover {
+    text-decoration: none !important;
+}
+
+.app-header h1 {
+    margin: 0;
+    font-family: "urw_palladio_itu", serif;
+    font-weight: 400;
+    font-size: 80px;        
+    font-style: italic;
+    line-height: 0.9;       
+    color: var(--color-text-deep) !important;
+    letter-spacing: -2px;    
+}
+
+.tagline {
+    margin: 25px 0 0 0;      
+    font-family: "urw_palladio_itu", serif;
+    font-weight: 400;
+    font-size: 28px;         
+    letter-spacing: 4px;     
+    color: var(--color-text-deep);
+    opacity: 0.8;            
+}
+
+@media (max-width: 768px) {
+    .app-header h1 {
+        font-size: 60px;
+    }
+    .tagline {
+        font-size: 16px;
+        letter-spacing: 2px;
+    }
+}
+
+/* ==========================================================================
+   4. APP WORKSPACE, SIDEBAR & GENERAL LAYOUT CONTROLS
+   ========================================================================== */
+   
+.app-workspace {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.settings-sidebar {
+  flex: 0 0 234px;
+  width: 234px;
+  max-width: 234px;
+  min-width: 234px;	
+	
+  background-color: #fdfdfd;
+  border: 1px solid var(--color-border);
+  padding: 24px 20px;
+  margin-bottom: -10px;
+  box-sizing: border-box;
+  height: auto;
+  min-width: 280px;
+}
+
+.settings-sidebar h3 {
+  margin: 0;                    
+  font-family: "urw_palladio_itu", serif;
+  font-size: 18px;
+  color: var(--color-primary);
+  border-bottom: 1px solid var(--color-bg-ui);
+  padding-bottom: 10px;
+  letter-spacing: 1px;
+  line-height: 1;    
+  margin-bottom: 20px;         
+}
+
+.main-canvas {
+  flex: 1;
+  width: 100%;
+}
+
+.sidebar-control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;                   
+}
+
+/* Tablet & Mobile Layout Fallback */
+@media screen and (max-width: 900px) {
+  .app-workspace {
+    flex-direction: column;
+  }
+  .settings-sidebar {
+    flex: 1 1 auto;
+    width: 100%;
+    min-height: auto;
+  }
+}
+
+/* ==========================================================================
+   5. SETTINGS MODULES: DROPDOWNS & SLIDERS & TOGGLES
+   ========================================================================== */
+
+/* ------------------- Custom Select Dropdowns ------------------- */
+
+.settings-sidebar .custom-select {
+  float: none;
+  position: relative;
+  font-family: "urw_palladio_itu";
+  padding-right: 0px;
+  top: 0;
+  width: 100%;
+  margin-bottom: 0;            
+}
+
+.settings-sidebar .SelectFont {
+  float: none;
+  margin-bottom: 0;            
+  width: 100%;
+}
+
+.custom-select select {
+  display: none; 
+}
+
+
+.select-selected:hover {
+  background-color: var(--color-border);
+  color: white;
+  border-color: var(--color-border);
+}
+
+
+.select-selected {
+  font-family: "urw_palladio_itu", serif;
+  color: var(--color-text-deep); 
+  font-size: 20px;
+  padding: 0 24px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg-page); 
+  cursor: pointer;
+  user-select: none;
+  box-sizing: border-box;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* ARROW */
+.select-selected:after {
+  position: absolute;
+  content: "";
+  top: 50%;
+  transform: translateY(-25%);
+  right: 18px;
+  width: 0;
+  height: 0;
+  border: 6px solid transparent;
+  border-color: var(--color-text-deep) transparent transparent transparent;
+}
+
+.select-selected.select-arrow-active:after {
+  border-color: transparent transparent var(--color-text-deep) transparent;
+  transform: translateY(-75%);
+}
+
+.select-items {
+  position: absolute;
+  font-size: 20px;
+  background-color: var(--color-bg-ui);
+  color: var(--color-text-deep); 
+  font-family: "urw_palladio_itu";
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 99;
+  box-sizing: border-box;
+}
+
+.select-items div {
+  padding: 14px 24px;
+  border: 1px solid var(--color-border);
+  border-color: transparent var(--color-border) var(--color-border) var(--color-border);
+  cursor: pointer;
+  user-select: none;  
+  transition: 0.3s;
+  background-color: var(--color-bg-page); 
+  color: var(--color-text-deep);
+  box-sizing: border-box;
+}
+
+.select-hide {
+  display: none;
+}
+
+.select-items div:hover, .same-as-selected {
+  background-color: var(--color-accent); 
+  color: var(--color-primary);
+}
+
+/* ------------------- Font Size Range Sliders ------------------- */
+
+.settings-sidebar .sliders-vertical-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;                   
+  margin-top: 0;               
+  width: 100%;
+}
+
+.settings-sidebar .slider-control {
+  padding: 0 20px;             
+  background-color: var(--color-bg-page); 
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;     
+  width: 100%;
+  height: 52px;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.settings-sidebar .slider-control label {
+  font-size: 13px;
+  margin-bottom: 4px;          
+  display: flex;
+  justify-content: space-between;
+  line-height: 1.2;
+  color: var(--color-text-deep);
+}
+
+.slider-control label span {
+  font-weight: bold;
+  opacity: 0.8;
+}
+
+.settings-sidebar .slider-control input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  background: #9ba48b;
+  border-radius: 2px;
+  outline: none;
+  accent-color: #5d664f; 
+  margin: 0;                   
+}
+
+.sliders-row {
+  display: flex;
+  width: 100%;
+  margin-bottom: 0px; 
+}
+
+.slider-set {
+  display: flex;
+  gap: 10px;
+}
+
+/* ------------------- Table Mode Radio Toggles ------------------- */
+
+.mode-toggle-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.toggle-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    font-family: 'URW Palladio ITU', serif; 
+    font-size: 0.95rem;
+    background-color: var(--color-bg-ui);
+    color: var(--color-text-deep);
+    border: 2px solid var(--color-bg-ui);
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    user-select: none;
+}
+
+.toggle-label input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-label:hover {
+    background-color: var(--color-border); 
+    color: white; 
+    border-color: var(--color-border);
+}
+
+.toggle-label:has(input[type="radio"]:checked) {
+    background-color: var(--color-primary);
+    color: var(--color-bg-page);
+    border-color: var(--color-primary);
+}
+
+.mode-toggle-container .tooltip:first-child .tooltiptext::after {
+    left: auto;
+    right: 25px;
+    margin-left: 0;
+}
+
+.mode-toggle-container .tooltip:last-child .tooltiptext::after {
+    left: 25px;
+    margin-left: 0;
+}
+
+@media screen and (max-width: 600px) {
+    .mode-toggle-container .tooltiptext {
+        left: 0% !important;
+        right: auto !important;
+        transform: translateX(0%) !important; 
+        width: 260px;
+    }
+
+    .mode-toggle-container .tooltip:first-child .tooltiptext::after,
+    .mode-toggle-container .tooltip:last-child .tooltiptext::after {
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%) !important;
+        margin-left: 0 !important;
+    }
+}
+
+/* ==========================================================================
+   6. INTERACTIVE INTERFACE WORK AREA (TABS, INPUTS & FIELDS)
+   ========================================================================== */
+
+/* ------------------- Configuration Framework for Tabs ------------------- */
+
+.tabs-row { 
+    margin-top: 0px;
+    margin-bottom: 0px; 
+    display: flex; 
+    flex-direction: row; 
+    align-items: stretch; 
+    width: 100%; 
+}
+
+.tab { 
+    flex: 0 1 234px; 
+    width: 234px;    
+    box-sizing: border-box;
+}
+
+.tabs-row .tab:not(:first-child) {
+    margin-left: -1px; 
+}
+
+.tab:hover button { 
+    background-color: var(--color-border); 
+    color: white; 
+    border-color: var(--color-border);
+}
+
+.tab button {
+    background-color: var(--color-bg-ui);
+    width: 100%; 
+    height: 52px;
+    border: 1px solid var(--color-border);
+    outline: none;
+    cursor: pointer;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    font-family: "urw_palladio_itu";
+    font-size: 20px;
+    color: var(--color-text-deep);
+    box-sizing: border-box;
+}
+
+.tab button.active {
+    background-color: var(--color-primary);
+    color: var(--color-bg-page);
+    border-color: var(--color-primary);
+}
+
+.tabcontent { 
+    display: none; 
+    margin-top: 10px; 
+    margin-bottom: 10px; 
+}
+
+/* ------------------- Responsive Breakpoint ------------------- */
+
+@media screen and (max-width: 535px) {
+    .tabs-row {
+        flex-direction: column;
+    }
+
+    .tab {
+        flex: 1 1 auto;
+        max-width: 100%; 
+        width: 100%;
+    }
+
+    .tabs-row .tab:not(:first-child) {
+        margin-left: 0;
+        margin-top: -1px;
+    }
+
+    .tabs-row .tab:not(:first-child) button {
+        border-left: 1px solid var(--color-border);
+        border-top: 1px solid var(--color-border);
+    }
+    
+    .tab button.active {
+        border-color: var(--color-primary);
+    }
+}
+
+/* ------------------- Core Text Input & Output Elements ------------------- */
+
+textarea, #romin, #devin, #romout, #devout {
+    width: 100% !important;
+    min-width: 450px;
+    max-width: 100%;
+    height: 200px !important;
+    padding: 15px;
+    margin: 0 0 10px 0;
+    border: 1px solid var(--color-border);
+    background-color: #fcfaf5;
+    box-sizing: border-box;
+    white-space: pre-line;
+    line-height: 1.5;
+    color: black;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+@media (max-width: 900px) {
+  textarea, #romin, #devin, #romout, #devout {
+    min-height: auto !important;
+    width: 100% !important;
+    min-width: auto !important;
+    max-width: auto !important;
+  }
+}
+
+textarea {
+    resize: none !important;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+textarea:focus {   
+    border-color: var(--color-action) !important; 
+    outline: 0 none;
+}
+
+#romin, #romout { font-family: "urw_palladio_itu", "siddhanta", "shobhika", "chandas", "Gentium Plus", "Times New Roman", serif; font-size: var(--roman-size, 20px) !important; }
+#devin, #devout { font-family: "sanskrit_2003", "siddhanta", "shobhika", "chandas", "Noto Sans Devanagari", "Arial Unicode MS", sans-serif; font-size: var(--dev-size, 22px) !important; }
+
+/* ------------------- Form Placeholders ------------------- */
+
+::placeholder, .OutputPlaceholder {
+    font-family: "urw_palladio_itu";
+    font-size: 16px;
+    color: var(--color-highlight);
+}
+
+/* ------------------- Action Buttons ------------------- */
+
+.copy-button {
+    min-width: 200px;
+    margin: 0px;
+    padding: 7.5px 20px;
+    background-color: var(--color-bg-page);
+    color: var(--color-text-deep);
+    border: 1px solid var(--color-text-deep);
+    cursor: pointer;
+    font-family: "Georgia", serif;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.copy-button:hover { background-color: var(--color-text-deep); color: var(--color-bg-page); }
+.copy-button:active { transform: scale(0.98); }
+
+.output-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+@media (max-width: 900px) {
+    .output-actions .copy-button {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+/* ==========================================================================
+   7. PAGE MODULES & COMPONENT PATTERNS
+   ========================================================================== */
+
+/* ------------------- Tooltips ------------------- */
+
+.tooltip {
+  position: relative;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -60px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-family: "urw_palladio_itu";
+  font-size: 14px;
+  background-color: var(--color-text-deep); 
+  color: var(--color-bg-page); 
+}
+
+.tooltip .tooltiptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  font-family: "urw_palladio_itu";
+  border-color: var(--color-text-deep) transparent transparent transparent;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+  font-family: "urw_palladio_itu";
+}
+
+/* ------------------- Complex Data Tables (mapping.html) ------------------- */
+
+.table-container {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.mapping-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background-color: #fff;
+    font-family: "siddhanta", "Georgia";
+}
+
+.mapping-table th {
+    background-color: #f8f5f2;
+    color: var(--color-primary);
+    padding: 10px 8px; 
+    text-align: center;
+    border: 1px solid #eee;
+    font-size: 16px;
+    letter-spacing: 2px;
+    font-family: "siddhanta", "Georgia";
+}
+
+.mapping-table td {
+    padding: 6px 14px; 
+    border: 1px solid #f0f0f0;
+    text-align: center;
+    font-size: 20px; 
+    color: #5b5a42;
+    font-family: "siddhanta", "Georgia";
+    position: relative;
+}
+
+.mapping-table td:hover::after {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    z-index: 10;
+    pointer-events: none; 
+    background-color: var(--color-text-deep); 
+    color: var(--color-bg-page); 
+}
+
+.mapping-table td.dev {
+    font-family: "sanskrit_2003", "shobhika", "siddhanta";
+    font-size: 22px;
+    color: #000;
+    line-height: 1.2; 
+    vertical-align: middle;
+    padding: 4px 14px; 
+}
+
+.row-category td {
+    background-color: #fdfdfd;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #5b5a42;
+    text-align: left;
+    padding: 12px 25px; 
+    border-left: 5px solid var(--color-primary);
+    font-family: "siddhanta", "Georgia";
+}
+
+.mapping-table tbody tr:nth-child(even):not(.row-category) {
+    background-color: #fafafa;
+}
+
+.mapping-table tbody tr:not(.row-category):hover {
+    background-color: #fffcf9;
+}
+
+.mapping-table td {
+    cursor: pointer; 
+    transition: background-color 0.2s;
+}
+
+.mapping-table td:hover:not(.row-category) {
+    background-color: #f9f9f9; 
+}
+
+.mapping-table td.palad {
+    font-family: "urw_palladio_itu", serif;
+    font-size: 22px;
+}
+
+/* ------------------- Verse Sections & Epigraphs ------------------- */
+
+.verse-section p, 
+.about p,
+.translation {
+	text-wrap: balance;
+    line-height: 1.6;
+}
+
+.devanagari, .iast {
+    text-wrap: balance;
+}
+
+.about {
+    max-width: 800px;
+    padding: 10px 0;
+}
+
+.about p {
+    font-family: "urw_palladio_itu";
+    font-size: 15px;
+    color: var(--color-text-deep);
+    line-height: 1.6;
+}
+
+.verse-section {
+    padding: 30px 20px;
+    text-align: center;
+    margin: 30px 0 -80px 0;
+}
+
+.verse-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.verse-container h3 {
+    color: var(--color-action);
+    font-family: "urw_palladio_itu";
+    font-size: 24px;
+}
+
+.devanagari {
+    font-family: "sanskrit_2003";
+    font-size: 2.2rem;
+    color: black; 
+    margin: 10px 0;
+    line-height: 1.5;
+    font-weight: normal;
+}
+
+.iast {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #7f8c8d;
+    margin-bottom: 20px;
+    font-family: "urw_palladio_itu", "Georgia", serif;
+}
+
+.translation {
+    font-weight: 300;
+    font-family: "Georgia", serif;
+    font-size:  1.2rem;
+    color: var(--color-text-deep);
+    line-height: 1.6;
+}
+
+.source {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    color: #95a5a6;
+    font-family: "Georgia", serif;
+}
+
+/* ------------------- Sticky Footer Pattern ------------------- */
+
+.FOOTER {
+    margin-top: 80px;
+    width: 100%;
+    border-top: 1px solid #b3b3b3; 
+    padding-top: 25px;
+    clear: both;                  
+    display: block;
+    text-wrap: balance;
+    line-height: 1.8;
+}
+
+.FOOTER p {
+    margin: 0;
+    line-height: 1.6;
+    color: #555;                  
+    text-align: center;           
+}
+
+.FOOTER .tooltip {
+    display: inline-block; 
+    white-space: nowrap;
+}
+
+.FOOTER .tooltiptext {
+    visibility: hidden; 
+    position: absolute;
+    z-index: 1;
+    bottom: 130%;
+    left: 10%;
+    transform: translateX(-10%);
+    white-space: normal;
+    width: 220px;
+    max-width: 280px;
+    text-wrap: pretty;
+}
+
+.FOOTER .tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+
+/* ==========================================================================
+   8. RESPONSIVE SCREEN
+   ========================================================================== */
+
+@media screen and (max-width: 900px) {
+    .app-workspace {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .settings-sidebar {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .main-canvas {
+        width: 100%;
+    }
+}
+
+/* ==========================================================================
+   MOBILE TABLE RESPONSIVE OPTIMIZATIONS (HEADERS ONLY)
+   ========================================================================== */
+
+@media screen and (max-width: 768px) {
+    .table-container {
+        width: 100% !important;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; 
+        margin-top: 15px;
+    }
+
+    .mapping-table {
+        width: 95% !important;
+        margin: 0 auto;
+        table-layout: auto;      
+    }
+
+    .mapping-table th {
+        font-size: 13px !important;
+        padding: 8px 4px !important;
+        letter-spacing: 0.5px !important;
+        line-height: 1.3 !important;
+    }
+
+    .mapping-table td {
+        padding-left: 6px !important;
+        padding-right: 6px !important;
+    }
+
+    .row-category td {
+        padding: 8px 16px !important;
+        font-size: 12px !important;
+        letter-spacing: 1px !important;
+    }
+}
+
+/* ==========================================================================
+   9. KEYBOARD HELP PAGE (keyboard.html)
+   ========================================================================== */
+
+/* ------------------- Section headings ------------------- */
+
+.help-section {
+  margin-bottom: 48px;
+}
+
+.help-section h3 {
+  font-family: "urw_palladio_itu", serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--color-primary);
+  margin: 0 0 6px 0;
+  letter-spacing: 1px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--color-bg-ui);
+}
+
+.help-section h4 {
+  font-family: "urw_palladio_itu", serif;
+  font-weight: 400;
+  color: var(--color-action);
+  letter-spacing: 2px;
+  margin: 24px 0 10px 0;
+  font-size: 13px;
+}
+
+.help-section p {
+  font-size: 15px;
+  color: var(--color-text-deep);
+  max-width: 780px;
+  line-height: 1.75;
+  margin: 0 0 14px 0;
+}
+
+.help-section strong {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* ------------------- Key badge ------------------- */
+
+kbd {
+  display: inline-block;
+  padding: 2px 7px;
+  font-family: "Georgia", serif;
+  font-size: 13px;
+  background: #fdfcf8;
+  border: 1px solid var(--color-border);
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  color: var(--color-text-deep);
+  white-space: nowrap;
+  line-height: 1.5;
+}
+
+/* ------------------- Help tables (keyboard.html) ------------------- */
+/* Note: .table-container is shared with mapping.html (section 7 above).  */
+/* The keyboard page overrides margin-top via .help-section .table-container */
+
+.help-section .table-container {
+  margin-top: 12px;
+}
+
+.help-table {
+  border-collapse: collapse;
+  background-color: #fff;
+  font-family: "siddhanta", "urw_palladio_itu", "Georgia", serif;
+  min-width: 100%;
+}
+
+.help-table th {
+  background-color: #f8f5f2;
+  color: var(--color-primary);
+  padding: 10px 14px;
+  text-align: center;
+  border: 1px solid #eee;
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-family: "urw_palladio_itu", serif;
+  font-weight: 400;
+}
+
+.help-table td {
+  padding: 8px 16px;
+  border: 1px solid #f0f0f0;
+  text-align: center;
+  font-size: 20px;
+  color: var(--color-text-deep);
+  vertical-align: middle;
+}
+
+.help-table td.dev {
+  font-family: "sanskrit_2003", "siddhanta", serif;
+  font-size: 22px;
+  color: #000;
+  line-height: 1.3;
+}
+
+.help-table th.dev {
+  font-family: "sanskrit_2003", "siddhanta", serif;
+  font-size: 22px;
+  color: #000;
+  line-height: 1.3;
+  font-weight: normal;
+}
+
+.help-table td.desc.label {
+  text-align: center;
+  color: var(--color-action);
+}
+
+.help-table td.inp {
+  font-family: "urw_palladio_itu", "Palatino Linotype", serif;
+  font-size: 18px;
+  color: var(--color-action);
+  letter-spacing: 1px;
+}
+
+.help-table td.desc {
+  font-family: "urw_palladio_itu", serif;
+  font-size: 14px;
+  color: var(--color-text-deep);
+  text-align: left;
+  letter-spacing: 0.3px;
+}
+
+.help-table tbody tr:nth-child(even) { background-color: #fafaf8; }
+.help-table tbody tr:hover { background-color: #fffcf5; }
+
+.help-table .row-category td {
+  background-color: #fdfdfd;
+  font-family: "urw_palladio_itu", serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  color: var(--color-text-deep);
+  text-align: left;
+  padding: 12px 25px;
+  border-left: 5px solid var(--color-primary);
+}
+
+/* ------------------- Note callout ------------------- */
+
+.note {
+  background: #fdf9f0;
+  border-left: 4px solid var(--color-accent);
+  padding: 12px 18px;
+  font-size: 14px;
+  color: var(--color-text-deep);
+  margin: 16px 0 24px 0;
+  font-family: "urw_palladio_itu", serif;
+  line-height: 1.7;
+  max-width: 780px;
+}
+
+.note strong {
+  color: var(--color-primary);
+}
+
+/* ------------------- Keyboard intro spacing ------------------- */
+
+.keyboard-intro,
+.keyboard-intro.about {
+  margin: 10px auto 30px auto;
+  text-align: center;
+  max-width: 100%;
+  padding: 10px 0;
+}
+
+.keyboard-intro p,
+.keyboard-intro p.about {
+  max-width: 100%;
+  text-align: center;
+}
+
+.keyboard-intro h3 {
+  font-family: "urw_palladio_itu", serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--color-action);
+  letter-spacing: 1px;
+  text-align: center;
+  border-bottom: none;
+  margin: 20px 0 10px 0;
+  padding-bottom: 0;
+}
+
+/* ------------------- Keyboard section title (e.g. Reference Tables) ------------------- */
+
+.keyboard-section-title {
+  font-family: "urw_palladio_itu", serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--color-primary);
+  letter-spacing: 1px;
+  margin: 40px 0 20px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-bg-ui);
+}
+
+/* ------------------- Keyboard tab content spacing ------------------- */
+
+#DevKeyboard.tabcontent,
+#RomKeyboard.tabcontent {
+  margin-top: 4px;
+}
+
+/* ------------------- Placeholder tab content ------------------- */
+
+.placeholder {
+  padding: 40px 20px;
+  font-family: "urw_palladio_itu", serif;
+  font-size: 16px;
+  color: var(--color-highlight);
+  font-style: italic;
+  border: 1px dashed var(--color-border);
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ------------------- Table footnote ------------------- */
+
+.table-footnote {
+  font-size: 13px;
+  color: var(--color-highlight);
+  font-family: "urw_palladio_itu", serif;
+  margin-top: 6px;
+}
+
+/* ------------------- Tooltips inside help-table cells ------------------- */
+
+.help-table td.dev .tooltip {
+  cursor: default;
+}
+
+.help-table td.dev .tooltip .tooltiptext {
+  width: 180px;
+  margin-left: -90px;
+  font-size: 12px;
+}
+
+/* ------------------- Centred tabs variant (keyboard.html) ------------------- */
+
+.tabs-row-centered {
+  justify-content: center;
+}
+
+
+/* ------------------- Scrollable tables (keyboard.html) ------------------- */
+
+.help-section .table-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}

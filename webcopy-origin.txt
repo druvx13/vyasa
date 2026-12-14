@@ -1,0 +1,172 @@
+Uri: https://c.statcounter.com/3485543/0/dfba2080/1/
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\3485543\0\dfba2080\1\index.htm
+Content Type: image/gif
+
+Uri: https://cloud.umami.is/script.js
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\script.js
+Content Type: application/javascript
+
+Uri: https://vyasasanskrit.com/
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\index.htm
+Content Type: text/html
+
+Uri: https://vyasasanskrit.com/a/css/vyasaStyle.css
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\css\vyasaStyle.css
+Content Type: text/css
+
+Uri: https://vyasasanskrit.com/a/fonts/chandas.eot
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\chandas.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://vyasasanskrit.com/a/fonts/chandas.svg
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\chandas.svg
+Content Type: image/svg+xml
+
+Uri: https://vyasasanskrit.com/a/fonts/chandas.ttf
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\chandas.ttf
+Content Type: application/font-sfnt
+
+Uri: https://vyasasanskrit.com/a/fonts/chandas.woff
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\chandas.woff
+Content Type: application/font-woff
+
+Uri: https://vyasasanskrit.com/a/fonts/chandas.woff2
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\chandas.woff2
+Content Type: 
+
+Uri: https://vyasasanskrit.com/a/fonts/sanskrit_2003.eot
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\sanskrit_2003.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://vyasasanskrit.com/a/fonts/sanskrit_2003.svg
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\sanskrit_2003.svg
+Content Type: image/svg+xml
+
+Uri: https://vyasasanskrit.com/a/fonts/sanskrit_2003.ttf
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\sanskrit_2003.ttf
+Content Type: application/font-sfnt
+
+Uri: https://vyasasanskrit.com/a/fonts/sanskrit_2003.woff
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\sanskrit_2003.woff
+Content Type: application/font-woff
+
+Uri: https://vyasasanskrit.com/a/fonts/sanskrit_2003.woff2
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\sanskrit_2003.woff2
+Content Type: 
+
+Uri: https://vyasasanskrit.com/a/fonts/shobhika.eot
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\shobhika.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://vyasasanskrit.com/a/fonts/shobhika.otf
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\shobhika.otf
+Content Type: application/vnd.oasis.opendocument.formula-template
+
+Uri: https://vyasasanskrit.com/a/fonts/shobhika.svg
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\shobhika.svg
+Content Type: image/svg+xml
+
+Uri: https://vyasasanskrit.com/a/fonts/shobhika.ttf
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\shobhika.ttf
+Content Type: application/font-sfnt
+
+Uri: https://vyasasanskrit.com/a/fonts/shobhika.woff
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\shobhika.woff
+Content Type: application/font-woff
+
+Uri: https://vyasasanskrit.com/a/fonts/shobhika.woff2
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\shobhika.woff2
+Content Type: 
+
+Uri: https://vyasasanskrit.com/a/fonts/siddhanta.ttf
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\siddhanta.ttf
+Content Type: application/font-sfnt
+
+Uri: https://vyasasanskrit.com/a/fonts/siddhanta.woff2?v=2
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\siddhanta.woff2
+Content Type: 
+
+Uri: https://vyasasanskrit.com/a/fonts/siddhanta.woff?v=2
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\siddhanta.woff
+Content Type: application/font-woff
+
+Uri: https://vyasasanskrit.com/a/fonts/urw_palladio_itu.eot
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\urw_palladio_itu.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://vyasasanskrit.com/a/fonts/urw_palladio_itu.svg
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\urw_palladio_itu.svg
+Content Type: image/svg+xml
+
+Uri: https://vyasasanskrit.com/a/fonts/urw_palladio_itu.ttf
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\urw_palladio_itu.ttf
+Content Type: application/font-sfnt
+
+Uri: https://vyasasanskrit.com/a/fonts/urw_palladio_itu.woff
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\urw_palladio_itu.woff
+Content Type: application/font-woff
+
+Uri: https://vyasasanskrit.com/a/fonts/urw_palladio_itu.woff2
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\fonts\urw_palladio_itu.woff2
+Content Type: 
+
+Uri: https://vyasasanskrit.com/a/img/fava.png
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\img\fava.png
+Content Type: image/png
+
+Uri: https://vyasasanskrit.com/a/java/audioPlay.js
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\java\audioPlay.js
+Content Type: application/javascript
+
+Uri: https://vyasasanskrit.com/a/java/contact.js
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\java\contact.js
+Content Type: application/javascript
+
+Uri: https://vyasasanskrit.com/a/java/copyToClipboard.js
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\java\copyToClipboard.js
+Content Type: application/javascript
+
+Uri: https://vyasasanskrit.com/a/java/fontSize.js
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\java\fontSize.js
+Content Type: application/javascript
+
+Uri: https://vyasasanskrit.com/a/java/selectDropDowns.js
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\java\selectDropDowns.js
+Content Type: application/javascript
+
+Uri: https://vyasasanskrit.com/a/java/toDevanagari.js
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\java\toDevanagari.js
+Content Type: application/javascript
+
+Uri: https://vyasasanskrit.com/a/java/toRoman.js
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\java\toRoman.js
+Content Type: application/javascript
+
+Uri: https://vyasasanskrit.com/a/java/vyasaFunctions.js
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\java\vyasaFunctions.js
+Content Type: application/javascript
+
+Uri: https://vyasasanskrit.com/a/kmp/sanskrit_devanagari_hk.kmp
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\kmp\sanskrit_devanagari_hk.kmp
+Content Type: 
+
+Uri: https://vyasasanskrit.com/a/kmp/sanskrit_devanagari_hk_help.htm
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\kmp\sanskrit_devanagari_hk_help.htm
+Content Type: text/html
+
+Uri: https://vyasasanskrit.com/a/kmp/sanskrit_iast_transliteration_hk.kmp
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\kmp\sanskrit_iast_transliteration_hk.kmp
+Content Type: 
+
+Uri: https://vyasasanskrit.com/a/kmp/sanskrit_iast_transliteration_hk_help.htm
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\a\kmp\sanskrit_iast_transliteration_hk_help.htm
+Content Type: text/html
+
+Uri: https://vyasasanskrit.com/alphabet.html
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\alphabet.html
+Content Type: text/html
+
+Uri: https://vyasasanskrit.com/keyboards.html
+File Name: C:\Downloaded Web Sites\vyasasanskrit.com\keyboards.html
+Content Type: text/html
+

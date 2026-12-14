@@ -1,0 +1,268 @@
+﻿<!DOCTYPE html>
+<html lang="en-gb">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vyāsa: Convert Between IAST Roman Transliteration and Devanāgarī</title>
+
+<link rel="icon" type="image/x-icon" href="a/img/fava.png">
+
+<meta name="description" content="Vyāsa is a free tool for converting text between IAST, ISO 15919 and Harvard-Kyoto Roman transliteration and Devanāgarī.">
+<meta name="keywords" content="IAST, ISO 15919, Harvard-Kyoto, Devanagari, conversion, convert, transliteration, transliterate, Roman">
+
+<!-- CSS -->
+<link href="a/css/vyasaStyle.css" rel="stylesheet">
+
+<script defer="" src="script.js" data-website-id="f58230ca-f4c3-4afd-86f8-720978766f1e"></script>
+
+</head>
+<body>
+
+<main id="container">
+
+	<nav class="top-toolbar">
+	  <div class="nav-links">
+	    <a href="index.htm"><span>Converter</span></a>
+	    <a href="alphabet.html" class="active"><span>Alphabet</span></a>
+	    <a href="keyboards.html"><span>Keyboards</span></a>
+	  </div>
+	</nav>
+
+    <header class="app-header">
+        <a href="index.htm">
+            <h1>Vyāsa</h1>
+            <p class="tagline">Reference Alphabet</p>
+        </a>
+    </header>
+
+    <div class="BOX">
+    
+      <div class="about keyboard-intro">
+      <p class="about">
+        This page contains the reference mapping for the Converter &ndash; and audio for pronunciation &ndash; of Sanskrit letters.
+      </p>
+    </div>
+
+        <!-- Interactive Mode Selector Switcher -->
+		<div class="mode-toggle-container">
+            <span class="tooltip">
+                <label class="toggle-label">
+                    <input type="radio" name="app-mode" value="copy" checked="">
+                    Copy Mode
+                </label>
+                <span class="tooltiptext" style="right: 0; left: auto; transform: translateX(-40%); width: 200px;">
+                    When this button is selected, click any letter to copy to your clipboard.
+                </span>
+            </span>
+
+            <span class="tooltip">
+                <label class="toggle-label">
+                    <input type="radio" name="app-mode" value="hear">
+                    Listen Mode
+                </label>
+                <span class="tooltiptext" style="left: 0; right: auto; transform: translateX(70%); width: 200px;">
+                    When this button is selected, click any letter to listen to its pronunciation.
+                </span>
+            </span>
+        </div>
+
+<!-- Vowels & Consonants Table -->
+<div class="table-container">
+    <table class="mapping-table">
+        <thead>
+            <tr>
+                <th><i>Devanāgarī</i></th>
+                <th>IAST</th>
+                <th>
+                <span class="tooltip">
+                        ISO 15919
+                        <span class="tooltiptext">
+                            Supported only by Siddhanta and Chandas fonts.
+                        </span>
+                 </span>
+                 </th>
+                <th>Harvard-Kyoto</th>
+                <th>ITRANS</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="row-category"><td colspan="5">Vowels (<i>Svaras</i>)</td></tr>
+            <tr><td class="dev">अ</td><td>a</td><td>a</td><td>a</td><td>a</td></tr>
+            <tr><td class="dev">आ</td><td>ā</td><td>ā</td><td>A</td><td>A/aa</td></tr>
+            <tr><td class="dev">इ</td><td>i</td><td>i</td><td>i</td><td>i</td></tr>
+            <tr><td class="dev">ई</td><td>ī</td><td>ī</td><td>I</td><td>I/ii/ee</td></tr>
+            <tr><td class="dev">उ</td><td>u</td><td>u</td><td>u</td><td>u</td></tr>
+            <tr><td class="dev">ऊ</td><td>ū</td><td>ū</td><td>U</td><td>U/uu</td></tr>
+            <tr><td class="dev">ऋ</td><td>ṛ</td><td>r̥</td><td>R</td><td>RR/R^i</td></tr>
+            <tr><td class="dev">ॠ</td><td>ṝ</td><td>r̥̄</td><td>RR</td><td>RRI/R^I</td></tr>
+            <tr><td class="dev">ऌ</td><td>ḷ</td><td>l̥</td><td>lR</td><td>LLi/L^i</td></tr>
+            <tr><td class="dev">ॡ</td><td>ḹ</td><td>l̥̄</td><td>lRR</td><td>LLI/L^I</td></tr>
+            <tr><td class="dev">ए</td><td>e</td><td>ē</td><td>e</td><td>e</td></tr>
+            <tr><td class="dev">ऐ</td><td>ai</td><td>ai</td><td>ai</td><td>ai</td></tr>
+            <tr><td class="dev">ओ</td><td>o</td><td>ō</td><td>o</td><td>o</td></tr>
+            <tr><td class="dev">औ</td><td>au</td><td>au</td><td>au</td><td>au</td></tr>
+
+            <tr class="row-category"><td colspan="5"><i>Ayogavāha</i></td></tr>
+            <tr><td class="dev">&nbsp;&#2306;</td><td>ṃ</td><td>ṁ</td><td>M</td><td>M/.m/.n</td></tr>
+            <tr><td class="dev">&nbsp;&#2307;</td><td>ḥ</td><td>ḥ</td><td>H</td><td>H</td></tr>
+            <tr>
+            <td class="dev">&nbsp;&#2305;</td>
+            <td class="palad" data-char="&#xf141;">
+            <span class="tooltip">
+            				&#xf141;
+                        <span class="tooltiptext">
+                            Supported only by URW Palladio ITU font; Unicode: U+F141.
+                        </span>
+                 </span>
+            </td>
+            <td>
+            <span class="tooltip">
+            				m&#x0310;
+                        <span class="tooltiptext">
+                            Supported only by Siddhanta and Chandas fonts; Unicode: U+0310.
+                        </span>
+                 </span>
+            </td>
+            <td></td>
+            <td>.N</td>
+            </tr>
+
+            <tr class="row-category"><td colspan="5">Gutterals (<i>Ka-Varga</i>)</td></tr>
+            <tr><td class="dev">क</td><td>ka</td><td>ka</td><td>ka</td><td>ka</td></tr>
+            <tr><td class="dev">ख</td><td>kha</td><td>kha</td><td>kha</td><td>kha</td></tr>
+            <tr><td class="dev">ग</td><td>ga</td><td>ga</td><td>ga</td><td>ga</td></tr>
+            <tr><td class="dev">घ</td><td>gha</td><td>gha</td><td>gha</td><td>gha</td></tr>
+            <tr><td class="dev">ङ</td><td>ṅa</td><td>ṅa</td><td>Ga</td><td>~Na</td></tr>
+
+            <tr class="row-category"><td colspan="5">Palatals (<i>Ca-Varga</i>)</td></tr>
+            <tr><td class="dev">च</td><td>ca</td><td>ca</td><td>ca</td><td>cha</td></tr>
+            <tr><td class="dev">छ</td><td>cha</td><td>cha</td><td>cha</td><td>Cha</td></tr>
+            <tr><td class="dev">ज</td><td>ja</td><td>ja</td><td>ja</td><td>ja</td></tr>
+            <tr><td class="dev">झ</td><td>jha</td><td>jha</td><td>jha</td><td>jha</td></tr>
+            <tr><td class="dev">ञ</td><td>ña</td><td>ña</td><td>Ja</td><td>~na</td></tr>
+
+            <tr class="row-category"><td colspan="5">Cerebrals (<i>Ṭa-Varga</i>)</td></tr>
+            <tr><td class="dev">ट</td><td>ṭa</td><td>ṭa</td><td>Ta</td><td>Ta</td></tr>
+            <tr><td class="dev">ठ</td><td>ṭha</td><td>ṭha</td><td>Tha</td><td>Tha</td></tr>
+            <tr><td class="dev">ड</td><td>ḍa</td><td>ḍa</td><td>Da</td><td>Da</td></tr>
+            <tr><td class="dev">ढ</td><td>ḍha</td><td>ḍha</td><td>Dha</td><td>Dha</td></tr>
+            <tr><td class="dev">ण</td><td>ṇa</td><td>ṇa</td><td>Na</td><td>Na</td></tr>
+
+            <tr class="row-category"><td colspan="5">Dentals (<i>Ta-Varga</i>)</td></tr>
+            <tr><td class="dev">त</td><td>ta</td><td>ta</td><td>ta</td><td>ta</td></tr>
+            <tr><td class="dev">थ</td><td>tha</td><td>tha</td><td>tha</td><td>tha</td></tr>
+            <tr><td class="dev">द</td><td>da</td><td>da</td><td>da</td><td>da</td></tr>
+            <tr><td class="dev">ध</td><td>dha</td><td>dha</td><td>dha</td><td>dha</td></tr>
+            <tr><td class="dev">न</td><td>na</td><td>na</td><td>na</td><td>na</td></tr>
+
+            <tr class="row-category"><td colspan="5">Labials (<i>Pa-Varga</i>)</td></tr>
+            <tr><td class="dev">प</td><td>pa</td><td>pa</td><td>pa</td><td>pa</td></tr>
+            <tr><td class="dev">फ</td><td>pha</td><td>pha</td><td>pha</td><td>pha</td></tr>
+            <tr><td class="dev">ब</td><td>ba</td><td>ba</td><td>ba</td><td>ba</td></tr>
+            <tr><td class="dev">भ</td><td>bha</td><td>bha</td><td>bha</td><td>bha</td></tr>
+            <tr><td class="dev">म</td><td>ma</td><td>ma</td><td>ma</td><td>ma</td></tr>
+
+            <tr class="row-category"><td colspan="5">Sibilants & Semivowels</td></tr>
+            <tr><td class="dev">य</td><td>ya</td><td>ya</td><td>ya</td><td>ya</td></tr>
+            <tr><td class="dev">र</td><td>ra</td><td>ra</td><td>ra</td><td>ra</td></tr>
+            <tr><td class="dev">ल</td><td>la</td><td>la</td><td>la</td><td>la</td></tr>
+            <tr><td class="dev">व</td><td>va</td><td>va</td><td>va</td><td>va</td></tr>
+            <tr><td class="dev">श</td><td>śa</td><td>śa</td><td>za</td><td>sha</td></tr>
+            <tr><td class="dev">ष</td><td>ṣa</td><td>ṣa</td><td>Sa</td><td>Sha</td></tr>
+            <tr><td class="dev">स</td><td>sa</td><td>sa</td><td>sa</td><td>sa</td></tr>
+            <tr><td class="dev">ह</td><td>ha</td><td>ha</td><td>ha</td><td>ha</td></tr>
+        </tbody>
+    </table>
+</div>
+
+        <!-- Punctuation Marks Table -->
+        <div class="table-container">
+            <table class="mapping-table">
+                <thead>
+                    <tr>
+                        <th>Roman Transliteration</th>
+                        <th><i>Devanāgarī</i></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="row-category"><td colspan="2">Punctuation</td></tr>
+                    <tr><td>,</td><td class="dev">।</td></tr>
+                    <tr><td>.</td><td class="dev">॥</td></tr>
+                    <tr><td>ʼ</td><td class="dev">ऽ</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Vedic Svaras Table -->
+        <div class="table-container">
+            <table class="mapping-table">
+                <thead>
+                    <tr>
+                        <th>Roman Transliteration</th>
+                        <th><i>Devanāgarī</i></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="row-category"><td colspan="2">Vedic <i>Svaras</i></td></tr>
+                    <tr><td><span class="tooltip">&nbsp;&#x0331;<span class="tooltiptext">Unicode: U+0331</span></span></td><td class="dev"><span class="tooltip">&#x0952;<span class="tooltiptext">Unicode: U+0952</span></span></td></tr>
+                    <tr><td><span class="tooltip">&nbsp;&#x030d;<span class="tooltiptext">Unicode: U+030D</span></span></td><td class="dev"><span class="tooltip">&#x0951;<span class="tooltiptext">Unicode: U+0951</span></span></td></tr>
+                    <tr><td><span class="tooltip">&nbsp;&#x030e;<span class="tooltiptext">Unicode: U+030E</span></span></td><td class="dev"><span class="tooltip">&#7386;<span class="tooltiptext">Unicode: U+1CDA</span></span></td></tr>
+                </tbody>
+             </table>
+        </div>
+
+        <div class="FOOTER">
+            <p>
+                Transliteration schemes: 
+                <span class="tooltip">
+                    <a href="https://en.wikipedia.org/wiki/International_Alphabet_of_Sanskrit_Transliteration">IAST</a>,
+                    <span class="tooltiptext">International Alphabet of Sanskrit Transliteration</span>
+                </span> 
+                <span class="tooltip">
+                    <a href="https://en.wikipedia.org/wiki/ISO_15919">ISO 15919</a>,
+                    <span class="tooltiptext">Differences from IAST: ē, ō, ṁ, r̥, r̥̄, l̥, l̥̄.</span>
+                </span> 
+                <span class="tooltip">
+                    <a href="https://en.wikipedia.org/wiki/Harvard-Kyoto">Harvard-Kyoto</a>,
+                    <span class="tooltiptext">Upper case letters; no diacritics</span>
+                </span> 
+                <span class="tooltip">
+                    <a href="https://en.wikipedia.org/wiki/ITRANS">ITRANS</a>
+                    <span class="tooltiptext">An ASCII transliteration scheme for Indic scripts</span>
+                </span> 
+            </p>
+        </div>
+
+    </div> <!-- end of BOX -->
+</main> <!-- end of container -->
+
+
+    <!-- - - - - - - - - - -  - - - - - - - - - - - - - - - - - ->
+    <!- - - - - - - - -       Javascripts      - - - - - - - - - - ->
+    <!- - - - - - - - - - - -  - - - - - - -  - - - - - - - - - -->
+
+<!-- Javascripts -->
+<script src="a/java/audioPlay.js"></script>
+
+
+<!-- StatCounter  -->
+<script>
+var sc_project=3485543; 
+var sc_invisible=1; 
+var sc_security="dfba2080"; 
+var sc_https=1; 
+var sc_remove_link=1; 
+var scJsHost = (("https:" == document.location.protocol) ?
+"https://secure." : "https://www.");
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<noscript>
+<div class="statcounter"><img class="statcounter" src="3485543/0/dfba2080/1/index.htm" alt="shopify analytics"></div>
+</noscript>
+
+</body>
+</html>
