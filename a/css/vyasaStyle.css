@@ -91,6 +91,76 @@
 }
 
 
+
+/* Modernized 99-Series Unicode OpenType Fonts */
+@font-face {
+  font-family: 'sanskrit99_unicode';
+  src: url('../fonts/Sanskrit99-Unicode.woff2') format('woff2'),
+       url('../fonts/Sanskrit99-Unicode.woff') format('woff'),
+       url('../fonts/Sanskrit99-Unicode.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'ancientsanskrit99_unicode';
+  src: url('../fonts/AncientSanskrit99-Unicode.woff2') format('woff2'),
+       url('../fonts/AncientSanskrit99-Unicode.woff') format('woff'),
+       url('../fonts/AncientSanskrit99-Unicode.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'gudakesa99_unicode';
+  src: url('../fonts/Gudakesa99-Unicode.woff2') format('woff2'),
+       url('../fonts/Gudakesa99-Unicode.woff') format('woff'),
+       url('../fonts/Gudakesa99-Unicode.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'santipur99_unicode';
+  src: url('../fonts/Santipur99-Unicode.woff2') format('woff2'),
+       url('../fonts/Santipur99-Unicode.woff') format('woff'),
+       url('../fonts/Santipur99-Unicode.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+/* Legacy 8-bit 99-Series Fonts */
+@font-face {
+  font-family: 'sanskrit99_legacy';
+  src: url('../fonts/Sanskrit99-Legacy.woff2') format('woff2'),
+       url('../fonts/Sanskrit99-Legacy.woff') format('woff'),
+       url('../fonts/Sanskrit99-Legacy.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'ancientsanskrit99_legacy';
+  src: url('../fonts/AncientSanskrit99-Legacy.woff2') format('woff2'),
+       url('../fonts/AncientSanskrit99-Legacy.woff') format('woff'),
+       url('../fonts/AncientSanskrit99-Legacy.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'gudakesa99_legacy';
+  src: url('../fonts/Gudakesa99-Legacy.woff2') format('woff2'),
+       url('../fonts/Gudakesa99-Legacy.woff') format('woff'),
+       url('../fonts/Gudakesa99-Legacy.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'santipur99_legacy';
+  src: url('../fonts/Santipur99-Legacy.woff2') format('woff2'),
+       url('../fonts/Santipur99-Legacy.woff') format('woff'),
+       url('../fonts/Santipur99-Legacy.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 /* ==========================================================================
    2. GLOBAL BODY & MAIN CONTAINERS
    ========================================================================== */
@@ -1271,4 +1341,11 @@ kbd {
 .help-section .table-container {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+}
+
+/* Sanskrit 99 escaped Latin/punctuation spans inside Legacy 99 output */
+.s99-latin {
+  font-family: 'urw_palladio_itu', system-ui, -apple-system, serif;
+  font-size: 0.85em;
+  color: #334155;
 }

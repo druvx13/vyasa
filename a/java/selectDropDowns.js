@@ -14,17 +14,25 @@ var setFont = function() {
 
     // Define mapping tables managing family ONLY (Sizes are handled by your CSS variables)
     var devFontMap = {
-        "Sanskrit 2003": { family: "'sanskrit_2003', serif" },
-        "Shobhika":      { family: "'shobhika', serif" },
-        "Siddhanta":     { family: "'siddhanta', serif" },
-        "Chandas":       { family: "'chandas', serif" }
+        "Sanskrit 2003":               { family: "'sanskrit_2003', serif" },
+        "Shobhika":                    { family: "'shobhika', serif" },
+        "Siddhanta":                   { family: "'siddhanta', serif" },
+        "Chandas":                     { family: "'chandas', serif" },
+        "Sanskrit 99 Unicode":         { family: "'sanskrit99_unicode', 'urw_palladio_itu', serif" },
+        "Ancient Sanskrit 99 Unicode": { family: "'ancientsanskrit99_unicode', 'urw_palladio_itu', serif" },
+        "Gudakesa 99 Unicode":         { family: "'gudakesa99_unicode', 'urw_palladio_itu', serif" },
+        "Santipur 99 Unicode":         { family: "'santipur99_unicode', 'urw_palladio_itu', serif" }
     };
 
     var romFontMap = {
-        "URW Palladio ITU": { family: "'urw_palladio_itu', serif" },
-        "Shobhika":      { family: "'shobhika', serif" },
-        "Siddhanta":        { family: "'siddhanta', serif" },
-        "Chandas":          { family: "'chandas', serif" }
+        "URW Palladio ITU":           { family: "'urw_palladio_itu', serif" },
+        "Shobhika":                   { family: "'shobhika', serif" },
+        "Siddhanta":                  { family: "'siddhanta', serif" },
+        "Chandas":                    { family: "'chandas', serif" },
+        "Sanskrit 99 Legacy":         { family: "'sanskrit99_legacy', 'urw_palladio_itu', serif" },
+        "Ancient Sanskrit 99 Legacy": { family: "'ancientsanskrit99_legacy', 'urw_palladio_itu', serif" },
+        "Gudakesa 99 Legacy":         { family: "'gudakesa99_legacy', 'urw_palladio_itu', serif" },
+        "Santipur 99 Legacy":         { family: "'santipur99_legacy', 'urw_palladio_itu', serif" }
     };
 
     // Update Devanagari Font Styles
@@ -155,14 +163,25 @@ function filterRomanFonts() {
     if (!schemeEl || !fontRomEl) return;
 
     var selectedScheme = schemeEl.value;
+    var legacy99Set = {
+        "Sanskrit 99 Legacy": true,
+        "Ancient Sanskrit 99 Legacy": true,
+        "Gudakesa 99 Legacy": true,
+        "Santipur 99 Legacy": true
+    };
 
-    // Loop exclusively through the Roman Font dropdown options
     for (var i = 0; i < fontRomEl.length; i++) {
         var valRom = fontRomEl.options[i].value;
-        
-        // Target BOTH "URW Palladio ITU" and "Shobhika"
-        if (valRom === "URW Palladio ITU" || valRom === "Shobhika") {
-            if (selectedScheme === "ISO") { 
+        if (legacy99Set[valRom]) {
+            if (selectedScheme === "S99") {
+                fontRomEl.options[i].disabled = false;
+                fontRomEl.options[i].style.display = 'block';
+            } else {
+                fontRomEl.options[i].disabled = true;
+                fontRomEl.options[i].style.display = 'none';
+            }
+        } else if (valRom === "URW Palladio ITU" || valRom === "Shobhika") {
+            if (selectedScheme === "ISO") {
                 fontRomEl.options[i].disabled = true;
                 fontRomEl.options[i].style.display = 'none';
             } else {
@@ -171,20 +190,33 @@ function filterRomanFonts() {
             }
         }
     }
-    
-    // --- FORCE SIDDHANTA AS DEFAULT FOR ISO ---
+
     if (selectedScheme === "ISO") {
-        // Loop through to find Siddhanta dynamically, bypassing static index worries
         for (var j = 0; j < fontRomEl.length; j++) {
             if (fontRomEl.options[j].value === "Siddhanta") {
                 fontRomEl.selectedIndex = j;
                 break;
             }
         }
+    } else if (selectedScheme === "S99") {
+        if (!legacy99Set[fontRomEl.value]) {
+            for (var j = 0; j < fontRomEl.length; j++) {
+                if (fontRomEl.options[j].value === "Sanskrit 99 Legacy") {
+                    fontRomEl.selectedIndex = j;
+                    break;
+                }
+            }
+        }
+    } else if (legacy99Set[fontRomEl.value]) {
+        for (var j = 0; j < fontRomEl.length; j++) {
+            if (fontRomEl.options[j].value === "URW Palladio ITU") {
+                fontRomEl.selectedIndex = j;
+                break;
+            }
+        }
     }
-    
-    // Rebuild the custom UI to show the fresh layout options
-    buildCustomSelects();
+
+    filterRomanFonts();
 }
 // =========================================================================
 // 4. Global Listener & Transliteration Update Logic

@@ -1,19 +1,32 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en-gb">
 <head>
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Vyāsa: Convert Between IAST Roman Transliteration and Devanāgarī</title>
+<title>Vyāsa: Reference Alphabet — IAST, ISO 15919, Harvard-Kyoto, ITRANS &amp; Sanskrit 99</title>
 
 <link rel="icon" type="image/x-icon" href="a/img/fava.png">
 
-<meta name="description" content="Vyāsa is a free tool for converting text between IAST, ISO 15919 and Harvard-Kyoto Roman transliteration and Devanāgarī.">
-<meta name="keywords" content="IAST, ISO 15919, Harvard-Kyoto, Devanagari, conversion, convert, transliteration, transliterate, Roman">
+<meta name="description" content="Vyāsa is a free tool for converting text between IAST, ISO 15919, Harvard-Kyoto, ITRANS, Sanskrit 99 (8-bit) and Devanāgarī.">
+<meta name="keywords" content="IAST, ISO 15919, Harvard-Kyoto, ITRANS, Sanskrit 99, Devanagari, conversion, convert, transliteration, transliterate, Roman">
 
 <!-- CSS -->
 <link href="a/css/vyasaStyle.css" rel="stylesheet">
+<style>
+.mapping-table td:not(.row-category) {
+    cursor: pointer;
+}
+.mapping-table td.s99 code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 0.85em;
+    background: #f5f2eb;
+    padding: 2px 6px;
+    border-radius: 3px;
+    color: #3d3c2b;
+}
+</style>
 
 <script defer="" src="script.js" data-website-id="f58230ca-f4c3-4afd-86f8-720978766f1e"></script>
 
@@ -41,32 +54,9 @@
     
       <div class="about keyboard-intro">
       <p class="about">
-        This page contains the reference mapping for the Converter &ndash; and audio for pronunciation &ndash; of Sanskrit letters.
+        This page contains the reference mapping for the Converter of Sanskrit letters. Click any cell to copy its character or code to your clipboard.
       </p>
     </div>
-
-        <!-- Interactive Mode Selector Switcher -->
-		<div class="mode-toggle-container">
-            <span class="tooltip">
-                <label class="toggle-label">
-                    <input type="radio" name="app-mode" value="copy" checked="">
-                    Copy Mode
-                </label>
-                <span class="tooltiptext" style="right: 0; left: auto; transform: translateX(-40%); width: 200px;">
-                    When this button is selected, click any letter to copy to your clipboard.
-                </span>
-            </span>
-
-            <span class="tooltip">
-                <label class="toggle-label">
-                    <input type="radio" name="app-mode" value="hear">
-                    Listen Mode
-                </label>
-                <span class="tooltiptext" style="left: 0; right: auto; transform: translateX(70%); width: 200px;">
-                    When this button is selected, click any letter to listen to its pronunciation.
-                </span>
-            </span>
-        </div>
 
 <!-- Vowels & Consonants Table -->
 <div class="table-container">
@@ -85,31 +75,39 @@
                  </th>
                 <th>Harvard-Kyoto</th>
                 <th>ITRANS</th>
+                <th>
+                <span class="tooltip">
+                        Sanskrit 99
+                        <span class="tooltiptext">
+                            Legacy 8-bit Windows-1252 encoding for Sanskrit 99 / Itranslator 99 fonts.
+                        </span>
+                </span>
+                </th>
             </tr>
         </thead>
         <tbody>
-            <tr class="row-category"><td colspan="5">Vowels (<i>Svaras</i>)</td></tr>
-            <tr><td class="dev">अ</td><td>a</td><td>a</td><td>a</td><td>a</td></tr>
-            <tr><td class="dev">आ</td><td>ā</td><td>ā</td><td>A</td><td>A/aa</td></tr>
-            <tr><td class="dev">इ</td><td>i</td><td>i</td><td>i</td><td>i</td></tr>
-            <tr><td class="dev">ई</td><td>ī</td><td>ī</td><td>I</td><td>I/ii/ee</td></tr>
-            <tr><td class="dev">उ</td><td>u</td><td>u</td><td>u</td><td>u</td></tr>
-            <tr><td class="dev">ऊ</td><td>ū</td><td>ū</td><td>U</td><td>U/uu</td></tr>
-            <tr><td class="dev">ऋ</td><td>ṛ</td><td>r̥</td><td>R</td><td>RR/R^i</td></tr>
-            <tr><td class="dev">ॠ</td><td>ṝ</td><td>r̥̄</td><td>RR</td><td>RRI/R^I</td></tr>
-            <tr><td class="dev">ऌ</td><td>ḷ</td><td>l̥</td><td>lR</td><td>LLi/L^i</td></tr>
-            <tr><td class="dev">ॡ</td><td>ḹ</td><td>l̥̄</td><td>lRR</td><td>LLI/L^I</td></tr>
-            <tr><td class="dev">ए</td><td>e</td><td>ē</td><td>e</td><td>e</td></tr>
-            <tr><td class="dev">ऐ</td><td>ai</td><td>ai</td><td>ai</td><td>ai</td></tr>
-            <tr><td class="dev">ओ</td><td>o</td><td>ō</td><td>o</td><td>o</td></tr>
-            <tr><td class="dev">औ</td><td>au</td><td>au</td><td>au</td><td>au</td></tr>
+            <tr class="row-category"><td colspan="6">Vowels (<i>Svaras</i>)</td></tr>
+            <tr><td class="dev">अ</td><td>a</td><td>a</td><td>a</td><td>a</td><td class="s99"><code>A</code></td></tr>
+            <tr><td class="dev">आ</td><td>ā</td><td>ā</td><td>A</td><td>A/aa</td><td class="s99"><code>Aa</code></td></tr>
+            <tr><td class="dev">इ</td><td>i</td><td>i</td><td>i</td><td>i</td><td class="s99"><code>#</code></td></tr>
+            <tr><td class="dev">ई</td><td>ī</td><td>ī</td><td>I</td><td>I/ii/ee</td><td class="s99"><code>$</code></td></tr>
+            <tr><td class="dev">उ</td><td>u</td><td>u</td><td>u</td><td>u</td><td class="s99"><code>%</code></td></tr>
+            <tr><td class="dev">ऊ</td><td>ū</td><td>ū</td><td>U</td><td>U/uu</td><td class="s99"><code>^</code></td></tr>
+            <tr><td class="dev">ऋ</td><td>ṛ</td><td>r̥</td><td>R</td><td>RR/R^i</td><td class="s99"><code>\</code></td></tr>
+            <tr><td class="dev">ॠ</td><td>ṝ</td><td>r̥̄</td><td>RR</td><td>RRI/R^I</td><td class="s99"><code>§</code></td></tr>
+            <tr><td class="dev">ऌ</td><td>ḷ</td><td>l̥</td><td>lR</td><td>LLi/L^i</td><td class="s99"><code>¤</code></td></tr>
+            <tr><td class="dev">ॡ</td><td>ḹ</td><td>l̥̄</td><td>lRR</td><td>LLI/L^I</td><td class="s99"><code>¥</code></td></tr>
+            <tr><td class="dev">ए</td><td>e</td><td>ē</td><td>e</td><td>e</td><td class="s99"><code>@</code></td></tr>
+            <tr><td class="dev">ऐ</td><td>ai</td><td>ai</td><td>ai</td><td>ai</td><td class="s99"><code>@e</code></td></tr>
+            <tr><td class="dev">ओ</td><td>o</td><td>ō</td><td>o</td><td>o</td><td class="s99"><code>Aae</code></td></tr>
+            <tr><td class="dev">औ</td><td>au</td><td>au</td><td>au</td><td>au</td><td class="s99"><code>AaE</code></td></tr>
 
-            <tr class="row-category"><td colspan="5"><i>Ayogavāha</i></td></tr>
-            <tr><td class="dev">&nbsp;&#2306;</td><td>ṃ</td><td>ṁ</td><td>M</td><td>M/.m/.n</td></tr>
-            <tr><td class="dev">&nbsp;&#2307;</td><td>ḥ</td><td>ḥ</td><td>H</td><td>H</td></tr>
+            <tr class="row-category"><td colspan="6"><i>Ayogavāha</i></td></tr>
+            <tr><td class="dev">&nbsp;&#2306;</td><td>ṃ</td><td>ṁ</td><td>M</td><td>M/.m/.n</td><td class="s99"><code>&lt;</code></td></tr>
+            <tr><td class="dev">&nbsp;&#2307;</td><td>ḥ</td><td>ḥ</td><td>H</td><td>H</td><td class="s99"><code>&gt;</code></td></tr>
             <tr>
             <td class="dev">&nbsp;&#2305;</td>
-            <td class="palad" data-char="&#xf141;">
+            <td class="palad" data-char="&#xf141;" data-copy="&#xf141;">
             <span class="tooltip">
             				&#xf141;
                         <span class="tooltiptext">
@@ -117,7 +115,7 @@
                         </span>
                  </span>
             </td>
-            <td>
+            <td data-copy="m&#x0310;">
             <span class="tooltip">
             				m&#x0310;
                         <span class="tooltiptext">
@@ -127,52 +125,53 @@
             </td>
             <td></td>
             <td>.N</td>
+            <td class="s99"><code>~</code></td>
             </tr>
 
-            <tr class="row-category"><td colspan="5">Gutterals (<i>Ka-Varga</i>)</td></tr>
-            <tr><td class="dev">क</td><td>ka</td><td>ka</td><td>ka</td><td>ka</td></tr>
-            <tr><td class="dev">ख</td><td>kha</td><td>kha</td><td>kha</td><td>kha</td></tr>
-            <tr><td class="dev">ग</td><td>ga</td><td>ga</td><td>ga</td><td>ga</td></tr>
-            <tr><td class="dev">घ</td><td>gha</td><td>gha</td><td>gha</td><td>gha</td></tr>
-            <tr><td class="dev">ङ</td><td>ṅa</td><td>ṅa</td><td>Ga</td><td>~Na</td></tr>
+            <tr class="row-category"><td colspan="6">Gutterals (<i>Ka-Varga</i>)</td></tr>
+            <tr><td class="dev">क</td><td>ka</td><td>ka</td><td>ka</td><td>ka</td><td class="s99"><code>k</code></td></tr>
+            <tr><td class="dev">ख</td><td>kha</td><td>kha</td><td>kha</td><td>kha</td><td class="s99"><code>o</code></td></tr>
+            <tr><td class="dev">ग</td><td>ga</td><td>ga</td><td>ga</td><td>ga</td><td class="s99"><code>g</code></td></tr>
+            <tr><td class="dev">घ</td><td>gha</td><td>gha</td><td>gha</td><td>gha</td><td class="s99"><code>&quot;</code></td></tr>
+            <tr><td class="dev">ङ</td><td>ṅa</td><td>ṅa</td><td>Ga</td><td>~Na</td><td class="s99"><code>'</code></td></tr>
 
-            <tr class="row-category"><td colspan="5">Palatals (<i>Ca-Varga</i>)</td></tr>
-            <tr><td class="dev">च</td><td>ca</td><td>ca</td><td>ca</td><td>cha</td></tr>
-            <tr><td class="dev">छ</td><td>cha</td><td>cha</td><td>cha</td><td>Cha</td></tr>
-            <tr><td class="dev">ज</td><td>ja</td><td>ja</td><td>ja</td><td>ja</td></tr>
-            <tr><td class="dev">झ</td><td>jha</td><td>jha</td><td>jha</td><td>jha</td></tr>
-            <tr><td class="dev">ञ</td><td>ña</td><td>ña</td><td>Ja</td><td>~na</td></tr>
+            <tr class="row-category"><td colspan="6">Palatals (<i>Ca-Varga</i>)</td></tr>
+            <tr><td class="dev">च</td><td>ca</td><td>ca</td><td>ca</td><td>cha</td><td class="s99"><code>c</code></td></tr>
+            <tr><td class="dev">छ</td><td>cha</td><td>cha</td><td>cha</td><td>Cha</td><td class="s99"><code>D</code></td></tr>
+            <tr><td class="dev">ज</td><td>ja</td><td>ja</td><td>ja</td><td>ja</td><td class="s99"><code>j</code></td></tr>
+            <tr><td class="dev">झ</td><td>jha</td><td>jha</td><td>jha</td><td>jha</td><td class="s99"><code>H</code></td></tr>
+            <tr><td class="dev">ञ</td><td>ña</td><td>ña</td><td>Ja</td><td>~na</td><td class="s99"><code>|</code></td></tr>
 
-            <tr class="row-category"><td colspan="5">Cerebrals (<i>Ṭa-Varga</i>)</td></tr>
-            <tr><td class="dev">ट</td><td>ṭa</td><td>ṭa</td><td>Ta</td><td>Ta</td></tr>
-            <tr><td class="dev">ठ</td><td>ṭha</td><td>ṭha</td><td>Tha</td><td>Tha</td></tr>
-            <tr><td class="dev">ड</td><td>ḍa</td><td>ḍa</td><td>Da</td><td>Da</td></tr>
-            <tr><td class="dev">ढ</td><td>ḍha</td><td>ḍha</td><td>Dha</td><td>Dha</td></tr>
-            <tr><td class="dev">ण</td><td>ṇa</td><td>ṇa</td><td>Na</td><td>Na</td></tr>
+            <tr class="row-category"><td colspan="6">Cerebrals (<i>Ṭa-Varga</i>)</td></tr>
+            <tr><td class="dev">ट</td><td>ṭa</td><td>ṭa</td><td>Ta</td><td>Ta</td><td class="s99"><code>q</code></td></tr>
+            <tr><td class="dev">ठ</td><td>ṭha</td><td>ṭha</td><td>Tha</td><td>Tha</td><td class="s99"><code>Q</code></td></tr>
+            <tr><td class="dev">ड</td><td>ḍa</td><td>ḍa</td><td>Da</td><td>Da</td><td class="s99"><code>f</code></td></tr>
+            <tr><td class="dev">ढ</td><td>ḍha</td><td>ḍha</td><td>Dha</td><td>Dha</td><td class="s99"><code>F</code></td></tr>
+            <tr><td class="dev">ण</td><td>ṇa</td><td>ṇa</td><td>Na</td><td>Na</td><td class="s99"><code>[</code></td></tr>
 
-            <tr class="row-category"><td colspan="5">Dentals (<i>Ta-Varga</i>)</td></tr>
-            <tr><td class="dev">त</td><td>ta</td><td>ta</td><td>ta</td><td>ta</td></tr>
-            <tr><td class="dev">थ</td><td>tha</td><td>tha</td><td>tha</td><td>tha</td></tr>
-            <tr><td class="dev">द</td><td>da</td><td>da</td><td>da</td><td>da</td></tr>
-            <tr><td class="dev">ध</td><td>dha</td><td>dha</td><td>dha</td><td>dha</td></tr>
-            <tr><td class="dev">न</td><td>na</td><td>na</td><td>na</td><td>na</td></tr>
+            <tr class="row-category"><td colspan="6">Dentals (<i>Ta-Varga</i>)</td></tr>
+            <tr><td class="dev">त</td><td>ta</td><td>ta</td><td>ta</td><td>ta</td><td class="s99"><code>t</code></td></tr>
+            <tr><td class="dev">थ</td><td>tha</td><td>tha</td><td>tha</td><td>tha</td><td class="s99"><code>w</code></td></tr>
+            <tr><td class="dev">द</td><td>da</td><td>da</td><td>da</td><td>da</td><td class="s99"><code>d</code></td></tr>
+            <tr><td class="dev">ध</td><td>dha</td><td>dha</td><td>dha</td><td>dha</td><td class="s99"><code>x</code></td></tr>
+            <tr><td class="dev">न</td><td>na</td><td>na</td><td>na</td><td>na</td><td class="s99"><code>n</code></td></tr>
 
-            <tr class="row-category"><td colspan="5">Labials (<i>Pa-Varga</i>)</td></tr>
-            <tr><td class="dev">प</td><td>pa</td><td>pa</td><td>pa</td><td>pa</td></tr>
-            <tr><td class="dev">फ</td><td>pha</td><td>pha</td><td>pha</td><td>pha</td></tr>
-            <tr><td class="dev">ब</td><td>ba</td><td>ba</td><td>ba</td><td>ba</td></tr>
-            <tr><td class="dev">भ</td><td>bha</td><td>bha</td><td>bha</td><td>bha</td></tr>
-            <tr><td class="dev">म</td><td>ma</td><td>ma</td><td>ma</td><td>ma</td></tr>
+            <tr class="row-category"><td colspan="6">Labials (<i>Pa-Varga</i>)</td></tr>
+            <tr><td class="dev">प</td><td>pa</td><td>pa</td><td>pa</td><td>pa</td><td class="s99"><code>p</code></td></tr>
+            <tr><td class="dev">फ</td><td>pha</td><td>pha</td><td>pha</td><td>pha</td><td class="s99"><code>)</code></td></tr>
+            <tr><td class="dev">ब</td><td>ba</td><td>ba</td><td>ba</td><td>ba</td><td class="s99"><code>b</code></td></tr>
+            <tr><td class="dev">भ</td><td>bha</td><td>bha</td><td>bha</td><td>bha</td><td class="s99"><code>É</code></td></tr>
+            <tr><td class="dev">म</td><td>ma</td><td>ma</td><td>ma</td><td>ma</td><td class="s99"><code>m</code></td></tr>
 
-            <tr class="row-category"><td colspan="5">Sibilants & Semivowels</td></tr>
-            <tr><td class="dev">य</td><td>ya</td><td>ya</td><td>ya</td><td>ya</td></tr>
-            <tr><td class="dev">र</td><td>ra</td><td>ra</td><td>ra</td><td>ra</td></tr>
-            <tr><td class="dev">ल</td><td>la</td><td>la</td><td>la</td><td>la</td></tr>
-            <tr><td class="dev">व</td><td>va</td><td>va</td><td>va</td><td>va</td></tr>
-            <tr><td class="dev">श</td><td>śa</td><td>śa</td><td>za</td><td>sha</td></tr>
-            <tr><td class="dev">ष</td><td>ṣa</td><td>ṣa</td><td>Sa</td><td>Sha</td></tr>
-            <tr><td class="dev">स</td><td>sa</td><td>sa</td><td>sa</td><td>sa</td></tr>
-            <tr><td class="dev">ह</td><td>ha</td><td>ha</td><td>ha</td><td>ha</td></tr>
+            <tr class="row-category"><td colspan="6">Sibilants &amp; Semivowels</td></tr>
+            <tr><td class="dev">य</td><td>ya</td><td>ya</td><td>ya</td><td>ya</td><td class="s99"><code>y</code></td></tr>
+            <tr><td class="dev">र</td><td>ra</td><td>ra</td><td>ra</td><td>ra</td><td class="s99"><code>r</code></td></tr>
+            <tr><td class="dev">ल</td><td>la</td><td>la</td><td>la</td><td>la</td><td class="s99"><code>l</code></td></tr>
+            <tr><td class="dev">व</td><td>va</td><td>va</td><td>va</td><td>va</td><td class="s99"><code>v</code></td></tr>
+            <tr><td class="dev">श</td><td>śa</td><td>śa</td><td>za</td><td>sha</td><td class="s99"><code>z</code></td></tr>
+            <tr><td class="dev">ष</td><td>ṣa</td><td>ṣa</td><td>Sa</td><td>Sha</td><td class="s99"><code>;</code></td></tr>
+            <tr><td class="dev">स</td><td>sa</td><td>sa</td><td>sa</td><td>sa</td><td class="s99"><code>s</code></td></tr>
+            <tr><td class="dev">ह</td><td>ha</td><td>ha</td><td>ha</td><td>ha</td><td class="s99"><code>h</code></td></tr>
         </tbody>
     </table>
 </div>
@@ -184,13 +183,14 @@
                     <tr>
                         <th>Roman Transliteration</th>
                         <th><i>Devanāgarī</i></th>
+                        <th>Sanskrit 99</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr class="row-category"><td colspan="2">Punctuation</td></tr>
-                    <tr><td>,</td><td class="dev">।</td></tr>
-                    <tr><td>.</td><td class="dev">॥</td></tr>
-                    <tr><td>ʼ</td><td class="dev">ऽ</td></tr>
+                    <tr class="row-category"><td colspan="3">Punctuation</td></tr>
+                    <tr><td>,</td><td class="dev">।</td><td class="s99"><code>,</code></td></tr>
+                    <tr><td>.</td><td class="dev">॥</td><td class="s99"><code>.</code></td></tr>
+                    <tr><td>ʼ</td><td class="dev">ऽ</td><td class="s99"><code>=</code></td></tr>
                 </tbody>
             </table>
         </div>
@@ -202,13 +202,14 @@
                     <tr>
                         <th>Roman Transliteration</th>
                         <th><i>Devanāgarī</i></th>
+                        <th>Sanskrit 99</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr class="row-category"><td colspan="2">Vedic <i>Svaras</i></td></tr>
-                    <tr><td><span class="tooltip">&nbsp;&#x0331;<span class="tooltiptext">Unicode: U+0331</span></span></td><td class="dev"><span class="tooltip">&#x0952;<span class="tooltiptext">Unicode: U+0952</span></span></td></tr>
-                    <tr><td><span class="tooltip">&nbsp;&#x030d;<span class="tooltiptext">Unicode: U+030D</span></span></td><td class="dev"><span class="tooltip">&#x0951;<span class="tooltiptext">Unicode: U+0951</span></span></td></tr>
-                    <tr><td><span class="tooltip">&nbsp;&#x030e;<span class="tooltiptext">Unicode: U+030E</span></span></td><td class="dev"><span class="tooltip">&#7386;<span class="tooltiptext">Unicode: U+1CDA</span></span></td></tr>
+                    <tr class="row-category"><td colspan="3">Vedic <i>Svaras</i></td></tr>
+                    <tr><td data-copy="&#x0331;"><span class="tooltip">&nbsp;&#x0331;<span class="tooltiptext">Unicode: U+0331</span></span></td><td class="dev" data-copy="&#x0952;"><span class="tooltip">&#x0952;<span class="tooltiptext">Unicode: U+0952</span></span></td><td class="s99"><code>/</code></td></tr>
+                    <tr><td data-copy="&#x030d;"><span class="tooltip">&nbsp;&#x030d;<span class="tooltiptext">Unicode: U+030D</span></span></td><td class="dev" data-copy="&#x0951;"><span class="tooltip">&#x0951;<span class="tooltiptext">Unicode: U+0951</span></span></td><td class="s99"><code>?</code></td></tr>
+                    <tr><td data-copy="&#x030e;"><span class="tooltip">&nbsp;&#x030e;<span class="tooltiptext">Unicode: U+030E</span></span></td><td class="dev" data-copy="&#7386;"><span class="tooltip">&#7386;<span class="tooltiptext">Unicode: U+1CDA</span></span></td><td class="s99"><code>š</code></td></tr>
                 </tbody>
              </table>
         </div>
@@ -229,9 +230,13 @@
                     <span class="tooltiptext">Upper case letters; no diacritics</span>
                 </span> 
                 <span class="tooltip">
-                    <a href="https://en.wikipedia.org/wiki/ITRANS">ITRANS</a>
+                    <a href="https://en.wikipedia.org/wiki/ITRANS">ITRANS</a>,
                     <span class="tooltiptext">An ASCII transliteration scheme for Indic scripts</span>
                 </span> 
+                <span class="tooltip">
+                    <a href="index.htm">Sanskrit 99</a>
+                    <span class="tooltiptext">Legacy 8-bit encoding for Itranslator 99 / Sanskrit 99 fonts</span>
+                </span>
             </p>
         </div>
 
@@ -244,7 +249,7 @@
     <!- - - - - - - - - - - -  - - - - - - -  - - - - - - - - - -->
 
 <!-- Javascripts -->
-<script src="a/java/audioPlay.js"></script>
+<script src="a/java/alphabetCopy.js"></script>
 
 
 <!-- StatCounter  -->

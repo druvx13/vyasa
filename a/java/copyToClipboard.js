@@ -26,7 +26,7 @@ function copyRoman() {
     const romBox = document.getElementById('romout');
     const btn = document.getElementById('copy-rom-btn');
     
-    const textToCopy = romBox.innerText.includes("appear in this box") ? "" : romBox.innerText;
+    const textToCopy = (romBox.dataset.rawText !== undefined) ? romBox.dataset.rawText : (romBox.innerText.includes("appear in this box") ? "" : romBox.innerText);
 
     if (textToCopy.trim() === "") return;
 
@@ -69,6 +69,7 @@ function clearDevanagari() {
 function clearRoman() {
     document.getElementById('devin').value = '';
     document.getElementById('romout').innerHTML = '<div class="OutputPlaceholder">Roman transliteration will appear in this box when Devan\u0101gar\u012B is typed or pasted in the box above.</div>';
+    delete document.getElementById('romout').dataset.rawText;
 
 
     	const btn = document.getElementById("clear-rom-btn");
