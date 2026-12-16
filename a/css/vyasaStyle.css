@@ -757,7 +757,13 @@ textarea:focus {
 
 .output-actions {
     display: flex;
+    flex-wrap: wrap;
     gap: 0.5rem;
+    align-items: center;
+}
+.download-btn {
+    min-width: auto;
+    padding: 7.5px 14px;
 }
 
 @media (max-width: 900px) {
