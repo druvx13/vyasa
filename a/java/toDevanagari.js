@@ -187,7 +187,7 @@ function toDevanagari() {
       ["a", "अ", ""], ["i", "इ", "ि"], ["u", "उ", "ु"], ["e", "ए", "े"], ["o", "ओ", "ो"]
     ];
     var itxCons = [
-      ["kSh", "क्ष"], ["kS", "क्ष"], ["x", "क्ष"],
+      ["kSha", "क्ष"], ["kSh", "क्ष"], ["kS", "क्ष"], ["x", "क्ष"],
       ["j~n", "ज्ञ"], ["GY", "ज्ञ"], ["dny", "ज्ञ"],
       ["shh", "ष"], ["Sh", "ष"], ["sh", "श"], ["S", "श"],
       ["chh", "छ"], ["Ch", "छ"], ["ch", "च"], ["c", "च"],
@@ -206,7 +206,7 @@ function toDevanagari() {
       ["M", "ं"], ["H", "ः"], [".c", "ॅ"], ["'", "॑"], ["_", "॒"]
     ];
     result = convertWithTables(inp, itxVowels, itxCons, itxMarks, [
-      [/AUM|OM/g, "ॐ"]
+      [/AUM|OM/g, "ॐ"], [/SRI/g, "श्री"]
     ], { lowercase: false, explicitVirama: ".h", preserveHash: true });
   } else if (transChoice === "ISO") {
     // ISO 15919:2001 official standard
