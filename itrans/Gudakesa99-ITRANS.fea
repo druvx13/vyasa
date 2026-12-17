@@ -1,16 +1,15 @@
 languagesystem DFLT dflt;
 languagesystem latn dflt;
 
-@BASE_GLYPHS = [gha i_dv ii_dv u_dv nga ya_half_alt pha_half dya danda hyphen ddanda zero_dv one_dv two_dv three_dv four_dv five_dv six_dv seven_dv eight_dv nine_dv ssa_half ssa avagraha visarga e_dv a_dv ba_half ca_half cha ddha ga_half jha ii_matra ja_half ka_half la_half ma_half na_half kha_half pa_half ttha sa_half ta_half va_half tha_half dha_half ya_half sha_half nna r_dv kssa uu_dv bha_half om_dv aa_matra ba ca da dda ga ha i_matra ja ka la ma na kha pa tta ra sa ta va tha dha ya sha nna_half nya jnya o_matra au_matra shirorekha_ext gra l_dv ll_dv lla_dv rr_dv kla softhyphen tta_conj_alt kra kra_alt2 kra_alt3 kta khra gna periodcentered gha_half ghna ghra ngka ngga cca jja jra chra nyca nyja_alt nyja tta_conj tta_conj_half tna tra tra_half bha du duu dga dgra dda_conj ddha_conj dna dbha dma dba dra dvya dva dhna dhra ntra nna_conj nna_conj_half nra pta pna pra_alt pra pha bja bna bra bhna bhra mna mra ru ruu vna vra shca shna shra shla shva ssatta ssattha stra sna sra hu huu hr kssa_half hna hma hya hva hra ngkha kka hnna Zcaron zcaron ddha_conj_alt mu1 lla hla ngka_alt ttatta ka_lvowel da_half candrabindu_virama glottal_stop_dv kra_alt1 Euro ddhya periodcentered.1 candra_o_matra aa_dv ai_dv candra_e_dv candra_o_dv o_dv au_dv ka_nukta kha_nukta ga_nukta ja_nukta dda_nukta ddha_nukta pha_nukta ya_nukta space exclam quotedbl numbersign quotesingle parenleft parenright comma period slash zero one two three four five six seven eight nine colon semicolon question bracketleft bracketright asciicircum underscore bar asciitilde itx_A itx_B itx_C itx_D itx_E itx_F itx_G itx_H itx_I itx_J itx_K itx_L itx_M itx_N itx_O itx_P itx_Q itx_R itx_S itx_T itx_U itx_V itx_W itx_X itx_Y itx_Z itx_a itx_b itx_c itx_d itx_e itx_f itx_g itx_h itx_i itx_j itx_k itx_l itx_m itx_n itx_o itx_p itx_q itx_r itx_s itx_t itx_u itx_v itx_w itx_x itx_y itx_z tok_ka tok_kha tok_ga tok_gha tok_nga tok_ca tok_cha tok_ja tok_jha tok_nya tok_tta tok_ttha tok_dda tok_ddha tok_nna tok_ta tok_tha tok_da tok_dha tok_na tok_pa tok_pha tok_ba tok_bha tok_ma tok_ya tok_ra tok_la tok_lla tok_va tok_sha tok_ssa tok_sa tok_ha tok_ka_nukta tok_kha_nukta tok_ga_nukta tok_ja_nukta tok_dda_nukta tok_ddha_nukta tok_pha_nukta tok_ya_nukta tok_ka_hal tok_kha_hal tok_ga_hal tok_gha_hal tok_nga_hal tok_ca_hal tok_cha_hal tok_ja_hal tok_jha_hal tok_nya_hal tok_tta_hal tok_ttha_hal tok_dda_hal tok_ddha_hal tok_nna_hal tok_ta_hal tok_tha_hal tok_da_hal tok_dha_hal tok_na_hal tok_pa_hal tok_pha_hal tok_ba_hal tok_bha_hal tok_ma_hal tok_ya_hal tok_ra_hal tok_la_hal tok_lla_hal tok_va_hal tok_sha_hal tok_ssa_hal tok_sa_hal tok_ha_hal tok_ka_nukta_hal tok_kha_nukta_hal tok_ga_nukta_hal tok_ja_nukta_hal tok_dda_nukta_hal tok_ddha_nukta_hal tok_pha_nukta_hal tok_ya_nukta_hal tok_a tok_aa tok_i tok_ii tok_u tok_uu tok_r tok_rr tok_l tok_ll tok_e tok_ai tok_o tok_au tok_ec tok_oc tok_kssa tok_jnya tok_sri tok_virama_exp reph_pre _swr_ba_half _swr_bha_half _swr_ca_half _swr_da_half _swr_dha_half _swr_ga_half _swr_gha_half _swr_ja_half _swr_ka_half _swr_kha_half _swr_kssa_half _swr_la_half _swr_ma_half _swr_na_half _swr_nna_conj_half _swr_nna_half _swr_pa_half _swr_pha_half _swr_sa_half _swr_sha_half _swr_ssa_half _swr_ta_half _swr_tha_half _swr_tra_half _swr_tta_conj_half _swr_va_half _swr_ya_half _swr_ya_half_alt _swr_Euro _swr_Zcaron _swr_ba _swr_bha _swr_bhna _swr_bhra _swr_bja _swr_bna _swr_bra _swr_ca _swr_cca _swr_cha _swr_chra _swr_da _swr_dba _swr_dbha _swr_dda _swr_dda_conj _swr_dda_nukta _swr_ddha _swr_ddha_conj _swr_ddha_conj_alt _swr_ddha_nukta _swr_ddhya _swr_dga _swr_dgra _swr_dha _swr_dhna _swr_dhra _swr_dma _swr_dna _swr_dra _swr_du _swr_duu _swr_dva _swr_dvya _swr_dya _swr_ga _swr_ga_nukta _swr_gha _swr_ghna _swr_ghra _swr_gna _swr_gra _swr_ha _swr_hla _swr_hma _swr_hna _swr_hnna _swr_hr _swr_hra _swr_hu _swr_huu _swr_hva _swr_hya _swr_ja _swr_ja_nukta _swr_jha _swr_jja _swr_jnya _swr_jra _swr_ka _swr_ka_lvowel _swr_ka_nukta _swr_kha _swr_kha_nukta _swr_khra _swr_kka _swr_kla _swr_kra _swr_kra_alt1 _swr_kra_alt2 _swr_kra_alt3 _swr_kssa _swr_kta _swr_la _swr_lla _swr_ma _swr_mna _swr_mra _swr_mu1 _swr_na _swr_nga _swr_ngga _swr_ngka _swr_ngka_alt _swr_ngkha _swr_nna _swr_nna_conj _swr_nra _swr_ntra _swr_nya _swr_nyca _swr_nyja _swr_nyja_alt _swr_pa _swr_periodcentered.1 _swr_pha _swr_pha_nukta _swr_pna _swr_pra _swr_pra_alt _swr_pta _swr_ra _swr_ru _swr_ruu _swr_sa _swr_sha _swr_shca _swr_shirorekha_ext _swr_shla _swr_shna _swr_shra _swr_shva _swr_sna _swr_sra _swr_ssa _swr_ssatta _swr_ssattha _swr_stra _swr_ta _swr_tha _swr_tna _swr_tra _swr_tta _swr_tta_conj _swr_tta_conj_alt _swr_ttatta _swr_ttha _swr_va _swr_vna _swr_vra _swr_ya _swr_ya_nukta _swr_zcaron _swr_aa_matra _swr_i_matra _swr_ii_matra _swr_u_matra _swr_uu_matra _swr_r_matra _swr_rr_matra _swr_l_matra _swr_e_matra _swr_ai_matra _swr_o_matra _swr_au_matra _swr_candra_e_matra _swr_candra_o_matra _swi_ba_half _swi_bha_half _swi_ca_half _swi_da_half _swi_dha_half _swi_ga_half _swi_gha_half _swi_ja_half _swi_ka_half _swi_kha_half _swi_kssa_half _swi_la_half _swi_ma_half _swi_na_half _swi_nna_conj_half _swi_nna_half _swi_pa_half _swi_pha_half _swi_sa_half _swi_sha_half _swi_ssa_half _swi_ta_half _swi_tha_half _swi_tra_half _swi_tta_conj_half _swi_va_half _swi_ya_half _swi_ya_half_alt _swi_Euro _swi_Zcaron _swi_ba _swi_bha _swi_bhna _swi_bhra _swi_bja _swi_bna _swi_bra _swi_ca _swi_cca _swi_cha _swi_chra _swi_da _swi_dba _swi_dbha _swi_dda _swi_dda_conj _swi_dda_nukta _swi_ddha _swi_ddha_conj _swi_ddha_conj_alt _swi_ddha_nukta _swi_ddhya _swi_dga _swi_dgra _swi_dha _swi_dhna _swi_dhra _swi_dma _swi_dna _swi_dra _swi_du _swi_duu _swi_dva _swi_dvya _swi_dya _swi_ga _swi_ga_nukta _swi_gha _swi_ghna _swi_ghra _swi_gna _swi_gra _swi_ha _swi_hla _swi_hma _swi_hna _swi_hnna _swi_hr _swi_hra _swi_hu _swi_huu _swi_hva _swi_hya _swi_ja _swi_ja_nukta _swi_jha _swi_jja _swi_jnya _swi_jra _swi_ka _swi_ka_lvowel _swi_ka_nukta _swi_kha _swi_kha_nukta _swi_khra _swi_kka _swi_kla _swi_kra _swi_kra_alt1 _swi_kra_alt2 _swi_kra_alt3 _swi_kssa _swi_kta _swi_la _swi_lla _swi_ma _swi_mna _swi_mra _swi_mu1 _swi_na _swi_nga _swi_ngga _swi_ngka _swi_ngka_alt _swi_ngkha _swi_nna _swi_nna_conj _swi_nra _swi_ntra _swi_nya _swi_nyca _swi_nyja _swi_nyja_alt _swi_pa _swi_periodcentered.1 _swi_pha _swi_pha_nukta _swi_pna _swi_pra _swi_pra_alt _swi_pta _swi_ra _swi_ru _swi_ruu _swi_sa _swi_sha _swi_shca _swi_shirorekha_ext _swi_shla _swi_shna _swi_shra _swi_shva _swi_sna _swi_sra _swi_ssa _swi_ssatta _swi_ssattha _swi_stra _swi_ta _swi_tha _swi_tna _swi_tra _swi_tta _swi_tta_conj _swi_tta_conj_alt _swi_ttatta _swi_ttha _swi_va _swi_vna _swi_vra _swi_ya _swi_ya_nukta _swi_zcaron];
+@BASE_GLYPHS = [gha i_dv ii_dv u_dv nga ya_half_alt pha_half dya danda hyphen ddanda zero_dv one_dv two_dv three_dv four_dv five_dv six_dv seven_dv eight_dv nine_dv ssa_half ssa avagraha visarga e_dv a_dv ba_half ca_half cha ddha ga_half jha ii_matra ja_half ka_half la_half ma_half na_half kha_half pa_half ttha sa_half ta_half va_half tha_half dha_half ya_half sha_half nna r_dv kssa uu_dv bha_half om_dv aa_matra ba ca da dda ga ha i_matra ja ka la ma na kha pa tta ra sa ta va tha dha ya sha nna_half nya jnya o_matra au_matra shirorekha_ext gra l_dv ll_dv lla_dv rr_dv kla softhyphen tta_conj_alt kra kra_alt2 kra_alt3 kta khra gna periodcentered gha_half ghna ghra ngka ngga cca jja jra chra nyca nyja_alt nyja tta_conj tta_conj_half tna tra tra_half bha du duu dga dgra dda_conj ddha_conj dna dbha dma dba dra dvya dva dhna dhra ntra nna_conj nna_conj_half nra pta pna pra_alt pra pha bja bna bra bhna bhra mna mra ru ruu vna vra shca shna shra shla shva ssatta ssattha stra sna sra hu huu hr kssa_half hna hma hya hva hra ngkha kka hnna Zcaron zcaron ddha_conj_alt mu1 lla hla ngka_alt ttatta ka_lvowel da_half candrabindu_virama glottal_stop_dv kra_alt1 Euro ddhya periodcentered.1 candra_o_matra aa_dv ai_dv candra_e_dv candra_o_dv o_dv au_dv ka_nukta kha_nukta ga_nukta ja_nukta dda_nukta ddha_nukta pha_nukta ya_nukta space exclam quotedbl numbersign quotesingle parenleft parenright comma period slash zero one two three four five six seven eight nine colon semicolon question bracketleft bracketright asciicircum underscore bar asciitilde itx_A itx_B itx_C itx_D itx_E itx_F itx_G itx_H itx_I itx_J itx_K itx_L itx_M itx_N itx_O itx_P itx_Q itx_R itx_S itx_T itx_U itx_V itx_W itx_X itx_Y itx_Z itx_a itx_b itx_c itx_d itx_e itx_f itx_g itx_h itx_i itx_j itx_k itx_l itx_m itx_n itx_o itx_p itx_q itx_r itx_s itx_t itx_u itx_v itx_w itx_x itx_y itx_z tok_ka tok_kha tok_ga tok_gha tok_nga tok_ca tok_cha tok_ja tok_jha tok_nya tok_tta tok_ttha tok_dda tok_ddha tok_nna tok_ta tok_tha tok_da tok_dha tok_na tok_pa tok_pha tok_ba tok_bha tok_ma tok_ya tok_ra tok_la tok_lla tok_va tok_sha tok_ssa tok_sa tok_ha tok_ka_nukta tok_kha_nukta tok_ga_nukta tok_ja_nukta tok_dda_nukta tok_ddha_nukta tok_pha_nukta tok_ya_nukta tok_ka_hal tok_kha_hal tok_ga_hal tok_gha_hal tok_nga_hal tok_ca_hal tok_cha_hal tok_ja_hal tok_jha_hal tok_nya_hal tok_tta_hal tok_ttha_hal tok_dda_hal tok_ddha_hal tok_nna_hal tok_ta_hal tok_tha_hal tok_da_hal tok_dha_hal tok_na_hal tok_pa_hal tok_pha_hal tok_ba_hal tok_bha_hal tok_ma_hal tok_ya_hal tok_ra_hal tok_la_hal tok_lla_hal tok_va_hal tok_sha_hal tok_ssa_hal tok_sa_hal tok_ha_hal tok_ka_nukta_hal tok_kha_nukta_hal tok_ga_nukta_hal tok_ja_nukta_hal tok_dda_nukta_hal tok_ddha_nukta_hal tok_pha_nukta_hal tok_ya_nukta_hal tok_a tok_aa tok_i tok_ii tok_u tok_uu tok_r tok_rr tok_l tok_ll tok_e tok_ai tok_o tok_au tok_ec tok_oc tok_kssa tok_jnya tok_sri tok_virama_exp reph_pre vir_half _swr_ba_half _swr_bha_half _swr_ca_half _swr_da_half _swr_dha_half _swr_ga_half _swr_gha_half _swr_ja_half _swr_ka_half _swr_kha_half _swr_kssa_half _swr_la_half _swr_ma_half _swr_na_half _swr_nna_conj_half _swr_nna_half _swr_pa_half _swr_pha_half _swr_sa_half _swr_sha_half _swr_ssa_half _swr_ta_half _swr_tha_half _swr_tra_half _swr_tta_conj_half _swr_va_half _swr_ya_half _swr_ya_half_alt _swr_Euro _swr_Zcaron _swr_ba _swr_bha _swr_bhna _swr_bhra _swr_bja _swr_bna _swr_bra _swr_ca _swr_cca _swr_cha _swr_chra _swr_da _swr_dba _swr_dbha _swr_dda _swr_dda_conj _swr_dda_nukta _swr_ddha _swr_ddha_conj _swr_ddha_conj_alt _swr_ddha_nukta _swr_ddhya _swr_dga _swr_dgra _swr_dha _swr_dhna _swr_dhra _swr_dma _swr_dna _swr_dra _swr_du _swr_duu _swr_dva _swr_dvya _swr_dya _swr_ga _swr_ga_nukta _swr_gha _swr_ghna _swr_ghra _swr_gna _swr_gra _swr_ha _swr_hla _swr_hma _swr_hna _swr_hnna _swr_hr _swr_hra _swr_hu _swr_huu _swr_hva _swr_hya _swr_ja _swr_ja_nukta _swr_jha _swr_jja _swr_jnya _swr_jra _swr_ka _swr_ka_lvowel _swr_ka_nukta _swr_kha _swr_kha_nukta _swr_khra _swr_kka _swr_kla _swr_kra _swr_kra_alt1 _swr_kra_alt2 _swr_kra_alt3 _swr_kssa _swr_kta _swr_la _swr_lla _swr_ma _swr_mna _swr_mra _swr_mu1 _swr_na _swr_nga _swr_ngga _swr_ngka _swr_ngka_alt _swr_ngkha _swr_nna _swr_nna_conj _swr_nra _swr_ntra _swr_nya _swr_nyca _swr_nyja _swr_nyja_alt _swr_pa _swr_periodcentered.1 _swr_pha _swr_pha_nukta _swr_pna _swr_pra _swr_pra_alt _swr_pta _swr_ra _swr_ru _swr_ruu _swr_sa _swr_sha _swr_shca _swr_shirorekha_ext _swr_shla _swr_shna _swr_shra _swr_shva _swr_sna _swr_sra _swr_ssa _swr_ssatta _swr_ssattha _swr_stra _swr_ta _swr_tha _swr_tna _swr_tra _swr_tta _swr_tta_conj _swr_tta_conj_alt _swr_ttatta _swr_ttha _swr_va _swr_vna _swr_vra _swr_ya _swr_ya_nukta _swr_zcaron _swr_aa_matra _swr_i_matra _swr_ii_matra _swr_u_matra _swr_uu_matra _swr_r_matra _swr_rr_matra _swr_l_matra _swr_e_matra _swr_ai_matra _swr_o_matra _swr_au_matra _swr_candra_e_matra _swr_candra_o_matra _swi_ba_half _swi_bha_half _swi_ca_half _swi_da_half _swi_dha_half _swi_ga_half _swi_gha_half _swi_ja_half _swi_ka_half _swi_kha_half _swi_kssa_half _swi_la_half _swi_ma_half _swi_na_half _swi_nna_conj_half _swi_nna_half _swi_pa_half _swi_pha_half _swi_sa_half _swi_sha_half _swi_ssa_half _swi_ta_half _swi_tha_half _swi_tra_half _swi_tta_conj_half _swi_va_half _swi_ya_half _swi_ya_half_alt _swi_Euro _swi_Zcaron _swi_ba _swi_bha _swi_bhna _swi_bhra _swi_bja _swi_bna _swi_bra _swi_ca _swi_cca _swi_cha _swi_chra _swi_da _swi_dba _swi_dbha _swi_dda _swi_dda_conj _swi_dda_nukta _swi_ddha _swi_ddha_conj _swi_ddha_conj_alt _swi_ddha_nukta _swi_ddhya _swi_dga _swi_dgra _swi_dha _swi_dhna _swi_dhra _swi_dma _swi_dna _swi_dra _swi_du _swi_duu _swi_dva _swi_dvya _swi_dya _swi_ga _swi_ga_nukta _swi_gha _swi_ghna _swi_ghra _swi_gna _swi_gra _swi_ha _swi_hla _swi_hma _swi_hna _swi_hnna _swi_hr _swi_hra _swi_hu _swi_huu _swi_hva _swi_hya _swi_ja _swi_ja_nukta _swi_jha _swi_jja _swi_jnya _swi_jra _swi_ka _swi_ka_lvowel _swi_ka_nukta _swi_kha _swi_kha_nukta _swi_khra _swi_kka _swi_kla _swi_kra _swi_kra_alt1 _swi_kra_alt2 _swi_kra_alt3 _swi_kssa _swi_kta _swi_la _swi_lla _swi_ma _swi_mna _swi_mra _swi_mu1 _swi_na _swi_nga _swi_ngga _swi_ngka _swi_ngka_alt _swi_ngkha _swi_nna _swi_nna_conj _swi_nra _swi_ntra _swi_nya _swi_nyca _swi_nyja _swi_nyja_alt _swi_pa _swi_periodcentered.1 _swi_pha _swi_pha_nukta _swi_pna _swi_pra _swi_pra_alt _swi_pta _swi_ra _swi_ru _swi_ruu _swi_sa _swi_sha _swi_shca _swi_shirorekha_ext _swi_shla _swi_shna _swi_shra _swi_shva _swi_sna _swi_sra _swi_ssa _swi_ssatta _swi_ssattha _swi_stra _swi_ta _swi_tha _swi_tna _swi_tra _swi_tta _swi_tta_conj _swi_tta_conj_alt _swi_ttatta _swi_ttha _swi_va _swi_vna _swi_vra _swi_ya _swi_ya_nukta _swi_zcaron];
 @MARK_GLYPHS = [virama virama_low virama_alt l_matra r_matra r_matra_alt r_matra_low rr_matra rr_matra_alt rr_matra_low u_matra u_matra_low u_matra_alt uu_matra uu_matra_low uu_matra_alt e_matra ai_matra candra_e_matra anusvara anusvara_alt candrabindu reph reph_alt reph_anusvara nukta nukta_alt udatta anudatta double_svarita rakar];
 table GDEF {
   GlyphClassDef @BASE_GLYPHS, [], @MARK_GLYPHS, [];
 } GDEF;
 
 @TOK_CONS = [tok_ka tok_kha tok_ga tok_gha tok_nga tok_ca tok_cha tok_ja tok_jha tok_nya tok_tta tok_ttha tok_dda tok_ddha tok_nna tok_ta tok_tha tok_da tok_dha tok_na tok_pa tok_pha tok_ba tok_bha tok_ma tok_ya tok_ra tok_la tok_lla tok_va tok_sha tok_ssa tok_sa tok_ha tok_ka_nukta tok_kha_nukta tok_ga_nukta tok_ja_nukta tok_dda_nukta tok_ddha_nukta tok_pha_nukta tok_ya_nukta];
-@TOK_VOW_MATRA = [tok_aa tok_i tok_ii tok_u tok_uu tok_r tok_rr tok_l tok_ll tok_e tok_ai tok_o tok_au tok_ec tok_oc];
 @DEVA_MATRAS = [aa_matra i_matra ii_matra u_matra uu_matra r_matra rr_matra l_matra e_matra ai_matra o_matra au_matra candra_e_matra candra_o_matra];
-@DEVA_CONS = [ka kha ga gha nga ca cha ja jha nya tta ttha dda ddha nna ta tha da dha na pa pha ba bha ma ya ra la lla_dv va sha ssa sa ha ka_nukta kha_nukta ga_nukta ja_nukta dda_nukta ddha_nukta pha_nukta ya_nukta];
+@DEVA_FOLLOW = [ba ba_half bha bha_half bhra bra ca ca_half cha chra da da_half dda dda_nukta ddha ddha_nukta dgra dha dha_half dhra dra ga ga_half ga_nukta gha gha_half ghra gra ha hra ja ja_half ja_nukta jha jnya jra ka ka_half ka_nukta kha kha_half kha_nukta khra kra kssa kssa_half la la_half lla_dv ma ma_half mra na na_half nga nna nna_conj_half nna_half nra ntra nya pa pa_half pha pha_half pha_nukta pra ra sa sa_half sha sha_half shra sra ssa ssa_half stra ta ta_half tha tha_half tra tra_half tta tta_conj_half ttha va va_half vra ya ya_half ya_half_alt ya_nukta];
 
 lookup ITX_TOK_LIG {
   sub itx_A itx_U itx_M by om_dv;
@@ -403,7 +402,7 @@ lookup DEVA_CCMP_AKHN {
 
 lookup DEVA_REPH_MARK {
   ignore sub virama ra' virama';
-  sub ra' virama' @DEVA_CONS by reph_pre;
+  sub ra' virama' @DEVA_FOLLOW by reph_pre;
 } DEVA_REPH_MARK;
 
 lookup DEVA_RKRF {
@@ -430,34 +429,46 @@ lookup DEVA_RKRF {
   sub sa virama ta virama ra by stra;
 } DEVA_RKRF;
 
+lookup DEVA_BLWF_VATU {
+  sub virama ra by rakar;
+} DEVA_BLWF_VATU;
+
+lookup DEVA_HALF_MARK {
+  sub virama' @DEVA_FOLLOW by vir_half;
+} DEVA_HALF_MARK;
+
 lookup DEVA_HALF {
-  sub kssa virama by kssa_half;
-  sub tta_conj virama by tta_conj_half;
-  sub tra virama by tra_half;
-  sub nna_conj virama by nna_conj_half;
-  sub ka virama by ka_half;
-  sub kha virama by kha_half;
-  sub ga virama by ga_half;
-  sub gha virama by gha_half;
-  sub ca virama by ca_half;
-  sub ja virama by ja_half;
-  sub nna virama by nna_half;
-  sub ta virama by ta_half;
-  sub tha virama by tha_half;
-  sub dha virama by dha_half;
-  sub na virama by na_half;
-  sub pa virama by pa_half;
-  sub pha virama by pha_half;
-  sub ba virama by ba_half;
-  sub bha virama by bha_half;
-  sub ma virama by ma_half;
-  sub ya virama by ya_half;
-  sub la virama by la_half;
-  sub va virama by va_half;
-  sub sha virama by sha_half;
-  sub ssa virama by ssa_half;
-  sub sa virama by sa_half;
+  sub kssa vir_half by kssa_half;
+  sub tta_conj vir_half by tta_conj_half;
+  sub tra vir_half by tra_half;
+  sub nna_conj vir_half by nna_conj_half;
+  sub ka vir_half by ka_half;
+  sub kha vir_half by kha_half;
+  sub ga vir_half by ga_half;
+  sub gha vir_half by gha_half;
+  sub ca vir_half by ca_half;
+  sub ja vir_half by ja_half;
+  sub nna vir_half by nna_half;
+  sub ta vir_half by ta_half;
+  sub tha vir_half by tha_half;
+  sub dha vir_half by dha_half;
+  sub na vir_half by na_half;
+  sub pa vir_half by pa_half;
+  sub pha vir_half by pha_half;
+  sub ba vir_half by ba_half;
+  sub bha vir_half by bha_half;
+  sub ma vir_half by ma_half;
+  sub ya vir_half by ya_half;
+  sub la vir_half by la_half;
+  sub va vir_half by va_half;
+  sub sha vir_half by sha_half;
+  sub ssa vir_half by ssa_half;
+  sub sa vir_half by sa_half;
 } DEVA_HALF;
+
+lookup DEVA_VIR_CLEANUP {
+  sub vir_half by virama;
+} DEVA_VIR_CLEANUP;
 
 lookup DEVA_CJCT {
   sub da virama ga virama ra by dgra;
@@ -1371,7 +1382,10 @@ feature calt {
   lookup DEVA_CCMP_AKHN;
   lookup DEVA_REPH_MARK;
   lookup DEVA_RKRF;
+  lookup DEVA_BLWF_VATU;
+  lookup DEVA_HALF_MARK;
   lookup DEVA_HALF;
+  lookup DEVA_VIR_CLEANUP;
   lookup DEVA_CJCT;
   lookup DEVA_REPH_PACK_H;
   lookup DEVA_REPH_UNPACK_H;
@@ -1405,7 +1419,10 @@ feature calt {
   lookup DEVA_CCMP_AKHN;
   lookup DEVA_REPH_MARK;
   lookup DEVA_RKRF;
+  lookup DEVA_BLWF_VATU;
+  lookup DEVA_HALF_MARK;
   lookup DEVA_HALF;
+  lookup DEVA_VIR_CLEANUP;
   lookup DEVA_CJCT;
   lookup DEVA_REPH_PACK_H;
   lookup DEVA_REPH_UNPACK_H;
