@@ -1,302 +1,212 @@
-﻿<!DOCTYPE html>
-<html lang="en-gb">
+<!DOCTYPE html>
+<html lang="en-GB">
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Vyāsa: Convert Between Sanskrit Roman Transliteration and Devanāgarī</title>
-
-<link rel="icon" type="image/x-icon" href="a/img/fava.png">
-
-<meta name="description" content="Vyāsa is a free tool for converting text between Sanskrit Roman transliteration and Devanāgarī, with support for Vedic svaras.">
-
-<meta name="keywords" content="IAST, ISO 15919, Harvard-Kyoto, ITRANS, Sanskrit, Devanagari, conversion, convert, transliteration, transliterate, Roman">
-
-<!-- CSS -->
-<link href="a/css/vyasaStyle.css" rel="stylesheet">
-
-<script defer="" src="script.js" data-website-id="f58230ca-f4c3-4afd-86f8-720978766f1e"></script>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Vyāsa: Sanskrit Text Converter — IAST, ISO 15919, Harvard-Kyoto, ITRANS &amp; Sanskrit 99</title>
+  <link rel="icon" type="image/x-icon" href="a/img/fava.png">
+  <meta name="description" content="Vyāsa is a free, offline-capable tool for converting text between Devanāgarī and IAST, ISO 15919, Harvard-Kyoto, ITRANS (v5.30), and Sanskrit 99, with Vedic svara support.">
+  <meta name="keywords" content="IAST, ISO 15919, Harvard-Kyoto, ITRANS, Sanskrit 99, Sanskrit, Devanagari, conversion, transliteration, Vedic svaras">
+  <link href="a/css/vyasaStyle.css" rel="stylesheet">
+  <script defer src="script.js" data-website-id="f58230ca-f4c3-4afd-86f8-720978766f1e"></script>
+  <script defer src="a/java/vyasaFunctions.js"></script>
+  <script defer src="a/java/fontSize.js"></script>
+  <script defer src="a/java/sanskrit99.js"></script>
+  <script defer src="a/java/toDevanagari.js"></script>
+  <script defer src="a/java/toRoman.js"></script>
+  <script defer src="a/java/selectDropDowns.js"></script>
+  <script defer src="a/java/copyToClipboard.js"></script>
+  <script defer src="a/java/downloadOutput.js"></script>
 </head>
 <body>
-    
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<main id="container">
+  <nav class="top-toolbar" aria-label="Primary">
+    <div class="nav-links">
+      <a href="index.htm" class="active" aria-current="page">Converter</a>
+      <a href="alphabet.html">Alphabet</a>
+      <a href="keyboards.html">Keyboards</a>
+    </div>
+  </nav>
 
-	<nav class="top-toolbar">
-	  <div class="nav-links">
-	    <a href="index.htm" class="active"><span>Converter</span></a>
-	    <a href="alphabet.html"><span>Alphabet</span></a>
-	    <a href="keyboards.html"><span>Keyboards</span></a>
-	  </div>
-	</nav>
-
-
-    <header class="app-header">
+  <header class="app-header">
     <a href="index.htm">
-        <h1>Vyāsa</h1>
-        <p class="tagline">Sanskrit Text Converter</p>
+      <h1>Vyāsa</h1>
+      <p class="tagline">Sanskrit Text Converter</p>
     </a>
-	</header>
-	
+  </header>
 
-
-<div class="BOX"> 
+  <main id="main-content" class="page-main">
+    <noscript>
+      <div class="intro-card" role="status">
+        <p>Live transliteration requires JavaScript. You can still browse the <a href="alphabet.html">Reference Alphabet</a> and <a href="keyboards.html">Keyboard Guides</a> without JavaScript.</p>
+      </div>
+    </noscript>
 
     <div class="app-workspace">
-        
-        <aside class="settings-sidebar">
-            <h3>Configuration</h3>
-            
-            <div id="controls-RomToDev" class="sidebar-control-group">
-                <div class="custom-select">
-                    <select id="SelectTranSchemeRom">
-                        <option value="LABEL">Roman scheme:</option>
-                        <option value="IAST">IAST</option>
-                        <option value="ISO">ISO 15919</option>
-                        <option value="HK">Harvard-Kyoto</option>
-                        <option value="ITRANS">ITRANS (v5.30)</option>
-                        <option value="S99">Sanskrit 99 (Legacy 8-bit)</option>
-                    </select>
-                </div> 
-                
-                <div class="SelectFont">  
-                    <div class="custom-select">
-                        <select id="SelectRomFont">
-                            <option value="LABEL">Roman font:</option>
-                            <option value="URW Palladio ITU">URW Palladio ITU</option>
-                            <option value="Siddhanta">Siddhanta</option>
-                            <option value="Shobhika">Shobhika</option>
-                            <option value="Chandas">Chandas</option>
-                            <option value="Sanskrit 99 Legacy">Sanskrit 99 Legacy</option>
-                            <option value="Ancient Sanskrit 99 Legacy">Ancient Sanskrit 99 Legacy</option>
-                            <option value="Gudakesa 99 Legacy">Gudakesa 99 Legacy</option>
-                            <option value="Santipur 99 Legacy">Santipur 99 Legacy</option>
-                        </select>
-                    </div> 
-                </div>
-
-                <div class="SelectFont">  
-                    <div class="custom-select">
-                        <select id="SelectSansFont">
-                            <option value="LABEL">Devanāgarī font:</option>
-                            <option value="Sanskrit 2003">Sanskrit 2003</option>
-                            <option value="Siddhanta">Siddhanta</option>
-                            <option value="Shobhika">Shobhika</option>
-                            <option value="Chandas">Chandas</option>
-                            <option value="Sanskrit 99 Unicode">Sanskrit 99 Unicode</option>
-                            <option value="Ancient Sanskrit 99 Unicode">Ancient Sanskrit 99 Unicode</option>
-                            <option value="Gudakesa 99 Unicode">Gudakesa 99 Unicode</option>
-                            <option value="Santipur 99 Unicode">Santipur 99 Unicode</option>
-                        </select>
-                    </div> 
-                </div>
-
-                <div class="sliders-vertical-stack">
-                    <div class="slider-control">
-                        <label for="roman-size">Roman Font Size: <span id="roman-val">20px</span></label>
-                        <input type="range" id="roman-size" min="10" max="36" value="20">
-                    </div>
-                    <div class="slider-control">
-                        <label for="dev-size">Devanāgarī Font Size: <span id="dev-val">22px</span></label>
-                        <input type="range" id="dev-size" min="10" max="40" value="22">
-                    </div>
-                </div>
-            </div>
-        </aside>
-
-        <div class="main-canvas">
-        
-        <div class="tabs-row">
-        	<div class="tab">
-            	<button data-umami-event="RomToDev" class="tablinks" onclick="openTab(event, 'RomToDev')" id="defaultOpen">Roman to Devanāgarī</button>
-        	</div>
-        	<div id="btnR" class="tab">
-            	<button data-umami-event="DevToRom" class="tablinks" onclick="openTab(event, 'DevtoRom')">Devanāgarī to Roman</button>
-        	</div>
-        </div>
-        
-    
-        
-            
-            <div id="RomToDev" class="tabcontent">   <!-- rows="5" cols="50" -->
-                <textarea id="romin" rows="5" cols="50" placeholder="Type or paste Roman transliteration text into this box. Devanāgarī will appear in the box below." oninput="toDevanagari()" spellcheck="false" autocorrect="off" autocapitalize="none"></textarea>
-                <div id="devout"><div class="OutputPlaceholder">Devanāgarī will appear in this box when Roman Transliteration is typed or pasted in the box above.</div></div>
-				
-				
-				<div class="output-actions">
-					    <button id="copy-dev-btn" class="copy-button" onclick="copyDevanagari()" data-umami-event="CopyDevOut">
-					        Copy output to clipboard
-					    </button>
-					    <button id="clear-dev-btn" class="copy-button" onclick="clearDevanagari()" data-umami-event="ClearDevOut">
-					        Delete input
-					    </button>
-					    <button class="copy-button download-btn" onclick="downloadOutput('devout', 'txt')">Download TXT</button>
-					    <button class="copy-button download-btn" onclick="downloadOutput('devout', 'pdf')">Download PDF</button>
-					    <button class="copy-button download-btn" onclick="downloadOutput('devout', 'png')">Download PNG</button>
-					    <button class="copy-button download-btn" onclick="downloadOutput('devout', 'html')">Download HTML</button>
-            	</div>
-            	
+      <aside aria-label="Converter configuration">
+        <details class="settings-sidebar" open>
+          <summary class="settings-summary">Configuration</summary>
+          <div id="controls-RomToDev" class="sidebar-control-group">
+            <div class="field-group">
+              <label class="field-label" for="SelectTranSchemeRom">Roman scheme</label>
+              <select id="SelectTranSchemeRom" class="native-select">
+                <option value="IAST" selected>IAST</option>
+                <option value="ISO">ISO 15919</option>
+                <option value="HK">Harvard-Kyoto</option>
+                <option value="ITRANS">ITRANS (v5.30)</option>
+                <option value="S99">Sanskrit 99 (Legacy 8-bit)</option>
+              </select>
             </div>
 
-            <div id="DevtoRom" class="tabcontent">
-                <textarea id="devin" rows="5" cols="50" placeholder="Type or paste Devanāgarī text into this box. Roman transliteration will appear in the box below." oninput="toRoman()" spellcheck="false" autocorrect="off" autocapitalize="none"></textarea>
-                <div id="romout"><div class="OutputPlaceholder">Roman transliteration will appear in this box when Devanāgarī is typed or pasted in the box above.</div></div>
-				
-				<div class="output-actions">
-				    <button id="copy-rom-btn" class="copy-button" onclick="copyRoman()" data-umami-event="CopyRomOut">
-				        Copy output to clipboard
-				    </button>
-				    <button id="clear-rom-btn" class="copy-button" onclick="clearRoman()" data-umami-event="ClearRomOut">
-				        Delete input
-				    </button>
-				    <button class="copy-button download-btn" onclick="downloadOutput('romout', 'txt')">Download TXT</button>
-				    <button class="copy-button download-btn" onclick="downloadOutput('romout', 'pdf')">Download PDF</button>
-				    <button class="copy-button download-btn" onclick="downloadOutput('romout', 'png')">Download PNG</button>
-				    <button class="copy-button download-btn" onclick="downloadOutput('romout', 'html')">Download HTML</button>
-				</div>
-				
-			</div>
+            <div class="field-group">
+              <label class="field-label" for="SelectRomFont">Roman font</label>
+              <select id="SelectRomFont" class="native-select">
+                <option value="EB Garamond" selected>EB Garamond</option>
+                <option value="URW Palladio ITU">URW Palladio ITU</option>
+                <option value="Siddhanta">Siddhanta</option>
+                <option value="Shobhika">Shobhika</option>
+                <option value="Chandas">Chandas</option>
+                <option value="Sanskrit 99 Legacy">Sanskrit 99 Legacy</option>
+                <option value="Ancient Sanskrit 99 Legacy">Ancient Sanskrit 99 Legacy</option>
+                <option value="Gudakesa 99 Legacy">Gudakesa 99 Legacy</option>
+                <option value="Santipur 99 Legacy">Santipur 99 Legacy</option>
+              </select>
+            </div>
 
+            <div class="field-group">
+              <label class="field-label" for="SelectSansFont">Devanāgarī font</label>
+              <select id="SelectSansFont" class="native-select">
+                <option value="Sanskrit 2003" selected>Sanskrit 2003</option>
+                <option value="Siddhanta">Siddhanta</option>
+                <option value="Shobhika">Shobhika</option>
+                <option value="Chandas">Chandas</option>
+                <option value="Sanskrit 99 Unicode">Sanskrit 99 Unicode</option>
+                <option value="Ancient Sanskrit 99 Unicode">Ancient Sanskrit 99 Unicode</option>
+                <option value="Gudakesa 99 Unicode">Gudakesa 99 Unicode</option>
+                <option value="Santipur 99 Unicode">Santipur 99 Unicode</option>
+              </select>
+            </div>
+
+            <div class="sliders-vertical-stack">
+              <div class="slider-control">
+                <label for="roman-size">Roman Font Size <span id="roman-val">20px</span></label>
+                <input type="range" id="roman-size" min="12" max="36" value="20">
+              </div>
+              <div class="slider-control">
+                <label for="dev-size">Devanāgarī Font Size <span id="dev-val">22px</span></label>
+                <input type="range" id="dev-size" min="12" max="40" value="22">
+              </div>
+            </div>
+          </div>
+        </details>
+      </aside>
+
+      <section class="main-canvas" aria-label="Transliteration workspace">
+        <div class="tabs-row" role="tablist" aria-label="Conversion direction">
+          <button type="button" id="defaultOpen" role="tab" aria-selected="true" aria-controls="RomToDev" data-umami-event="RomToDev" class="tablinks active" onclick="openTab(event, 'RomToDev')">Roman to Devanāgarī</button>
+          <button type="button" id="btnR-tab" role="tab" aria-selected="false" aria-controls="DevtoRom" tabindex="-1" data-umami-event="DevToRom" class="tablinks" onclick="openTab(event, 'DevtoRom')">Devanāgarī to Roman</button>
         </div>
 
-    </div> 
-        
- 
-	
-	
- <section class="verse-section">
-    <div class="verse-container">
+        <div id="RomToDev" class="tabcontent" role="tabpanel" aria-labelledby="defaultOpen">
+          <div class="converter-io">
+            <label class="io-label" for="romin">Roman transliteration input</label>
+            <textarea id="romin" rows="5" placeholder="Type or paste Roman transliteration text into this box. Devanāgarī will appear below." oninput="toDevanagari()" spellcheck="false" autocorrect="off" autocapitalize="none"></textarea>
 
-            <h3>Salutations to Lord <i>Vyāsa</i></h3>
-           
-           
-            <p class="devanagari"> 
-        
-	    नमोऽस्तु ते व्यास विशालबुद्धे फुल्लारविन्दायतपत्रनेत्र&nbsp;।
-		<br>
-		येन त्वया भारततैलपूर्णः प्रज्वालितो ज्ञानमयप्रदीपः&nbsp;॥
+            <span class="io-label" id="devout-label">Devanāgarī output</span>
+            <div id="devout" class="output-box" role="region" aria-labelledby="devout-label" aria-live="polite" tabindex="0">
+              <div class="OutputPlaceholder">Devanāgarī will appear in this box when Roman transliteration is typed or pasted in the box above.</div>
+            </div>
 
+            <div class="output-actions">
+              <button type="button" id="copy-dev-btn" class="copy-button" onclick="copyDevanagari()" data-umami-event="CopyDevOut">Copy output</button>
+              <button type="button" id="clear-dev-btn" class="copy-button" onclick="clearDevanagari()" data-umami-event="ClearDevOut">Clear input</button>
+              <button type="button" class="copy-button download-btn" onclick="downloadOutput('devout', 'txt')">Download TXT</button>
+              <button type="button" class="copy-button download-btn" onclick="downloadOutput('devout', 'pdf')">Download PDF</button>
+              <button type="button" class="copy-button download-btn" onclick="downloadOutput('devout', 'png')">Download PNG</button>
+              <button type="button" class="copy-button download-btn" onclick="downloadOutput('devout', 'html')">Download HTML</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="DevtoRom" class="tabcontent" role="tabpanel" aria-labelledby="btnR-tab">
+          <div class="converter-io">
+            <label class="io-label" for="devin">Devanāgarī input</label>
+            <textarea id="devin" rows="5" placeholder="Type or paste Devanāgarī text into this box. Roman transliteration will appear below." oninput="toRoman()" spellcheck="false" autocorrect="off" autocapitalize="none"></textarea>
+
+            <span class="io-label" id="romout-label">Roman transliteration output</span>
+            <div id="romout" class="output-box" role="region" aria-labelledby="romout-label" aria-live="polite" tabindex="0">
+              <div class="OutputPlaceholder">Roman transliteration will appear in this box when Devanāgarī is typed or pasted in the box above.</div>
+            </div>
+
+            <div class="output-actions">
+              <button type="button" id="copy-rom-btn" class="copy-button" onclick="copyRoman()" data-umami-event="CopyRomOut">Copy output</button>
+              <button type="button" id="clear-rom-btn" class="copy-button" onclick="clearRoman()" data-umami-event="ClearRomOut">Clear input</button>
+              <button type="button" class="copy-button download-btn" onclick="downloadOutput('romout', 'txt')">Download TXT</button>
+              <button type="button" class="copy-button download-btn" onclick="downloadOutput('romout', 'pdf')">Download PDF</button>
+              <button type="button" class="copy-button download-btn" onclick="downloadOutput('romout', 'png')">Download PNG</button>
+              <button type="button" class="copy-button download-btn" onclick="downloadOutput('romout', 'html')">Download HTML</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="copy-status" class="visually-hidden" aria-live="polite"></div>
+
+    <section class="verse-section" aria-label="Dedication and background">
+      <div class="verse-container">
+        <h2>Salutations to Lord <i>Vyāsa</i></h2>
+        <p class="devanagari" lang="sa">
+          नमोऽस्तु ते व्यास विशालबुद्धे फुल्लारविन्दायतपत्रनेत्र&nbsp;।<br>
+          येन त्वया भारततैलपूर्णः प्रज्वालितो ज्ञानमयप्रदीपः&nbsp;॥
         </p>
-        <p class="iast">
-        namoʼstu te vyāsa viśālabuddhe phullāravindāyatapatranetra,
-			<br>
-		yena tvayā bhāratatailapūrṇaḥ prajvālito jñānamayapradīpaḥ.
+        <p class="iast" lang="sa-Latn">
+          namoʼstu te vyāsa viśālabuddhe phullāravindāyatapatranetra,<br>
+          yena tvayā bhāratatailapūrṇaḥ prajvālito jñānamayapradīpaḥ.
         </p>
         <p class="translation">
-        Salutations unto Lord <i>Vyāsa</i>, of vast intellect, whose eyes are large like the petals of a blossomed lotus. 
-        By whom, filled with the oil of <i>Mahābhārata</i>, the lamp of knowledge was well lit.</p>
+          Salutations unto Lord <i>Vyāsa</i>, of vast intellect, whose eyes are large like the petals of a blossomed lotus. By whom, filled with the oil of <i>Mahābhārata</i>, the lamp of knowledge was well lit.
+        </p>
         <span class="source">— <i>Gītā Dhyānam</i></span>
-    
-	    <div class="about">
-	    <p class="about">
-	    This tool is dedicated to sage <i>Vyāsa</i> of whom it is said that when composing the <i>Bhagavad Gītā</i>, he required a scribe to not only accurately preserve
-	    all 700 verses as he chanted them at speed, but also to fully understand them in all their richness. Using one of his tusks to etch onto palm leaves the verses 
-	    reeled off by <i>Vyāsa</i>, Lord <i>Gaṇeśa</i> himself played the role of that scribe.
-	    </p>
-	    
-	    <p class="about">
-	    This site was inspired from studying <i>Vedānta</i> and Sanskrit at <a href="https://arshavidya.org.uk/">Arsha&nbsp;Vidya&nbsp;UK</a>, an organisation that merits <a href="https://arshavidya.org.uk/donations.php">support</a>.
-	    </p>
-	    </div>
-   
-           
+
+        <div class="about">
+          <p>
+            This tool is dedicated to sage <i>Vyāsa</i>, of whom it is said that when composing the <i>Bhagavad Gītā</i>, he required a scribe to not only accurately preserve all 700 verses as he chanted them at speed, but also to fully understand them in all their richness. Using one of his tusks to etch onto palm leaves the verses reeled off by <i>Vyāsa</i>, Lord <i>Gaṇeśa</i> himself played the role of that scribe.
+          </p>
+          <p>
+            This site was inspired from studying <i>Vedānta</i> and Sanskrit at <a href="https://arshavidya.org.uk/">Arsha&nbsp;Vidya&nbsp;UK</a>, an organisation that merits <a href="https://arshavidya.org.uk/donations.php">support</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="FOOTER">
+    <div class="FOOTER-inner">
+      <p>
+        <strong>Fonts:</strong>
+        <a href="https://www.omkarananda-ashram.org/Sanskrit/itranslator2003.htm">Sanskrit 2003</a>,
+        <a href="https://fonts.google.com/specimen/EB+Garamond">EB Garamond</a>,
+        <a href="http://sanskritweb.net/itrans/index.html#ITU">URW Palladio ITU</a>,
+        <a href="https://svayambhava.blogspot.com/p/siddhanta-devanagariunicode-open-type.html">Siddhanta</a>,
+        <a href="https://github.com/Sandhi-IITBombay/Shobhika">Shobhika</a>,
+        <a href="http://www.sanskritweb.net/cakram/">Chandas</a>,
+        and the modernized 99-series (Sanskrit 99, Ancient Sanskrit 99, Gudakesa 99, Santipur 99 — Unicode &amp; Legacy).
+      </p>
+      <p>
+        <strong>Code mapping:</strong> <a href="https://github.com/somadeva/RomDev">RomDev</a> &middot;
+        <strong>Schemes:</strong>
+        <a href="https://en.wikipedia.org/wiki/International_Alphabet_of_Sanskrit_Transliteration">IAST</a>,
+        <a href="https://en.wikipedia.org/wiki/ISO_15919">ISO 15919</a>,
+        <a href="https://en.wikipedia.org/wiki/Harvard-Kyoto">Harvard-Kyoto</a>,
+        <a href="https://en.wikipedia.org/wiki/ITRANS">ITRANS (v5.30)</a>,
+        <a href="alphabet.html">Sanskrit 99 (8-bit)</a>.
+      </p>
+      <p>
+        Source &amp; feedback: <a href="https://github.com/druvx13/vyasa">github.com/druvx13/vyasa</a>
+      </p>
     </div>
-</section>
-
-
-<div class="FOOTER">
-
-<p>
-	Fonts:
-    <span class="tooltip"><a href="https://www.omkarananda-ashram.org/Sanskrit/itranslator2003.htm">Sanskrit 2003</a>,<span class="tooltiptext">A commonly used Unicode compatible Sanskrit font. Does not accommodate <i>dirgha svarita svara</i>.</span></span>
-    <span class="tooltip"><a href="http://sanskritweb.net/itrans/index.html#ITU">URW Palladio ITU</a>,<span class="tooltiptext">A standard transliteration font with all necessary glyphs</span></span>
-    <span class="tooltip"><a href="https://svayambhava.blogspot.com/p/siddhanta-devanagariunicode-open-type.html">Siddhanta</a>,<span class="tooltiptext">An alternative Unicode compatible Sanskrit font</span></span>
-    <span class="tooltip"><a href="https://github.com/Sandhi-IITBombay/Shobhika">Shobhika</a>,<span class="tooltiptext">Supports <i>anudātta</i>, <i> svarita</i> and <i>dīrgha svarita</i> Vedic svaras. Available on GitHub</span></span> 
-	<span class="tooltip"><a href="http://www.sanskritweb.net/cakram/">Chandas</a><span class="tooltiptext">Chandas font represents a Southern style of Devanagari script.</span></span>
-    
-	<br>
-
-	Code mapping: <span class="tooltip"><a href="https://github.com/somadeva/RomDev">RomDev</a><span class="tooltiptext">The Unicode character conversion is based chiefly on Somadeva's GitHub mapping RomDev</span></span>
-    
-    <br>
-    
-    Transliteration schemes: <span class="tooltip">
-    <a href="https://en.wikipedia.org/wiki/International_Alphabet_of_Sanskrit_Transliteration">IAST</a>,
-    <span class="tooltiptext">International Alphabet of Sanskrit Transliteration</span></span> 
-    
-    <span class="tooltip">
-    <a href="https://en.wikipedia.org/wiki/ISO_15919">ISO 15919</a>,
-    <span class="tooltiptext">Differences from IAST: ē, ō, ṁ, r̥, r̥̄, l̥, l̥̄.</span></span> 
-    
-    <span class="tooltip">
-    <a href="https://en.wikipedia.org/wiki/Harvard-Kyoto">Harvard-Kyoto</a>,
-    <span class="tooltiptext">Upper case letters; no diacritics</span></span> 
-    
-    <span class="tooltip">
-    <a href="https://en.wikipedia.org/wiki/ITRANS">ITRANS</a>
-    <span class="tooltiptext">An ASCII transliteration scheme for Indic scripts</span></span> 
-    
-</p>    
-
-<p>
-<br>
-Contact via <a id="contact-link" href="#">email</a> with any feedback.
-</p> 
-
-</div> <!-- END FOOTER --> 
-    
-    
-</div> <!-- end of BOX -->
-
-
-</main> <!-- end of container -->	
-	
-	
-
-   
-    
-    
-    <!-- - - - - - - - - - -  - - - - - - - - - - - - - - - - - ->
-    <!- - - - - - - - -       Javascripts      - - - - - - - - - - ->
-    <!- - - - - - - - - - - -  - - - - - - -  - - - - - - - - - -->
-
-<!-- Javascripts -->
-<script src="a/java/vyasaFunctions.js"></script>
-<script src="a/java/fontSize.js"></script> 
-<script src="a/java/sanskrit99.js"></script>
-<script src="a/java/toDevanagari.js"></script>
-<script src="a/java/toRoman.js"></script> 
-<script src="a/java/selectDropDowns.js"></script>
-<script src="a/java/copyToClipboard.js"></script>
-<script src="a/java/downloadOutput.js"></script> <!-- includes delete input javascript --> 
-<script src="a/java/contact.js"></script>
-
-<!-- Default tab is 'defaultOpen'; -->
-<script>
-document.getElementById("defaultOpen").click();
-</script>
-
-
-<!-- StatCounter  -->
-<script>
-var sc_project=3485543; 
-var sc_invisible=1; 
-var sc_security="dfba2080"; 
-var sc_https=1; 
-var sc_remove_link=1; 
-var scJsHost = (("https:" == document.location.protocol) ?
-"https://secure." : "https://www.");
-document.write("<sc"+"ript type='text/javascript' src='" +
-scJsHost+
-"statcounter.com/counter/counter.js'></"+"script>");
-</script>
-<noscript>
-<div class="statcounter"><img class="statcounter" src="3485543/0/dfba2080/1/index.htm" alt="shopify analytics"></div>
-</noscript>
-
+  </footer>
 </body>
-
 </html>

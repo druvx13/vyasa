@@ -1,33 +1,41 @@
-const tables = document.querySelectorAll('.mapping-table');
+document.addEventListener('DOMContentLoaded', function () {
+    var live = document.getElementById('copy-status');
+    var toast = document.getElementById('copy-toast');
+    var toastTimer = null;
 
-tables.forEach(table => {
-    table.addEventListener('click', (e) => {
-        const cell = e.target.closest('td');
-        if (!cell || cell.closest('tr').classList.contains('row-category')) {
-            return;
+    function showFeedback(btn, text) {
+        btn.classList.add('is-copied');
+        setTimeout(function () {
+            btn.classList.remove('is-copied');
+        }, 500);
+
+        if (live) {
+            live.textContent = '';
+            setTimeout(function () {
+                live.textContent = 'Copied ' + text + ' to clipboard.';
+            }, 20);
         }
 
-        let textToCopy = '';
-        if (cell.dataset.copy !== undefined) {
-            textToCopy = cell.dataset.copy;
-        } else {
-            const clone = cell.cloneNode(true);
-            clone.querySelectorAll('.tooltiptext').forEach(el => el.remove());
-            textToCopy = clone.innerText.trim();
+        if (toast) {
+            toast.textContent = 'Copied: ' + text;
+            toast.classList.add('is-visible');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () {
+                toast.classList.remove('is-visible');
+            }, 1500);
         }
+    }
 
-        if (!textToCopy) {
-            return;
-        }
+    document.querySelectorAll('.cell-copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var textToCopy = btn.dataset.copy !== undefined ? btn.dataset.copy : btn.innerText.trim();
+            if (!textToCopy) return;
 
-        navigator.clipboard.writeText(textToCopy).then(() => {
-            const originalBg = cell.style.backgroundColor;
-            cell.style.backgroundColor = 'var(--color-accent)';
-            setTimeout(() => {
-                cell.style.backgroundColor = originalBg;
-            }, 400);
-        }).catch(err => {
-            console.error('Clipboard action failed', err);
+            navigator.clipboard.writeText(textToCopy).then(function () {
+                showFeedback(btn, textToCopy);
+            }).catch(function (err) {
+                console.error('Clipboard action failed', err);
+            });
         });
     });
 });

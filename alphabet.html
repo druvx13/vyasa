@@ -1,273 +1,197 @@
 <!DOCTYPE html>
-<html lang="en-gb">
+<html lang="en-GB">
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Vyāsa: Reference Alphabet — IAST, ISO 15919, Harvard-Kyoto, ITRANS &amp; Sanskrit 99</title>
-
-<link rel="icon" type="image/x-icon" href="a/img/fava.png">
-
-<meta name="description" content="Vyāsa is a free tool for converting text between IAST, ISO 15919, Harvard-Kyoto, ITRANS, Sanskrit 99 (8-bit) and Devanāgarī.">
-<meta name="keywords" content="IAST, ISO 15919, Harvard-Kyoto, ITRANS, Sanskrit 99, Devanagari, conversion, convert, transliteration, transliterate, Roman">
-
-<!-- CSS -->
-<link href="a/css/vyasaStyle.css" rel="stylesheet">
-<style>
-.mapping-table td:not(.row-category) {
-    cursor: pointer;
-}
-.mapping-table td.s99 code {
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-    font-size: 0.85em;
-    background: #f5f2eb;
-    padding: 2px 6px;
-    border-radius: 3px;
-    color: #3d3c2b;
-}
-</style>
-
-<script defer="" src="script.js" data-website-id="f58230ca-f4c3-4afd-86f8-720978766f1e"></script>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Vyāsa: Reference Alphabet — IAST, ISO 15919, Harvard-Kyoto, ITRANS &amp; Sanskrit 99</title>
+  <link rel="icon" type="image/x-icon" href="a/img/fava.png">
+  <meta name="description" content="Reference mapping for Sanskrit letters across Devanāgarī, IAST, ISO 15919, Harvard-Kyoto, ITRANS (v5.30), and Sanskrit 99 (8-bit).">
+  <meta name="keywords" content="IAST, ISO 15919, Harvard-Kyoto, ITRANS, Sanskrit 99, Sanskrit, Devanagari, alphabet, transliteration">
+  <link href="a/css/vyasaStyle.css" rel="stylesheet">
+  <script defer src="script.js" data-website-id="f58230ca-f4c3-4afd-86f8-720978766f1e"></script>
+  <script defer src="a/java/alphabetCopy.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<main id="container">
-
-	<nav class="top-toolbar">
-	  <div class="nav-links">
-	    <a href="index.htm"><span>Converter</span></a>
-	    <a href="alphabet.html" class="active"><span>Alphabet</span></a>
-	    <a href="keyboards.html"><span>Keyboards</span></a>
-	  </div>
-	</nav>
-
-    <header class="app-header">
-        <a href="index.htm">
-            <h1>Vyāsa</h1>
-            <p class="tagline">Reference Alphabet</p>
-        </a>
-    </header>
-
-    <div class="BOX">
-    
-      <div class="about keyboard-intro">
-      <p class="about">
-        This page contains the reference mapping for the Converter of Sanskrit letters. Click any cell to copy its character or code to your clipboard.
-      </p>
+  <nav class="top-toolbar" aria-label="Primary">
+    <div class="nav-links">
+      <a href="index.htm">Converter</a>
+      <a href="alphabet.html" class="active" aria-current="page">Alphabet</a>
+      <a href="keyboards.html">Keyboards</a>
     </div>
+  </nav>
 
-<!-- Vowels & Consonants Table -->
-<div class="table-container">
-    <table class="mapping-table">
+  <header class="app-header">
+    <a href="index.htm">
+      <h1>Vyāsa</h1>
+      <p class="tagline">Reference Alphabet</p>
+    </a>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <section class="intro-card" aria-label="About this reference">
+      <h2>Transliteration Mapping</h2>
+      <p>
+        This page provides the reference mapping for the Vyāsa converter across Devanāgarī, IAST, ISO 15919 (supported by Siddhanta and Chandas), Harvard-Kyoto, ITRANS (v5.30), and Sanskrit 99 (legacy 8-bit Windows-1252). Select any cell to copy its character or code to your clipboard.
+      </p>
+    </section>
+
+    <div class="table-container" role="region" aria-label="Vowels and consonants mapping table" tabindex="0">
+      <table class="mapping-table">
         <thead>
-            <tr>
-                <th><i>Devanāgarī</i></th>
-                <th>IAST</th>
-                <th>
-                <span class="tooltip">
-                        ISO 15919
-                        <span class="tooltiptext">
-                            Supported only by Siddhanta and Chandas fonts.
-                        </span>
-                 </span>
-                 </th>
-                <th>Harvard-Kyoto</th>
-                <th>ITRANS</th>
-                <th>
-                <span class="tooltip">
-                        Sanskrit 99
-                        <span class="tooltiptext">
-                            Legacy 8-bit Windows-1252 encoding for Sanskrit 99 / Itranslator 99 fonts.
-                        </span>
-                </span>
-                </th>
-            </tr>
+          <tr>
+            <th scope="col"><i>Devanāgarī</i></th>
+            <th scope="col">IAST</th>
+            <th scope="col">ISO 15919</th>
+            <th scope="col">Harvard-Kyoto</th>
+            <th scope="col">ITRANS</th>
+            <th scope="col">Sanskrit 99</th>
+          </tr>
         </thead>
         <tbody>
-            <tr class="row-category"><td colspan="6">Vowels (<i>Svaras</i>)</td></tr>
-            <tr><td class="dev">अ</td><td>a</td><td>a</td><td>a</td><td>a</td><td class="s99"><code>A</code></td></tr>
-            <tr><td class="dev">आ</td><td>ā</td><td>ā</td><td>A</td><td>A/aa</td><td class="s99"><code>Aa</code></td></tr>
-            <tr><td class="dev">इ</td><td>i</td><td>i</td><td>i</td><td>i</td><td class="s99"><code>#</code></td></tr>
-            <tr><td class="dev">ई</td><td>ī</td><td>ī</td><td>I</td><td>I/ii/ee</td><td class="s99"><code>$</code></td></tr>
-            <tr><td class="dev">उ</td><td>u</td><td>u</td><td>u</td><td>u</td><td class="s99"><code>%</code></td></tr>
-            <tr><td class="dev">ऊ</td><td>ū</td><td>ū</td><td>U</td><td>U/uu</td><td class="s99"><code>^</code></td></tr>
-            <tr><td class="dev">ऋ</td><td>ṛ</td><td>r̥</td><td>R</td><td>RR/R^i</td><td class="s99"><code>\</code></td></tr>
-            <tr><td class="dev">ॠ</td><td>ṝ</td><td>r̥̄</td><td>RR</td><td>RRI/R^I</td><td class="s99"><code>§</code></td></tr>
-            <tr><td class="dev">ऌ</td><td>ḷ</td><td>l̥</td><td>lR</td><td>LLi/L^i</td><td class="s99"><code>¤</code></td></tr>
-            <tr><td class="dev">ॡ</td><td>ḹ</td><td>l̥̄</td><td>lRR</td><td>LLI/L^I</td><td class="s99"><code>¥</code></td></tr>
-            <tr><td class="dev">ए</td><td>e</td><td>ē</td><td>e</td><td>e</td><td class="s99"><code>@</code></td></tr>
-            <tr><td class="dev">ऐ</td><td>ai</td><td>ai</td><td>ai</td><td>ai</td><td class="s99"><code>@e</code></td></tr>
-            <tr><td class="dev">ओ</td><td>o</td><td>ō</td><td>o</td><td>o</td><td class="s99"><code>Aae</code></td></tr>
-            <tr><td class="dev">औ</td><td>au</td><td>au</td><td>au</td><td>au</td><td class="s99"><code>AaE</code></td></tr>
+          <tr class="row-category"><td colspan="6">Vowels (<i>Svaras</i>)</td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">अ</button></td><td><button type="button" class="cell-copy-btn">a</button></td><td><button type="button" class="cell-copy-btn">a</button></td><td><button type="button" class="cell-copy-btn">a</button></td><td><button type="button" class="cell-copy-btn">a</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="A"><code>A</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">आ</button></td><td><button type="button" class="cell-copy-btn">ā</button></td><td><button type="button" class="cell-copy-btn">ā</button></td><td><button type="button" class="cell-copy-btn">A</button></td><td><button type="button" class="cell-copy-btn">A/aa</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="Aa"><code>Aa</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">इ</button></td><td><button type="button" class="cell-copy-btn">i</button></td><td><button type="button" class="cell-copy-btn">i</button></td><td><button type="button" class="cell-copy-btn">i</button></td><td><button type="button" class="cell-copy-btn">i</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="#"><code>#</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ई</button></td><td><button type="button" class="cell-copy-btn">ī</button></td><td><button type="button" class="cell-copy-btn">ī</button></td><td><button type="button" class="cell-copy-btn">I</button></td><td><button type="button" class="cell-copy-btn">I/ii/ee</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="$"><code>$</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">उ</button></td><td><button type="button" class="cell-copy-btn">u</button></td><td><button type="button" class="cell-copy-btn">u</button></td><td><button type="button" class="cell-copy-btn">u</button></td><td><button type="button" class="cell-copy-btn">u</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="%"><code>%</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ऊ</button></td><td><button type="button" class="cell-copy-btn">ū</button></td><td><button type="button" class="cell-copy-btn">ū</button></td><td><button type="button" class="cell-copy-btn">U</button></td><td><button type="button" class="cell-copy-btn">U/uu</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="^"><code>^</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ऋ</button></td><td><button type="button" class="cell-copy-btn">ṛ</button></td><td><button type="button" class="cell-copy-btn">r̥</button></td><td><button type="button" class="cell-copy-btn">R</button></td><td><button type="button" class="cell-copy-btn">RR/R^i</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="\"><code>\</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ॠ</button></td><td><button type="button" class="cell-copy-btn">ṝ</button></td><td><button type="button" class="cell-copy-btn">r̥̄</button></td><td><button type="button" class="cell-copy-btn">RR</button></td><td><button type="button" class="cell-copy-btn">RRI/R^I</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="§"><code>§</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ऌ</button></td><td><button type="button" class="cell-copy-btn">ḷ</button></td><td><button type="button" class="cell-copy-btn">l̥</button></td><td><button type="button" class="cell-copy-btn">lR</button></td><td><button type="button" class="cell-copy-btn">LLi/L^i</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="¤"><code>¤</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ॡ</button></td><td><button type="button" class="cell-copy-btn">ḹ</button></td><td><button type="button" class="cell-copy-btn">l̥̄</button></td><td><button type="button" class="cell-copy-btn">lRR</button></td><td><button type="button" class="cell-copy-btn">LLI/L^I</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="¥"><code>¥</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ए</button></td><td><button type="button" class="cell-copy-btn">e</button></td><td><button type="button" class="cell-copy-btn">ē</button></td><td><button type="button" class="cell-copy-btn">e</button></td><td><button type="button" class="cell-copy-btn">e</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="@"><code>@</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ऐ</button></td><td><button type="button" class="cell-copy-btn">ai</button></td><td><button type="button" class="cell-copy-btn">ai</button></td><td><button type="button" class="cell-copy-btn">ai</button></td><td><button type="button" class="cell-copy-btn">ai</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="@e"><code>@e</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ओ</button></td><td><button type="button" class="cell-copy-btn">o</button></td><td><button type="button" class="cell-copy-btn">ō</button></td><td><button type="button" class="cell-copy-btn">o</button></td><td><button type="button" class="cell-copy-btn">o</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="Aae"><code>Aae</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">औ</button></td><td><button type="button" class="cell-copy-btn">au</button></td><td><button type="button" class="cell-copy-btn">au</button></td><td><button type="button" class="cell-copy-btn">au</button></td><td><button type="button" class="cell-copy-btn">au</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="AaE"><code>AaE</code></button></td></tr>
 
-            <tr class="row-category"><td colspan="6"><i>Ayogavāha</i></td></tr>
-            <tr><td class="dev">&nbsp;&#2306;</td><td>ṃ</td><td>ṁ</td><td>M</td><td>M/.m/.n</td><td class="s99"><code>&lt;</code></td></tr>
-            <tr><td class="dev">&nbsp;&#2307;</td><td>ḥ</td><td>ḥ</td><td>H</td><td>H</td><td class="s99"><code>&gt;</code></td></tr>
-            <tr>
-            <td class="dev">&nbsp;&#2305;</td>
-            <td class="palad" data-char="&#xf141;" data-copy="&#xf141;">
-            <span class="tooltip">
-            				&#xf141;
-                        <span class="tooltiptext">
-                            Supported only by URW Palladio ITU font; Unicode: U+F141.
-                        </span>
-                 </span>
-            </td>
-            <td data-copy="m&#x0310;">
-            <span class="tooltip">
-            				m&#x0310;
-                        <span class="tooltiptext">
-                            Supported only by Siddhanta and Chandas fonts; Unicode: U+0310.
-                        </span>
-                 </span>
-            </td>
-            <td></td>
-            <td>.N</td>
-            <td class="s99"><code>~</code></td>
-            </tr>
+          <tr class="row-category"><td colspan="6"><i>Ayogavāha</i></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn" data-copy="&#2306;">&nbsp;&#2306;</button></td><td><button type="button" class="cell-copy-btn">ṃ</button></td><td><button type="button" class="cell-copy-btn">ṁ</button></td><td><button type="button" class="cell-copy-btn">M</button></td><td><button type="button" class="cell-copy-btn">M/.m/.n</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="&lt;"><code>&lt;</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn" data-copy="&#2307;">&nbsp;&#2307;</button></td><td><button type="button" class="cell-copy-btn">ḥ</button></td><td><button type="button" class="cell-copy-btn">ḥ</button></td><td><button type="button" class="cell-copy-btn">H</button></td><td><button type="button" class="cell-copy-btn">H</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="&gt;"><code>&gt;</code></button></td></tr>
+          <tr>
+            <td class="dev"><button type="button" class="cell-copy-btn" data-copy="&#2305;">&nbsp;&#2305;</button></td>
+            <td class="palad"><button type="button" class="cell-copy-btn" data-copy="&#xf141;" aria-label="Copy candrabindu U+F141">&#xf141; <span class="unicode-badge">U+F141</span></button></td>
+            <td><button type="button" class="cell-copy-btn" data-copy="m&#x0310;" aria-label="Copy ISO candrabindu U+0310">m&#x0310; <span class="unicode-badge">U+0310</span></button></td>
+            <td>—</td>
+            <td><button type="button" class="cell-copy-btn">.N</button></td>
+            <td class="s99"><button type="button" class="cell-copy-btn" data-copy="~"><code>~</code></button></td>
+          </tr>
 
-            <tr class="row-category"><td colspan="6">Gutterals (<i>Ka-Varga</i>)</td></tr>
-            <tr><td class="dev">क</td><td>ka</td><td>ka</td><td>ka</td><td>ka</td><td class="s99"><code>k</code></td></tr>
-            <tr><td class="dev">ख</td><td>kha</td><td>kha</td><td>kha</td><td>kha</td><td class="s99"><code>o</code></td></tr>
-            <tr><td class="dev">ग</td><td>ga</td><td>ga</td><td>ga</td><td>ga</td><td class="s99"><code>g</code></td></tr>
-            <tr><td class="dev">घ</td><td>gha</td><td>gha</td><td>gha</td><td>gha</td><td class="s99"><code>&quot;</code></td></tr>
-            <tr><td class="dev">ङ</td><td>ṅa</td><td>ṅa</td><td>Ga</td><td>~Na</td><td class="s99"><code>'</code></td></tr>
+          <tr class="row-category"><td colspan="6">Gutturals (<i>Ka-Varga</i>)</td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">क</button></td><td><button type="button" class="cell-copy-btn">ka</button></td><td><button type="button" class="cell-copy-btn">ka</button></td><td><button type="button" class="cell-copy-btn">ka</button></td><td><button type="button" class="cell-copy-btn">ka</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="k"><code>k</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ख</button></td><td><button type="button" class="cell-copy-btn">kha</button></td><td><button type="button" class="cell-copy-btn">kha</button></td><td><button type="button" class="cell-copy-btn">kha</button></td><td><button type="button" class="cell-copy-btn">kha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="o"><code>o</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ग</button></td><td><button type="button" class="cell-copy-btn">ga</button></td><td><button type="button" class="cell-copy-btn">ga</button></td><td><button type="button" class="cell-copy-btn">ga</button></td><td><button type="button" class="cell-copy-btn">ga</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="g"><code>g</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">घ</button></td><td><button type="button" class="cell-copy-btn">gha</button></td><td><button type="button" class="cell-copy-btn">gha</button></td><td><button type="button" class="cell-copy-btn">gha</button></td><td><button type="button" class="cell-copy-btn">gha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="&quot;"><code>&quot;</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ङ</button></td><td><button type="button" class="cell-copy-btn">ṅa</button></td><td><button type="button" class="cell-copy-btn">ṅa</button></td><td><button type="button" class="cell-copy-btn">Ga</button></td><td><button type="button" class="cell-copy-btn">~Na</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="'"><code>'</code></button></td></tr>
 
-            <tr class="row-category"><td colspan="6">Palatals (<i>Ca-Varga</i>)</td></tr>
-            <tr><td class="dev">च</td><td>ca</td><td>ca</td><td>ca</td><td>cha</td><td class="s99"><code>c</code></td></tr>
-            <tr><td class="dev">छ</td><td>cha</td><td>cha</td><td>cha</td><td>Cha</td><td class="s99"><code>D</code></td></tr>
-            <tr><td class="dev">ज</td><td>ja</td><td>ja</td><td>ja</td><td>ja</td><td class="s99"><code>j</code></td></tr>
-            <tr><td class="dev">झ</td><td>jha</td><td>jha</td><td>jha</td><td>jha</td><td class="s99"><code>H</code></td></tr>
-            <tr><td class="dev">ञ</td><td>ña</td><td>ña</td><td>Ja</td><td>~na</td><td class="s99"><code>|</code></td></tr>
+          <tr class="row-category"><td colspan="6">Palatals (<i>Ca-Varga</i>)</td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">च</button></td><td><button type="button" class="cell-copy-btn">ca</button></td><td><button type="button" class="cell-copy-btn">ca</button></td><td><button type="button" class="cell-copy-btn">ca</button></td><td><button type="button" class="cell-copy-btn">cha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="c"><code>c</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">छ</button></td><td><button type="button" class="cell-copy-btn">cha</button></td><td><button type="button" class="cell-copy-btn">cha</button></td><td><button type="button" class="cell-copy-btn">cha</button></td><td><button type="button" class="cell-copy-btn">Cha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="D"><code>D</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ज</button></td><td><button type="button" class="cell-copy-btn">ja</button></td><td><button type="button" class="cell-copy-btn">ja</button></td><td><button type="button" class="cell-copy-btn">ja</button></td><td><button type="button" class="cell-copy-btn">ja</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="j"><code>j</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">झ</button></td><td><button type="button" class="cell-copy-btn">jha</button></td><td><button type="button" class="cell-copy-btn">jha</button></td><td><button type="button" class="cell-copy-btn">jha</button></td><td><button type="button" class="cell-copy-btn">jha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="H"><code>H</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ञ</button></td><td><button type="button" class="cell-copy-btn">ña</button></td><td><button type="button" class="cell-copy-btn">ña</button></td><td><button type="button" class="cell-copy-btn">Ja</button></td><td><button type="button" class="cell-copy-btn">~na</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="|"><code>|</code></button></td></tr>
 
-            <tr class="row-category"><td colspan="6">Cerebrals (<i>Ṭa-Varga</i>)</td></tr>
-            <tr><td class="dev">ट</td><td>ṭa</td><td>ṭa</td><td>Ta</td><td>Ta</td><td class="s99"><code>q</code></td></tr>
-            <tr><td class="dev">ठ</td><td>ṭha</td><td>ṭha</td><td>Tha</td><td>Tha</td><td class="s99"><code>Q</code></td></tr>
-            <tr><td class="dev">ड</td><td>ḍa</td><td>ḍa</td><td>Da</td><td>Da</td><td class="s99"><code>f</code></td></tr>
-            <tr><td class="dev">ढ</td><td>ḍha</td><td>ḍha</td><td>Dha</td><td>Dha</td><td class="s99"><code>F</code></td></tr>
-            <tr><td class="dev">ण</td><td>ṇa</td><td>ṇa</td><td>Na</td><td>Na</td><td class="s99"><code>[</code></td></tr>
+          <tr class="row-category"><td colspan="6">Cerebrals (<i>Ṭa-Varga</i>)</td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ट</button></td><td><button type="button" class="cell-copy-btn">ṭa</button></td><td><button type="button" class="cell-copy-btn">ṭa</button></td><td><button type="button" class="cell-copy-btn">Ta</button></td><td><button type="button" class="cell-copy-btn">Ta</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="q"><code>q</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ठ</button></td><td><button type="button" class="cell-copy-btn">ṭha</button></td><td><button type="button" class="cell-copy-btn">ṭha</button></td><td><button type="button" class="cell-copy-btn">Tha</button></td><td><button type="button" class="cell-copy-btn">Tha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="Q"><code>Q</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ड</button></td><td><button type="button" class="cell-copy-btn">ḍa</button></td><td><button type="button" class="cell-copy-btn">ḍa</button></td><td><button type="button" class="cell-copy-btn">Da</button></td><td><button type="button" class="cell-copy-btn">Da</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="f"><code>f</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ढ</button></td><td><button type="button" class="cell-copy-btn">ḍha</button></td><td><button type="button" class="cell-copy-btn">ḍha</button></td><td><button type="button" class="cell-copy-btn">Dha</button></td><td><button type="button" class="cell-copy-btn">Dha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="F"><code>F</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ण</button></td><td><button type="button" class="cell-copy-btn">ṇa</button></td><td><button type="button" class="cell-copy-btn">ṇa</button></td><td><button type="button" class="cell-copy-btn">Na</button></td><td><button type="button" class="cell-copy-btn">Na</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="["><code>[</code></button></td></tr>
 
-            <tr class="row-category"><td colspan="6">Dentals (<i>Ta-Varga</i>)</td></tr>
-            <tr><td class="dev">त</td><td>ta</td><td>ta</td><td>ta</td><td>ta</td><td class="s99"><code>t</code></td></tr>
-            <tr><td class="dev">थ</td><td>tha</td><td>tha</td><td>tha</td><td>tha</td><td class="s99"><code>w</code></td></tr>
-            <tr><td class="dev">द</td><td>da</td><td>da</td><td>da</td><td>da</td><td class="s99"><code>d</code></td></tr>
-            <tr><td class="dev">ध</td><td>dha</td><td>dha</td><td>dha</td><td>dha</td><td class="s99"><code>x</code></td></tr>
-            <tr><td class="dev">न</td><td>na</td><td>na</td><td>na</td><td>na</td><td class="s99"><code>n</code></td></tr>
+          <tr class="row-category"><td colspan="6">Dentals (<i>Ta-Varga</i>)</td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">त</button></td><td><button type="button" class="cell-copy-btn">ta</button></td><td><button type="button" class="cell-copy-btn">ta</button></td><td><button type="button" class="cell-copy-btn">ta</button></td><td><button type="button" class="cell-copy-btn">ta</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="t"><code>t</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">थ</button></td><td><button type="button" class="cell-copy-btn">tha</button></td><td><button type="button" class="cell-copy-btn">tha</button></td><td><button type="button" class="cell-copy-btn">tha</button></td><td><button type="button" class="cell-copy-btn">tha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="w"><code>w</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">द</button></td><td><button type="button" class="cell-copy-btn">da</button></td><td><button type="button" class="cell-copy-btn">da</button></td><td><button type="button" class="cell-copy-btn">da</button></td><td><button type="button" class="cell-copy-btn">da</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="d"><code>d</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ध</button></td><td><button type="button" class="cell-copy-btn">dha</button></td><td><button type="button" class="cell-copy-btn">dha</button></td><td><button type="button" class="cell-copy-btn">dha</button></td><td><button type="button" class="cell-copy-btn">dha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="x"><code>x</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">न</button></td><td><button type="button" class="cell-copy-btn">na</button></td><td><button type="button" class="cell-copy-btn">na</button></td><td><button type="button" class="cell-copy-btn">na</button></td><td><button type="button" class="cell-copy-btn">na</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="n"><code>n</code></button></td></tr>
 
-            <tr class="row-category"><td colspan="6">Labials (<i>Pa-Varga</i>)</td></tr>
-            <tr><td class="dev">प</td><td>pa</td><td>pa</td><td>pa</td><td>pa</td><td class="s99"><code>p</code></td></tr>
-            <tr><td class="dev">फ</td><td>pha</td><td>pha</td><td>pha</td><td>pha</td><td class="s99"><code>)</code></td></tr>
-            <tr><td class="dev">ब</td><td>ba</td><td>ba</td><td>ba</td><td>ba</td><td class="s99"><code>b</code></td></tr>
-            <tr><td class="dev">भ</td><td>bha</td><td>bha</td><td>bha</td><td>bha</td><td class="s99"><code>É</code></td></tr>
-            <tr><td class="dev">म</td><td>ma</td><td>ma</td><td>ma</td><td>ma</td><td class="s99"><code>m</code></td></tr>
+          <tr class="row-category"><td colspan="6">Labials (<i>Pa-Varga</i>)</td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">प</button></td><td><button type="button" class="cell-copy-btn">pa</button></td><td><button type="button" class="cell-copy-btn">pa</button></td><td><button type="button" class="cell-copy-btn">pa</button></td><td><button type="button" class="cell-copy-btn">pa</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="p"><code>p</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">फ</button></td><td><button type="button" class="cell-copy-btn">pha</button></td><td><button type="button" class="cell-copy-btn">pha</button></td><td><button type="button" class="cell-copy-btn">pha</button></td><td><button type="button" class="cell-copy-btn">pha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy=")"><code>)</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ब</button></td><td><button type="button" class="cell-copy-btn">ba</button></td><td><button type="button" class="cell-copy-btn">ba</button></td><td><button type="button" class="cell-copy-btn">ba</button></td><td><button type="button" class="cell-copy-btn">ba</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="b"><code>b</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">भ</button></td><td><button type="button" class="cell-copy-btn">bha</button></td><td><button type="button" class="cell-copy-btn">bha</button></td><td><button type="button" class="cell-copy-btn">bha</button></td><td><button type="button" class="cell-copy-btn">bha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="É"><code>É</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">म</button></td><td><button type="button" class="cell-copy-btn">ma</button></td><td><button type="button" class="cell-copy-btn">ma</button></td><td><button type="button" class="cell-copy-btn">ma</button></td><td><button type="button" class="cell-copy-btn">ma</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="m"><code>m</code></button></td></tr>
 
-            <tr class="row-category"><td colspan="6">Sibilants &amp; Semivowels</td></tr>
-            <tr><td class="dev">य</td><td>ya</td><td>ya</td><td>ya</td><td>ya</td><td class="s99"><code>y</code></td></tr>
-            <tr><td class="dev">र</td><td>ra</td><td>ra</td><td>ra</td><td>ra</td><td class="s99"><code>r</code></td></tr>
-            <tr><td class="dev">ल</td><td>la</td><td>la</td><td>la</td><td>la</td><td class="s99"><code>l</code></td></tr>
-            <tr><td class="dev">व</td><td>va</td><td>va</td><td>va</td><td>va</td><td class="s99"><code>v</code></td></tr>
-            <tr><td class="dev">श</td><td>śa</td><td>śa</td><td>za</td><td>sha</td><td class="s99"><code>z</code></td></tr>
-            <tr><td class="dev">ष</td><td>ṣa</td><td>ṣa</td><td>Sa</td><td>Sha</td><td class="s99"><code>;</code></td></tr>
-            <tr><td class="dev">स</td><td>sa</td><td>sa</td><td>sa</td><td>sa</td><td class="s99"><code>s</code></td></tr>
-            <tr><td class="dev">ह</td><td>ha</td><td>ha</td><td>ha</td><td>ha</td><td class="s99"><code>h</code></td></tr>
+          <tr class="row-category"><td colspan="6">Sibilants &amp; Semivowels</td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">य</button></td><td><button type="button" class="cell-copy-btn">ya</button></td><td><button type="button" class="cell-copy-btn">ya</button></td><td><button type="button" class="cell-copy-btn">ya</button></td><td><button type="button" class="cell-copy-btn">ya</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="y"><code>y</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">र</button></td><td><button type="button" class="cell-copy-btn">ra</button></td><td><button type="button" class="cell-copy-btn">ra</button></td><td><button type="button" class="cell-copy-btn">ra</button></td><td><button type="button" class="cell-copy-btn">ra</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="r"><code>r</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ल</button></td><td><button type="button" class="cell-copy-btn">la</button></td><td><button type="button" class="cell-copy-btn">la</button></td><td><button type="button" class="cell-copy-btn">la</button></td><td><button type="button" class="cell-copy-btn">la</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="l"><code>l</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">व</button></td><td><button type="button" class="cell-copy-btn">va</button></td><td><button type="button" class="cell-copy-btn">va</button></td><td><button type="button" class="cell-copy-btn">va</button></td><td><button type="button" class="cell-copy-btn">va</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="v"><code>v</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">श</button></td><td><button type="button" class="cell-copy-btn">śa</button></td><td><button type="button" class="cell-copy-btn">śa</button></td><td><button type="button" class="cell-copy-btn">za</button></td><td><button type="button" class="cell-copy-btn">sha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="z"><code>z</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ष</button></td><td><button type="button" class="cell-copy-btn">ṣa</button></td><td><button type="button" class="cell-copy-btn">ṣa</button></td><td><button type="button" class="cell-copy-btn">Sa</button></td><td><button type="button" class="cell-copy-btn">Sha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy=";"><code>;</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">स</button></td><td><button type="button" class="cell-copy-btn">sa</button></td><td><button type="button" class="cell-copy-btn">sa</button></td><td><button type="button" class="cell-copy-btn">sa</button></td><td><button type="button" class="cell-copy-btn">sa</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="s"><code>s</code></button></td></tr>
+          <tr><td class="dev"><button type="button" class="cell-copy-btn">ह</button></td><td><button type="button" class="cell-copy-btn">ha</button></td><td><button type="button" class="cell-copy-btn">ha</button></td><td><button type="button" class="cell-copy-btn">ha</button></td><td><button type="button" class="cell-copy-btn">ha</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="h"><code>h</code></button></td></tr>
         </tbody>
-    </table>
-</div>
+      </table>
+    </div>
 
-        <!-- Punctuation Marks Table -->
-        <div class="table-container">
-            <table class="mapping-table">
-                <thead>
-                    <tr>
-                        <th>Roman Transliteration</th>
-                        <th><i>Devanāgarī</i></th>
-                        <th>Sanskrit 99</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr class="row-category"><td colspan="3">Punctuation</td></tr>
-                    <tr><td>,</td><td class="dev">।</td><td class="s99"><code>,</code></td></tr>
-                    <tr><td>.</td><td class="dev">॥</td><td class="s99"><code>.</code></td></tr>
-                    <tr><td>ʼ</td><td class="dev">ऽ</td><td class="s99"><code>=</code></td></tr>
-                </tbody>
-            </table>
-        </div>
+    <div class="table-container" role="region" aria-label="Punctuation marks mapping table" tabindex="0">
+      <table class="mapping-table">
+        <thead>
+          <tr>
+            <th scope="col">Roman Transliteration</th>
+            <th scope="col"><i>Devanāgarī</i></th>
+            <th scope="col">Sanskrit 99</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="row-category"><td colspan="3">Punctuation</td></tr>
+          <tr><td><button type="button" class="cell-copy-btn">,</button></td><td class="dev"><button type="button" class="cell-copy-btn">।</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy=","><code>,</code></button></td></tr>
+          <tr><td><button type="button" class="cell-copy-btn">.</button></td><td class="dev"><button type="button" class="cell-copy-btn">॥</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="."><code>.</code></button></td></tr>
+          <tr><td><button type="button" class="cell-copy-btn">ʼ</button></td><td class="dev"><button type="button" class="cell-copy-btn">ऽ</button></td><td class="s99"><button type="button" class="cell-copy-btn" data-copy="="><code>=</code></button></td></tr>
+        </tbody>
+      </table>
+    </div>
 
-        <!-- Vedic Svaras Table -->
-        <div class="table-container">
-            <table class="mapping-table">
-                <thead>
-                    <tr>
-                        <th>Roman Transliteration</th>
-                        <th><i>Devanāgarī</i></th>
-                        <th>Sanskrit 99</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr class="row-category"><td colspan="3">Vedic <i>Svaras</i></td></tr>
-                    <tr><td data-copy="&#x0331;"><span class="tooltip">&nbsp;&#x0331;<span class="tooltiptext">Unicode: U+0331</span></span></td><td class="dev" data-copy="&#x0952;"><span class="tooltip">&#x0952;<span class="tooltiptext">Unicode: U+0952</span></span></td><td class="s99"><code>/</code></td></tr>
-                    <tr><td data-copy="&#x030d;"><span class="tooltip">&nbsp;&#x030d;<span class="tooltiptext">Unicode: U+030D</span></span></td><td class="dev" data-copy="&#x0951;"><span class="tooltip">&#x0951;<span class="tooltiptext">Unicode: U+0951</span></span></td><td class="s99"><code>?</code></td></tr>
-                    <tr><td data-copy="&#x030e;"><span class="tooltip">&nbsp;&#x030e;<span class="tooltiptext">Unicode: U+030E</span></span></td><td class="dev" data-copy="&#7386;"><span class="tooltip">&#7386;<span class="tooltiptext">Unicode: U+1CDA</span></span></td><td class="s99"><code>š</code></td></tr>
-                </tbody>
-             </table>
-        </div>
+    <div class="table-container" role="region" aria-label="Vedic svaras mapping table" tabindex="0">
+      <table class="mapping-table">
+        <thead>
+          <tr>
+            <th scope="col">Roman Transliteration</th>
+            <th scope="col"><i>Devanāgarī</i></th>
+            <th scope="col">Sanskrit 99</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="row-category"><td colspan="3">Vedic <i>Svaras</i></td></tr>
+          <tr>
+            <td><button type="button" class="cell-copy-btn" data-copy="&#x0331;" aria-label="Copy Roman anudātta U+0331">&nbsp;&#x0331; <span class="unicode-badge">U+0331</span></button></td>
+            <td class="dev"><button type="button" class="cell-copy-btn" data-copy="&#x0952;" aria-label="Copy Devanāgarī anudātta U+0952">&#x0952; <span class="unicode-badge">U+0952</span></button></td>
+            <td class="s99"><button type="button" class="cell-copy-btn" data-copy="/"><code>/</code></button></td>
+          </tr>
+          <tr>
+            <td><button type="button" class="cell-copy-btn" data-copy="&#x030d;" aria-label="Copy Roman svarita U+030D">&nbsp;&#x030d; <span class="unicode-badge">U+030D</span></button></td>
+            <td class="dev"><button type="button" class="cell-copy-btn" data-copy="&#x0951;" aria-label="Copy Devanāgarī svarita U+0951">&#x0951; <span class="unicode-badge">U+0951</span></button></td>
+            <td class="s99"><button type="button" class="cell-copy-btn" data-copy="?"><code>?</code></button></td>
+          </tr>
+          <tr>
+            <td><button type="button" class="cell-copy-btn" data-copy="&#x030e;" aria-label="Copy Roman dīrgha svarita U+030E">&nbsp;&#x030e; <span class="unicode-badge">U+030E</span></button></td>
+            <td class="dev vedic-svara"><button type="button" class="cell-copy-btn" data-copy="&#7386;" aria-label="Copy Devanāgarī dīrgha svarita U+1CDA">&#7386; <span class="unicode-badge">U+1CDA</span></button></td>
+            <td class="s99"><button type="button" class="cell-copy-btn" data-copy="š"><code>š</code></button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-        <div class="FOOTER">
-            <p>
-                Transliteration schemes: 
-                <span class="tooltip">
-                    <a href="https://en.wikipedia.org/wiki/International_Alphabet_of_Sanskrit_Transliteration">IAST</a>,
-                    <span class="tooltiptext">International Alphabet of Sanskrit Transliteration</span>
-                </span> 
-                <span class="tooltip">
-                    <a href="https://en.wikipedia.org/wiki/ISO_15919">ISO 15919</a>,
-                    <span class="tooltiptext">Differences from IAST: ē, ō, ṁ, r̥, r̥̄, l̥, l̥̄.</span>
-                </span> 
-                <span class="tooltip">
-                    <a href="https://en.wikipedia.org/wiki/Harvard-Kyoto">Harvard-Kyoto</a>,
-                    <span class="tooltiptext">Upper case letters; no diacritics</span>
-                </span> 
-                <span class="tooltip">
-                    <a href="https://en.wikipedia.org/wiki/ITRANS">ITRANS</a>,
-                    <span class="tooltiptext">An ASCII transliteration scheme for Indic scripts</span>
-                </span> 
-                <span class="tooltip">
-                    <a href="index.htm">Sanskrit 99</a>
-                    <span class="tooltiptext">Legacy 8-bit encoding for Itranslator 99 / Sanskrit 99 fonts</span>
-                </span>
-            </p>
-        </div>
+    <div id="copy-status" class="visually-hidden" aria-live="polite"></div>
+    <div id="copy-toast" class="copy-toast" aria-hidden="true"></div>
+  </main>
 
-    </div> <!-- end of BOX -->
-</main> <!-- end of container -->
-
-
-    <!-- - - - - - - - - - -  - - - - - - - - - - - - - - - - - ->
-    <!- - - - - - - - -       Javascripts      - - - - - - - - - - ->
-    <!- - - - - - - - - - - -  - - - - - - -  - - - - - - - - - -->
-
-<!-- Javascripts -->
-<script src="a/java/alphabetCopy.js"></script>
-
-
-<!-- StatCounter  -->
-<script>
-var sc_project=3485543; 
-var sc_invisible=1; 
-var sc_security="dfba2080"; 
-var sc_https=1; 
-var sc_remove_link=1; 
-var scJsHost = (("https:" == document.location.protocol) ?
-"https://secure." : "https://www.");
-document.write("<sc"+"ript type='text/javascript' src='" +
-scJsHost+
-"statcounter.com/counter/counter.js'></"+"script>");
-</script>
-<noscript>
-<div class="statcounter"><img class="statcounter" src="3485543/0/dfba2080/1/index.htm" alt="shopify analytics"></div>
-</noscript>
-
+  <footer class="FOOTER">
+    <div class="FOOTER-inner">
+      <p>
+        <strong>Schemes:</strong>
+        <a href="https://en.wikipedia.org/wiki/International_Alphabet_of_Sanskrit_Transliteration">IAST</a>,
+        <a href="https://en.wikipedia.org/wiki/ISO_15919">ISO 15919</a>,
+        <a href="https://en.wikipedia.org/wiki/Harvard-Kyoto">Harvard-Kyoto</a>,
+        <a href="https://en.wikipedia.org/wiki/ITRANS">ITRANS (v5.30)</a>,
+        <a href="index.htm">Sanskrit 99 (8-bit)</a>.
+      </p>
+      <p>
+        Source &amp; feedback: <a href="https://github.com/druvx13/vyasa">github.com/druvx13/vyasa</a>
+      </p>
+    </div>
+  </footer>
 </body>
 </html>

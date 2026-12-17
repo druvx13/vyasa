@@ -109,7 +109,7 @@
     var drawSize = Math.max(28, Math.min(44, info.fontSize * 1.45));
     var latinSize = Math.round(drawSize * 0.85);
     var mainFont = drawSize + "px " + info.fontFamily;
-    var latinFont = latinSize + "px 'urw_palladio_itu', system-ui, -apple-system, serif";
+    var latinFont = latinSize + "px 'EB Garamond', system-ui, -apple-system, serif";
     var lineHeight = Math.round(drawSize * 1.55);
 
     var probe = document.createElement("canvas").getContext("2d");

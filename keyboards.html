@@ -1,31 +1,26 @@
-﻿<!DOCTYPE html>
-<html lang="en-gb">
+<!DOCTYPE html>
+<html lang="en-GB">
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vyāsa: Sanskrit Keyboard Help</title>
-<link rel="icon" type="image/x-icon" href="a/img/fava.png">
-<meta name="description" content="Vyāsa keyboard help for Devanāgarī and Roman transliteration input using Harvard-Kyoto.">
-<meta name="keywords" content="IAST, ISO 15919, Harvard-Kyoto, Sanskrit, Devanagari, keyboard, keyman, input">
-
-<!-- CSS -->
-<link href="a/css/vyasaStyle.css" rel="stylesheet">
-
-<script defer="" src="script.js" data-website-id="f58230ca-f4c3-4afd-86f8-720978766f1e"></script>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Vyāsa: Sanskrit Keyboard Help</title>
+  <link rel="icon" type="image/x-icon" href="a/img/fava.png">
+  <meta name="description" content="Vyāsa keyboard help for Devanāgarī and Roman IAST transliteration input using Harvard-Kyoto Keyman keyboards.">
+  <meta name="keywords" content="IAST, ISO 15919, Harvard-Kyoto, Sanskrit, Devanagari, keyboard, keyman, input">
+  <link href="a/css/vyasaStyle.css" rel="stylesheet">
+  <script defer src="script.js" data-website-id="f58230ca-f4c3-4afd-86f8-720978766f1e"></script>
+  <script defer src="a/java/vyasaFunctions.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<main id="container">
-
-	<nav class="top-toolbar">
-	  <div class="nav-links">
-	    <a href="index.htm"><span>Converter</span></a>
-	    <a href="alphabet.html"><span>Alphabet</span></a>
-	    <a href="keyboards.html" class="active"><span>Keyboards</span></a>
-	  </div>
-	</nav>
+  <nav class="top-toolbar" aria-label="Primary">
+    <div class="nav-links">
+      <a href="index.htm">Converter</a>
+      <a href="alphabet.html">Alphabet</a>
+      <a href="keyboards.html" class="active" aria-current="page">Keyboards</a>
+    </div>
+  </nav>
 
   <header class="app-header">
     <a href="index.htm">
@@ -34,575 +29,353 @@
     </a>
   </header>
 
-  <div class="BOX">
-
-    <div class="about keyboard-intro">
-      <p class="about">
-        This page provides Sanskrit keyboards developed by <i>Sārthaka</i> (Anselm Schoen): one for <i>Devanāgarī</i>; one for Roman transliteration (IAST).
-        These are <strong>phonetic keyboards</strong> for writing Sanskrit using the
-        <strong>Harvard-Kyoto</strong> input scheme. Capital letters replace diacritics, reducing
-        keystrokes. On Windows, the keyboard is <strong>mnemonic</strong> (not positional) which means it works on
-        any language keyboard regardless of key placement. Common <strong>Vedic <i>svaras</i></strong> are supported with a
-        Unicode font such as Siddhanta.
+  <main id="main-content" class="page-main">
+    <section class="intro-card" aria-label="Keyboard overview">
+      <h2>Phonetic Keyman Keyboards</h2>
+      <p>
+        This page provides Sanskrit keyboards developed by <i>Sārthaka</i> (Anselm Schoen): one for <i>Devanāgarī</i> and one for Roman transliteration (IAST).
+        These are <strong>phonetic keyboards</strong> using the <strong>Harvard-Kyoto</strong> input scheme—capital letters replace diacritics, reducing keystrokes.
+        On Windows, the keyboard is <strong>mnemonic</strong> (works regardless of physical key layout). Common <strong>Vedic <i>svaras</i></strong> are supported with Unicode fonts such as Siddhanta, Shobhika, Chandas, and the modernized 99-series fonts.
       </p>
+    </section>
+
+    <div class="tabs-row tabs-row-centered" role="tablist" aria-label="Keyboard guide">
+      <button type="button" id="defaultOpen" role="tab" aria-selected="true" aria-controls="DevKeyboard" class="tablinks active" onclick="openTab(event, 'DevKeyboard')">Devanāgarī Keyboard</button>
+      <button type="button" id="btnR-tab" role="tab" aria-selected="false" aria-controls="RomKeyboard" tabindex="-1" class="tablinks" onclick="openTab(event, 'RomKeyboard')">Roman Keyboard</button>
     </div>
 
-    <div class="app-workspace">
-      <div class="main-canvas">
+    <!-- TAB 1: DEVANĀGARĪ KEYBOARD HELP -->
+    <section id="DevKeyboard" class="tabcontent" role="tabpanel" aria-labelledby="defaultOpen">
+      <div class="intro-card">
+        <h3>Setup</h3>
+        <p>
+          Install <a href="https://keyman.com/en/mac/">Keyman Desktop for macOS</a> or <a href="https://keyman.com/en/windows/">Windows</a>, then install the <a href="a/kmp/sanskrit_devanagari_hk.kmp">Keyman Sanskrit Devanāgarī Keyboard</a>.
+          For the full range of special characters and notes, see the <a href="a/kmp/sanskrit_devanagari_hk_help.htm">complete Devanāgarī keyboard reference</a>.
+        </p>
+      </div>
 
-        <div class="tabs-row tabs-row-centered">
-          <div class="tab">
-            <button class="tablinks" onclick="openTab(event, 'DevKeyboard')" id="defaultOpen">Devanāgarī Keyboard</button>
-          </div>
-          <div id="btnR" class="tab">
-            <button class="tablinks" onclick="openTab(event, 'RomKeyboard')">Roman Keyboard</button>
-          </div>
+      <h2 class="keyboard-section-title">Devanāgarī Keyboard Reference</h2>
+
+      <section class="help-section">
+        <h3>Vowels</h3>
+        <h4>Vowels <i>(Svaras)</i></h4>
+        <div class="table-container" role="region" aria-label="Devanāgarī vowel inputs" tabindex="0">
+          <table class="help-table help-table--pairs">
+            <thead>
+              <tr>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="dev">अ</td><td class="inp">a</td>
+                <td class="dev">आ</td><td class="inp">aa / A</td>
+                <td class="dev">इ</td><td class="inp">i</td>
+                <td class="dev">ई</td><td class="inp">ii / I</td>
+                <td class="dev">उ</td><td class="inp">u</td>
+              </tr>
+              <tr>
+                <td class="dev">ऊ</td><td class="inp">uu / U</td>
+                <td class="dev">ऋ</td><td class="inp">R</td>
+                <td class="dev">ॠ</td><td class="inp">RR</td>
+                <td class="dev">ऌ</td><td class="inp">L</td>
+                <td class="dev">ॡ</td><td class="inp">LL</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
 
+        <h4>Diphthongs</h4>
+        <div class="table-container" role="region" aria-label="Devanāgarī diphthong inputs" tabindex="0">
+          <table class="help-table help-table--pairs">
+            <thead>
+              <tr>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="dev">ए</td><td class="inp">e</td>
+                <td class="dev">ओ</td><td class="inp">o</td>
+                <td class="dev">ऐ</td><td class="inp">ai</td>
+                <td class="dev">औ</td><td class="inp">au</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-        <!-- ═══════════════════════════════════════════════════════ -->
-        <!-- TAB 1: DEVANĀGARĪ KEYBOARD HELP                        -->
-        <!-- ═══════════════════════════════════════════════════════ -->
-        <div id="DevKeyboard" class="tabcontent">
+      <section class="help-section">
+        <h3>Ayogavāha</h3>
+        <div class="table-container" role="region" aria-label="Devanāgarī ayogavāha inputs" tabindex="0">
+          <table class="help-table">
+            <thead>
+              <tr><th scope="col">Devanāgarī</th><th scope="col">Description</th><th scope="col">Input</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="dev">ं <span class="unicode-badge">U+0902</span></td>
+                <td class="desc"><i>Anusvāra</i></td>
+                <td class="inp">M</td>
+              </tr>
+              <tr>
+                <td class="dev">ः <span class="unicode-badge">U+0903</span></td>
+                <td class="desc"><i>Visarga</i></td>
+                <td class="inp">H</td>
+              </tr>
+              <tr>
+                <td class="dev">ँ <span class="unicode-badge">U+0901</span></td>
+                <td class="desc"><i>Candrabindu</i></td>
+                <td class="inp">MM</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-          <div class="about keyboard-intro">
-            <h3>Setup</h3>
-            <p class="about">
-              To get started, ensure you have installed <a href="https://keyman.com/en/mac/">Keyman Desktop for macOS</a> or <a href="https://keyman.com/en/windows/">Windows</a>.
-              Then install the <a href="a/kmp/sanskrit_devanagari_hk.kmp">Keyman Sanskrit Devanāgarī Keyboard</a>. Once the Keyman Sanskrit Devanāgarī Keyboard
-              is installed and selected, you may then use it to type.
-            </p>
-          </div>
+      <section class="help-section">
+        <h3>Consonants</h3>
+        <div class="table-container" role="region" aria-label="Devanāgarī consonant inputs" tabindex="0">
+          <table class="help-table help-table--pairs">
+            <thead>
+              <tr>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+                <th scope="col">Devanāgarī</th><th scope="col">Input</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-category"><td colspan="10">Gutturals (<em>Ka-Varga</em>)</td></tr>
+              <tr><td class="dev">क</td><td class="inp">k</td><td class="dev">ख</td><td class="inp">kh</td><td class="dev">ग</td><td class="inp">g</td><td class="dev">घ</td><td class="inp">gh</td><td class="dev">ङ</td><td class="inp">G</td></tr>
 
-          <h2 class="keyboard-section-title">Keyboard Reference Tables</h2>
-          
-          
-          <div class="about keyboard-intro">
-            <p class="about">
-              Refer to the below reference tables to know which key on your keyboard corresponds to which <i>Devanāgarī</i> letter. 
-              Refer to <a href="a/kmp/sanskrit_devanagari_hk_help.htm">this document</a> for the full range of keyboard inputs, 
-              including special characters and useful notes.
-            </p>
-          </div>
+              <tr class="row-category"><td colspan="10">Palatals (<em>Ca-Varga</em>)</td></tr>
+              <tr><td class="dev">च</td><td class="inp">c</td><td class="dev">छ</td><td class="inp">ch</td><td class="dev">ज</td><td class="inp">j</td><td class="dev">झ</td><td class="inp">jh</td><td class="dev">ञ</td><td class="inp">J</td></tr>
 
-          <!-- ── Vowels ── -->
-          <section class="help-section">
-            <h3>Vowels</h3>
+              <tr class="row-category"><td colspan="10">Cerebrals (<em>Ṭa-Varga</em>)</td></tr>
+              <tr><td class="dev">ट</td><td class="inp">T</td><td class="dev">ठ</td><td class="inp">Th</td><td class="dev">ड</td><td class="inp">D</td><td class="dev">ढ</td><td class="inp">Dh</td><td class="dev">ण</td><td class="inp">N</td></tr>
 
-            <h4>Vowels <i>(Svaras)</i></h4>
-            <div class="table-container">
-              <table class="help-table">
-                <thead>
-                  <tr>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td class="dev">अ</td><td class="inp">a</td>
-                    <td class="dev">आ</td><td class="inp">aa / A</td>
-                    <td class="dev">इ</td><td class="inp">i</td>
-                    <td class="dev">ई</td><td class="inp">ii / I</td>
-                    <td class="dev">उ</td><td class="inp">u</td>
-                  </tr>
-                  <tr>
-                    <td class="dev">ऊ</td><td class="inp">uu / U</td>
-                    <td class="dev">ऋ</td><td class="inp">R</td>
-                    <td class="dev">ॠ</td><td class="inp">RR</td>
-                    <td class="dev">ऌ</td><td class="inp">L</td>
-                    <td class="dev">ॡ</td><td class="inp">LL</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
+              <tr class="row-category"><td colspan="10">Dentals (<em>Ta-Varga</em>)</td></tr>
+              <tr><td class="dev">त</td><td class="inp">t</td><td class="dev">थ</td><td class="inp">th</td><td class="dev">द</td><td class="inp">d</td><td class="dev">ध</td><td class="inp">dh</td><td class="dev">न</td><td class="inp">n</td></tr>
 
-            <h4>Diphthongs</h4>
-            <div class="table-container">
-              <table class="help-table">
-                <thead>
-                  <tr>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td class="dev">ए</td><td class="inp">e</td>
-                    <td class="dev">ओ</td><td class="inp">o</td>
-                    <td class="dev">ऐ</td><td class="inp">ai</td>
-                    <td class="dev">औ</td><td class="inp">au</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </section>
+              <tr class="row-category"><td colspan="10">Labials (<em>Pa-Varga</em>)</td></tr>
+              <tr><td class="dev">प</td><td class="inp">p</td><td class="dev">फ</td><td class="inp">ph</td><td class="dev">ब</td><td class="inp">b</td><td class="dev">भ</td><td class="inp">bh</td><td class="dev">म</td><td class="inp">m</td></tr>
 
-          <!-- ── Ayogavāha ── -->
-			<section class="help-section">
-			  <h3>Ayogavāha</h3>
-			  <div class="table-container">
-			    <table class="help-table">
-			      <thead>
-			        <tr><th>Devanāgarī</th><th>Description</th><th>Input</th></tr>
-			      </thead>
-			      <tbody>
-			        <tr>
-			          <td class="dev">
-			            <span class="tooltip">ं<span class="tooltiptext">Unicode: U+0902</span></span>
-			          </td>
-			          <td class="desc"><i>Anusvāra</i></td>
-			          <td class="inp">M</td>
-			        </tr>
-			        <tr>
-			          <td class="dev">
-			            <span class="tooltip">ः<span class="tooltiptext">Unicode: U+0903</span></span>
-			          </td>
-			          <td class="desc"><i>Visarga</i></td>
-			          <td class="inp">H</td>
-			        </tr>
-			        <tr>
-			          <td class="dev">
-			            <span class="tooltip">ँ<span class="tooltiptext">Unicode: U+0901</span></span>
-			          </td>
-			          <td class="desc"><i>Candrabindu</i></td>
-			          <td class="inp">MM</td>
-			        </tr>
-			      </tbody>
-			    </table>
-			  </div>
-			</section>
+              <tr class="row-category"><td colspan="10">Semivowels &amp; Sibilants</td></tr>
+              <tr><td class="dev">य</td><td class="inp">y</td><td class="dev">र</td><td class="inp">r</td><td class="dev">ल</td><td class="inp">l</td><td class="dev">व</td><td class="inp">v</td><td class="dev">श</td><td class="inp">Z / sh</td></tr>
+              <tr><td class="dev">ष</td><td class="inp">S</td><td class="dev">स</td><td class="inp">s</td><td class="dev">ह</td><td class="inp">h</td><td></td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-          <!-- ── Consonants ── -->
-          <section class="help-section">
-            <h3>Consonants</h3>
+      <section class="help-section">
+        <h3>Numbers &amp; Punctuation</h3>
+        <h4>Devanāgarī Numerals</h4>
+        <div class="table-container" role="region" aria-label="Devanāgarī numeral inputs" tabindex="0">
+          <table class="help-table">
+            <thead>
+              <tr>
+                <th scope="col">Devanāgarī</th>
+                <th scope="col" class="dev">०</th><th scope="col" class="dev">१</th><th scope="col" class="dev">२</th><th scope="col" class="dev">३</th><th scope="col" class="dev">४</th>
+                <th scope="col" class="dev">५</th><th scope="col" class="dev">६</th><th scope="col" class="dev">७</th><th scope="col" class="dev">८</th><th scope="col" class="dev">९</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="desc label">Input</td>
+                <td class="inp">0</td><td class="inp">1</td><td class="inp">2</td><td class="inp">3</td><td class="inp">4</td>
+                <td class="inp">5</td><td class="inp">6</td><td class="inp">7</td><td class="inp">8</td><td class="inp">9</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-            <div class="table-container">
-              <table class="help-table">
-                <thead>
-                  <tr>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                    <th>Devanāgarī</th><th>Input</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr class="row-category"><td colspan="10">Gutterals (<em>Ka-Varga</em>)</td></tr>
-                  <tr>
-                    <td class="dev">क</td><td class="inp">k</td>
-                    <td class="dev">ख</td><td class="inp">kh</td>
-                    <td class="dev">ग</td><td class="inp">g</td>
-                    <td class="dev">घ</td><td class="inp">gh</td>
-                    <td class="dev">ङ</td><td class="inp">G</td>
-                  </tr>
+        <h4>Punctuation &amp; Special Characters</h4>
+        <div class="table-container" role="region" aria-label="Devanāgarī punctuation inputs" tabindex="0">
+          <table class="help-table">
+            <thead>
+              <tr><th scope="col">Devanāgarī</th><th scope="col">Description</th><th scope="col">Input</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="dev">।</td><td class="desc"><i>Daṇḍa</i> (single)</td><td class="inp">.</td></tr>
+              <tr><td class="dev">॥</td><td class="desc">Double <i>daṇḍa</i></td><td class="inp">..</td></tr>
+              <tr><td class="dev">्</td><td class="desc"><i>Virāma (halanta)</i></td><td class="inp">^ (circumflex)</td></tr>
+              <tr><td class="dev">ऽ</td><td class="desc"><i>Avagraha</i></td><td class="inp">‚ (single low quote)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-                  <tr class="row-category"><td colspan="10">Palatals (<em>Ca-Varga</em>)</td></tr>
-                  <tr>
-                    <td class="dev">च</td><td class="inp">c</td>
-                    <td class="dev">छ</td><td class="inp">ch</td>
-                    <td class="dev">ज</td><td class="inp">j</td>
-                    <td class="dev">झ</td><td class="inp">jh</td>
-                    <td class="dev">ञ</td><td class="inp">J</td>
-                  </tr>
+      <section class="help-section">
+        <h3>Vedic Svaras</h3>
+        <div class="table-container" role="region" aria-label="Devanāgarī Vedic svara inputs" tabindex="0">
+          <table class="help-table">
+            <thead>
+              <tr><th scope="col">Devanāgarī</th><th scope="col">Description</th><th scope="col">Input</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="dev">&#x0952; <span class="unicode-badge">U+0952</span></td>
+                <td class="desc"><i>Devanāgarī anudātta</i> sign</td>
+                <td class="inp">_</td>
+              </tr>
+              <tr>
+                <td class="dev">&#x0951; <span class="unicode-badge">U+0951</span></td>
+                <td class="desc"><i>Devanāgarī svarita</i> sign</td>
+                <td class="inp"># or &quot;</td>
+              </tr>
+              <tr>
+                <td class="dev vedic-svara">&#7386; <span class="unicode-badge">U+1CDA</span></td>
+                <td class="desc"><i>Devanāgarī dīrgha svarita</i> sign</td>
+                <td class="inp">## or &quot;&quot;</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
 
-                  <tr class="row-category"><td colspan="10">Cerebrals (<em>Ṭa-Varga</em>)</td></tr>
-                  <tr>
-                    <td class="dev">ट</td><td class="inp">T</td>
-                    <td class="dev">ठ</td><td class="inp">Th</td>
-                    <td class="dev">ड</td><td class="inp">D</td>
-                    <td class="dev">ढ</td><td class="inp">Dh</td>
-                    <td class="dev">ण</td><td class="inp">N</td>
-                  </tr>
+    <!-- TAB 2: ROMAN KEYBOARD HELP -->
+    <section id="RomKeyboard" class="tabcontent" role="tabpanel" aria-labelledby="btnR-tab">
+      <div class="intro-card">
+        <h3>Setup</h3>
+        <p>
+          Install <a href="https://keyman.com/en/mac/">Keyman Desktop for macOS</a> or <a href="https://keyman.com/en/windows/">Windows</a>, then install the <a href="a/kmp/sanskrit_iast_transliteration_hk.kmp">Keyman Roman IAST Keyboard</a>.
+          For the full range of special characters and notes, see the <a href="a/kmp/sanskrit_iast_transliteration_hk_help.htm">complete Roman IAST keyboard reference</a>.
+        </p>
+      </div>
 
-                  <tr class="row-category"><td colspan="10">Dentals (<em>Ta-Varga</em>)</td></tr>
-                  <tr>
-                    <td class="dev">त</td><td class="inp">t</td>
-                    <td class="dev">थ</td><td class="inp">th</td>
-                    <td class="dev">द</td><td class="inp">d</td>
-                    <td class="dev">ध</td><td class="inp">dh</td>
-                    <td class="dev">न</td><td class="inp">n</td>
-                  </tr>
+      <h2 class="keyboard-section-title">Roman IAST Keyboard Reference</h2>
 
-                  <tr class="row-category"><td colspan="10">Labials (<em>Pa-Varga</em>)</td></tr>
-                  <tr>
-                    <td class="dev">प</td><td class="inp">p</td>
-                    <td class="dev">फ</td><td class="inp">ph</td>
-                    <td class="dev">ब</td><td class="inp">b</td>
-                    <td class="dev">भ</td><td class="inp">bh</td>
-                    <td class="dev">म</td><td class="inp">m</td>
-                  </tr>
+      <section class="help-section">
+        <h3>Vowels</h3>
+        <h4>Vowels <i>(Svaras)</i></h4>
+        <div class="table-container" role="region" aria-label="Roman IAST vowel inputs" tabindex="0">
+          <table class="help-table help-table--pairs">
+            <thead>
+              <tr>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="rom">a</td><td class="inp">a</td><td class="rom">ā</td><td class="inp">aa / A</td><td class="rom">i</td><td class="inp">i</td><td class="rom">ī</td><td class="inp">ii / I</td><td class="rom">u</td><td class="inp">u</td></tr>
+              <tr><td class="rom">ū</td><td class="inp">uu / U</td><td class="rom">ṛ</td><td class="inp">R</td><td class="rom">ṝ</td><td class="inp">RR</td><td class="rom">ḷ</td><td class="inp">L</td><td class="rom">ḹ</td><td class="inp">LL</td></tr>
+            </tbody>
+          </table>
+        </div>
 
-                  <tr class="row-category"><td colspan="10">Semivowels &amp; Sibilants</td></tr>
-                  <tr>
-                    <td class="dev">य</td><td class="inp">y</td>
-                    <td class="dev">र</td><td class="inp">r</td>
-                    <td class="dev">ल</td><td class="inp">l</td>
-                    <td class="dev">व</td><td class="inp">v</td>
-                    <td class="dev">श</td><td class="inp">Z / sh</td>
-                  </tr>
-                  <tr>
-                    <td class="dev">ष</td><td class="inp">S</td>
-                    <td class="dev">स</td><td class="inp">s</td>
-                    <td class="dev">ह</td><td class="inp">h</td>
-                    <td></td><td></td>
-                    <td></td><td></td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </section>
+        <h4>Diphthongs</h4>
+        <div class="table-container" role="region" aria-label="Roman IAST diphthong inputs" tabindex="0">
+          <table class="help-table help-table--pairs">
+            <thead>
+              <tr>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="rom">e</td><td class="inp">e</td><td class="rom">o</td><td class="inp">o</td><td class="rom">ai</td><td class="inp">ai</td><td class="rom">au</td><td class="inp">au</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-          <!-- ── Numbers & Punctuation ── -->
-          <section class="help-section">
-            <h3>Numbers &amp; Punctuation</h3>
+      <section class="help-section">
+        <h3>Ayogavāha</h3>
+        <div class="table-container" role="region" aria-label="Roman IAST ayogavāha inputs" tabindex="0">
+          <table class="help-table">
+            <thead>
+              <tr><th scope="col">IAST</th><th scope="col">Description</th><th scope="col">Input</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="rom">ṃ</td><td class="desc"><i>Anusvāra</i></td><td class="inp">M</td></tr>
+              <tr><td class="rom">ḥ</td><td class="desc"><i>Visarga</i></td><td class="inp">H</td></tr>
+              <tr><td class="palad">&#xf141; <span class="unicode-badge">U+F141 (URW Palladio ITU)</span></td><td class="desc"><i>Candrabindu</i></td><td class="inp">MM</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-            <h4>Devanāgarī Numerals</h4>
-            <div class="table-container">
-              <table class="help-table">
-				 <thead>
-				  <tr>
-				    <th>Devanāgarī</th>
-				    <th class="dev">०</th><th class="dev">१</th><th class="dev">२</th><th class="dev">३</th><th class="dev">४</th>
-				    <th class="dev">५</th><th class="dev">६</th><th class="dev">७</th><th class="dev">८</th><th class="dev">९</th>
-				  </tr>
-				</thead>
-                <tbody>
-                  <tr>
-                    <td class="desc label">Input</td>
-                    <td class="inp">0</td><td class="inp">1</td><td class="inp">2</td>
-                    <td class="inp">3</td><td class="inp">4</td><td class="inp">5</td>
-                    <td class="inp">6</td><td class="inp">7</td><td class="inp">8</td>
-                    <td class="inp">9</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
+      <section class="help-section">
+        <h3>Consonants</h3>
+        <div class="table-container" role="region" aria-label="Roman IAST consonant inputs" tabindex="0">
+          <table class="help-table help-table--pairs">
+            <thead>
+              <tr>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+                <th scope="col">IAST</th><th scope="col">Input</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-category"><td colspan="10">Gutturals (<em>Ka-Varga</em>)</td></tr>
+              <tr><td class="rom">k</td><td class="inp">k</td><td class="rom">kh</td><td class="inp">kh</td><td class="rom">g</td><td class="inp">g</td><td class="rom">gh</td><td class="inp">gh</td><td class="rom">ṅ</td><td class="inp">G</td></tr>
 
-            <h4>Punctuation &amp; Special Characters</h4>
-            <div class="table-container">
-              <table class="help-table">
-                <thead>
-                  <tr><th>Devanāgarī</th><th>Description</th><th>Input</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td class="dev">।</td><td class="desc"><i>Daṇḍa</i> (single)</td><td class="inp">.</td></tr>
-                  <tr><td class="dev">॥</td><td class="desc">Double <i>daṇḍa</i></td><td class="inp">..</td></tr>
-                  <tr><td class="dev">्</td><td class="desc"><i>Virāma (halanta)</i></td><td class="inp"><span class="tooltip">^<span class="tooltiptext">Circumflex</span></span></td></tr>
-                  <tr><td class="dev">ऽ</td><td class="desc"><i>Avagraha</i></td><td class="inp"><span class="tooltip">‚<span class="tooltiptext">Single low quotation mark</span></span></td></tr>  
-              </tbody></table>
-            </div>
-          </section>
+              <tr class="row-category"><td colspan="10">Palatals (<em>Ca-Varga</em>)</td></tr>
+              <tr><td class="rom">c</td><td class="inp">c</td><td class="rom">ch</td><td class="inp">ch</td><td class="rom">j</td><td class="inp">j</td><td class="rom">jh</td><td class="inp">jh</td><td class="rom">ñ</td><td class="inp">J</td></tr>
 
-          <!-- ── Vedic Marks ── -->
-			  <section class="help-section">
-			  <h3>Vedic Svaras</h3>
-			
-			  <h4>Common Vedic Svaras</h4>
-			  <div class="table-container">
-			    <table class="help-table">
-			      <thead>
-			        <tr><th>Devanāgarī</th><th>Description</th><th>Input</th></tr>
-			      </thead>
-			      <tbody>
-			        <tr>
-			          <td class="dev"><span class="tooltip">&#x0952;<span class="tooltiptext">Unicode: U+0952</span></span></td>
-			          <td class="desc"><i>Devanāgarī anudātta</i> sign</td>
-			          <td class="inp">_</td>
-			        </tr>
-			        <tr>
-			          <td class="dev"><span class="tooltip">&#x0951;<span class="tooltiptext">Unicode: U+0951</span></span></td>
-			          <td class="desc"><i>Devanāgarī svarita</i> sign </td>
-			          <td class="inp"># <span style="color:var(--color-text-deep);font-size:14px;">or</span> "</td>
-			        </tr>
-			        <tr>
-			          <td class="dev"><span class="tooltip">&#7386;<span class="tooltiptext">Unicode: U+1CDA</span></span></td>
-			          <td class="desc"><i>Devanāgarī dīrgha svarita</i> sign</td>
-			          <td class="inp">## <span style="color:var(--color-text-deep);font-size:14px;">or</span> ""</td>
-			        </tr>
-			      </tbody>
-			    </table>
-			  </div>
-			</section>
+              <tr class="row-category"><td colspan="10">Cerebrals (<em>Ṭa-Varga</em>)</td></tr>
+              <tr><td class="rom">ṭ</td><td class="inp">T</td><td class="rom">ṭh</td><td class="inp">Th</td><td class="rom">ḍ</td><td class="inp">D</td><td class="rom">ḍh</td><td class="inp">Dh</td><td class="rom">ṇ</td><td class="inp">N</td></tr>
 
-        </div><!-- end #DevKeyboard -->
+              <tr class="row-category"><td colspan="10">Dentals (<em>Ta-Varga</em>)</td></tr>
+              <tr><td class="rom">t</td><td class="inp">t</td><td class="rom">th</td><td class="inp">th</td><td class="rom">d</td><td class="inp">d</td><td class="rom">dh</td><td class="inp">dh</td><td class="rom">n</td><td class="inp">n</td></tr>
 
+              <tr class="row-category"><td colspan="10">Labials (<em>Pa-Varga</em>)</td></tr>
+              <tr><td class="rom">p</td><td class="inp">p</td><td class="rom">ph</td><td class="inp">ph</td><td class="rom">b</td><td class="inp">b</td><td class="rom">bh</td><td class="inp">bh</td><td class="rom">m</td><td class="inp">m</td></tr>
 
-        <!-- ═══════════════════════════════════════════════════════ -->
-        <!-- TAB 2: ROMAN KEYBOARD                    -->
-        <!-- ═══════════════════════════════════════════════════════ -->
-       
-          <div id="RomKeyboard" class="tabcontent">
+              <tr class="row-category"><td colspan="10">Semivowels &amp; Sibilants</td></tr>
+              <tr><td class="rom">y</td><td class="inp">y</td><td class="rom">r</td><td class="inp">r</td><td class="rom">l</td><td class="inp">l</td><td class="rom">v</td><td class="inp">v</td><td class="rom">ś</td><td class="inp">Z / sh</td></tr>
+              <tr><td class="rom">ṣ</td><td class="inp">S</td><td class="rom">s</td><td class="inp">s</td><td class="rom">h</td><td class="inp">h</td><td></td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-  <div class="about keyboard-intro">
-    <h3>Setup</h3>
-    <p class="about">
-      To get started, ensure you have installed <a href="https://keyman.com/en/mac/">Keyman Desktop for macOS</a> or <a href="https://keyman.com/en/windows/">Windows</a>.
-      Then install the <a href="a/kmp/sanskrit_iast_transliteration_hk.kmp">Keyman Roman IAST Keyboard</a>. Once the roman transliteration keyboard
-      is installed and selected, you may then use it to type.
-    </p>
-  </div>
+      <section class="help-section">
+        <h3>Vedic Svaras</h3>
+        <div class="table-container" role="region" aria-label="Roman IAST Vedic svara inputs" tabindex="0">
+          <table class="help-table">
+            <thead>
+              <tr><th scope="col">IAST</th><th scope="col">Description</th><th scope="col">Input</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="rom">&nbsp;&#x0331; <span class="unicode-badge">U+0331</span></td><td class="desc">Combining macron below — <i>anudātta</i></td><td class="inp">_</td></tr>
+              <tr><td class="rom">&nbsp;&#x030d; <span class="unicode-badge">U+030D</span></td><td class="desc">Combining vertical line above — <i>svarita</i></td><td class="inp"># or &quot;</td></tr>
+              <tr><td class="rom">&nbsp;&#x030e; <span class="unicode-badge">U+030E</span></td><td class="desc">Combining double vertical line above — <i>dīrgha svarita</i></td><td class="inp">## or &quot;&quot;</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
 
-  <h2 class="keyboard-section-title">Keyboard Reference Tables</h2>
-
-  <div class="about keyboard-intro">
-    <p class="about">
-      Refer to the below reference tables to know which key on your keyboard corresponds to which IAST character.
-      Refer to <a href="a/kmp/sanskrit_iast_transliteration_hk_help.htm">this document</a> for the full range of keyboard inputs,
-      including special characters and useful notes.
-    </p>
-  </div>
-
-  <!-- ── Vowels ── -->
-  <section class="help-section">
-    <h3>Vowels</h3>
-
-    <h4>Vowels <i>(Svaras)</i></h4>
-    <div class="table-container">
-      <table class="help-table">
-        <thead>
-          <tr>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="rom">a</td><td class="inp">a</td>
-            <td class="rom">ā</td><td class="inp">aa / A</td>
-            <td class="rom">i</td><td class="inp">i</td>
-            <td class="rom">ī</td><td class="inp">ii / I</td>
-            <td class="rom">u</td><td class="inp">u</td>
-          </tr>
-          <tr>
-            <td class="rom">ū</td><td class="inp">uu / U</td>
-            <td class="rom">ṛ</td><td class="inp">R</td>
-            <td class="rom">ṝ</td><td class="inp">RR</td>
-            <td class="rom">ḷ</td><td class="inp">L</td>
-            <td class="rom">ḹ</td><td class="inp">LL</td>
-          </tr>
-        </tbody>
-      </table>
+  <footer class="FOOTER">
+    <div class="FOOTER-inner">
+      <p>
+        <strong>Keyboards:</strong> <a href="a/kmp/sanskrit_devanagari_hk.kmp">Devanāgarī Keyman (.kmp)</a> &middot;
+        <a href="a/kmp/sanskrit_iast_transliteration_hk.kmp">Roman IAST Keyman (.kmp)</a>
+      </p>
+      <p>
+        Source &amp; feedback: <a href="https://github.com/druvx13/vyasa">github.com/druvx13/vyasa</a>
+      </p>
     </div>
-
-    <h4>Diphthongs</h4>
-    <div class="table-container">
-      <table class="help-table">
-        <thead>
-          <tr>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="rom">e</td><td class="inp">e</td>
-            <td class="rom">o</td><td class="inp">o</td>
-            <td class="rom">ai</td><td class="inp">ai</td>
-            <td class="rom">au</td><td class="inp">au</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- ── Ayogavāha ── -->
-  <section class="help-section">
-    <h3>Ayogavāha</h3>
-    <div class="table-container">
-      <table class="help-table">
-        <thead>
-          <tr><th>IAST</th><th>Description</th><th>Input</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="rom">ṃ</td>
-            <td class="desc"><i>Anusvāra</i></td>
-            <td class="inp">M</td>
-          </tr>
-          <tr>
-            <td class="rom">ḥ</td>
-            <td class="desc"><i>Visarga</i></td>
-            <td class="inp">H</td>
-          </tr>
-          <tr>
-            <td class="palad" data-char="&#xf141;">
-            			<span class="tooltip">
-                    				&#xf141;
-                                <span class="tooltiptext">
-                                    Supported only by URW Palladio ITU font. Refer to <a style="color: white;" href="a/kmp/sanskrit_iast_transliteration_hk_help.htm">this document</a> for alternatives.
-                                </span>
-                         </span>
-            
-            </td>
-            <td class="desc"><i>Candrabindu</i></td>
-            <td class="inp">MM</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- ── Consonants ── -->
-  <section class="help-section">
-    <h3>Consonants</h3>
-
-    <div class="table-container">
-      <table class="help-table">
-        <thead>
-          <tr>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-            <th>IAST</th><th>Input</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="row-category"><td colspan="10">Gutturals (<em>Ka-Varga</em>)</td></tr>
-          <tr>
-            <td class="rom">k</td><td class="inp">k</td>
-            <td class="rom">kh</td><td class="inp">kh</td>
-            <td class="rom">g</td><td class="inp">g</td>
-            <td class="rom">gh</td><td class="inp">gh</td>
-            <td class="rom">ṅ</td><td class="inp">G</td>
-          </tr>
-
-          <tr class="row-category"><td colspan="10">Palatals (<em>Ca-Varga</em>)</td></tr>
-          <tr>
-            <td class="rom">c</td><td class="inp">c</td>
-            <td class="rom">ch</td><td class="inp">ch</td>
-            <td class="rom">j</td><td class="inp">j</td>
-            <td class="rom">jh</td><td class="inp">jh</td>
-            <td class="rom">ñ</td><td class="inp">J</td>
-          </tr>
-
-          <tr class="row-category"><td colspan="10">Cerebrals (<em>Ṭa-Varga</em>)</td></tr>
-          <tr>
-            <td class="rom">ṭ</td><td class="inp">T</td>
-            <td class="rom">ṭh</td><td class="inp">Th</td>
-            <td class="rom">ḍ</td><td class="inp">D</td>
-            <td class="rom">ḍh</td><td class="inp">Dh</td>
-            <td class="rom">ṇ</td><td class="inp">N</td>
-          </tr>
-
-          <tr class="row-category"><td colspan="10">Dentals (<em>Ta-Varga</em>)</td></tr>
-          <tr>
-            <td class="rom">t</td><td class="inp">t</td>
-            <td class="rom">th</td><td class="inp">th</td>
-            <td class="rom">d</td><td class="inp">d</td>
-            <td class="rom">dh</td><td class="inp">dh</td>
-            <td class="rom">n</td><td class="inp">n</td>
-          </tr>
-
-          <tr class="row-category"><td colspan="10">Labials (<em>Pa-Varga</em>)</td></tr>
-          <tr>
-            <td class="rom">p</td><td class="inp">p</td>
-            <td class="rom">ph</td><td class="inp">ph</td>
-            <td class="rom">b</td><td class="inp">b</td>
-            <td class="rom">bh</td><td class="inp">bh</td>
-            <td class="rom">m</td><td class="inp">m</td>
-          </tr>
-
-          <tr class="row-category"><td colspan="10">Semivowels &amp; Sibilants</td></tr>
-          <tr>
-            <td class="rom">y</td><td class="inp">y</td>
-            <td class="rom">r</td><td class="inp">r</td>
-            <td class="rom">l</td><td class="inp">l</td>
-            <td class="rom">v</td><td class="inp">v</td>
-            <td class="rom">ś</td><td class="inp">Z / sh</td>
-          </tr>
-          <tr>
-            <td class="rom">ṣ</td><td class="inp">S</td>
-            <td class="rom">s</td><td class="inp">s</td>
-            <td class="rom">h</td><td class="inp">h</td>
-            <td></td><td></td>
-            <td></td><td></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- ── Vedic Svaras ── -->
-  <section class="help-section">
-    <h3>Vedic Svaras</h3>
-
-    <h4>Common Vedic Svaras</h4>
-    <div class="table-container">
-      <table class="help-table">
-        <thead>
-          <tr><th>IAST</th><th>Description</th><th>Input</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="rom"><span class="tooltip">&nbsp;&#x0331;<span class="tooltiptext">Unicode: U+0331</span></span></td>
-            <td class="desc">Combining macron below — <i>anudātta</i></td>
-            <td class="inp">_</td>
-          </tr>
-          <tr>
-            <td class="rom"><span class="tooltip">&nbsp;&#x030d;<span class="tooltiptext">Unicode: U+030D</span></span></td>
-            <td class="desc">Combining vertical line above — <i>svarita</i></td>
-            <td class="inp"># <span style="color:var(--color-text-deep);font-size:14px;">or</span> "</td>
-          </tr>
-          <tr>
-            <td class="rom"><span class="tooltip">&nbsp;&#x030e;<span class="tooltiptext">Unicode: U+030E</span></span></td>
-            <td class="desc">Combining double vertical line above — <i>dīrgha svarita</i></td>
-            <td class="inp">## <span style="color:var(--color-text-deep);font-size:14px;">or</span> ""</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-      
-      
-        </div><!-- end #RomKeyboard -->
-
-
-      </div><!-- end .main-canvas -->
-    </div><!-- end .app-workspace -->
-  </div><!-- end .BOX -->
-
-
-  <div class="FOOTER">
-
-  </div><!-- end .FOOTER -->
-
-</main><!-- end #container -->
-
-
-<!-- Javascripts -->
-<script src="a/java/vyasaFunctions.js"></script>
-<script>document.getElementById("defaultOpen").click();</script>
-
-
-<!-- StatCounter  -->
-<script>
-var sc_project=3485543; 
-var sc_invisible=1; 
-var sc_security="dfba2080"; 
-var sc_https=1; 
-var sc_remove_link=1; 
-var scJsHost = (("https:" == document.location.protocol) ?
-"https://secure." : "https://www.");
-document.write("<sc"+"ript type='text/javascript' src='" +
-scJsHost+
-"statcounter.com/counter/counter.js'></"+"script>");
-</script>
-<noscript>
-<div class="statcounter"><img class="statcounter" src="3485543/0/dfba2080/1/index.htm" alt="shopify analytics"></div>
-</noscript>
-
+  </footer>
 </body>
 </html>

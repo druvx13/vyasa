@@ -1,64 +1,81 @@
 /*jslint plusplus: true */
 
-
-
-//---------------From Uni to Chars---------------------//
-
-//https://stackoverflow.com/questions/17267329/converting-unicode-character-to-string-format
-//convert unicode representation to characters
 function fromUni(text) {
     "use strict";
-    
-    return text.replace(/\\u[\dA-F]{4}/gi,
-                        function (match) {
-            return String.fromCharCode(parseInt(match.replace(/\\u/g, ''), 16));
-        }
-                       );
+    return text.replace(/\\u[\dA-F]{4}/gi, function (match) {
+        return String.fromCharCode(parseInt(match.replace(/\\u/g, ''), 16));
+    });
 }
 
-//---------------To Uni from Chars---------------------//
-
-//https://stackoverflow.com/questions/5786483/char-to-hex-in-javascript
 function toUni(input) {
     "use strict";
-    var i, l;
-    
-    function pad_four(input) {
-        var l = input.length;
-        if (l === 0) {return '0000'; }
-        if (l === 1) {return '000' + input; }
-        if (l === 2) {return '00' + input; }
-        if (l === 3) {return '0' + input; }
-        return input;
+    var i, l, output = '';
+    function pad_four(str) {
+        while (str.length < 4) { str = '0' + str; }
+        return str;
     }
-    var output = '';
-    for (i = 0, l = input.length; i < l; i++) {output += '\\u' + pad_four(input.charCodeAt(i).toString(16)); }
+    for (i = 0, l = input.length; i < l; i++) {
+        output += '\\u' + pad_four(input.charCodeAt(i).toString(16));
+    }
     return output;
 }
 
-
-//--------------Function for tabs---------------------//
-
-// https://www.w3schools.com/howto/howto_js_tabs.asp
 function openTab(evt, direction) {
     "use strict";
-    
-    // Declare all variables
-    var i, tabcontent, tablinks;
+    var i, tabcontent, tablinks, targetPanel, activeBtn;
 
-    // Get all elements with class="tabcontent" and hide them
     tabcontent = document.getElementsByClassName("tabcontent");
     for (i = 0; i < tabcontent.length; i++) {
-        tabcontent[i].style.display = "none";
+        tabcontent[i].hidden = true;
     }
 
-    // Get all elements with class="tablinks" and remove the class "active"
     tablinks = document.getElementsByClassName("tablinks");
     for (i = 0; i < tablinks.length; i++) {
-        tablinks[i].className = tablinks[i].className.replace(" active", "");
+        tablinks[i].classList.remove("active");
+        tablinks[i].setAttribute("aria-selected", "false");
+        tablinks[i].setAttribute("tabindex", "-1");
     }
 
-    // Show the current tab, and add an "active" class to the button that opened the tab
-    document.getElementById(direction).style.display = "block";
-    evt.currentTarget.className += " active";
+    targetPanel = document.getElementById(direction);
+    if (targetPanel) {
+        targetPanel.hidden = false;
+    }
+
+    activeBtn = (evt && evt.currentTarget) ? evt.currentTarget : document.querySelector('[aria-controls="' + direction + '"]');
+    if (activeBtn) {
+        activeBtn.classList.add("active");
+        activeBtn.setAttribute("aria-selected", "true");
+        activeBtn.setAttribute("tabindex", "0");
+    }
 }
+
+document.addEventListener("DOMContentLoaded", function () {
+    "use strict";
+    var defaultBtn = document.getElementById("defaultOpen");
+    if (defaultBtn) {
+        defaultBtn.click();
+    }
+
+    document.querySelectorAll('[role="tablist"]').forEach(function (tablist) {
+        var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+        tablist.addEventListener("keydown", function (e) {
+            var idx = tabs.indexOf(document.activeElement);
+            if (idx === -1) return;
+            var nextIdx = -1;
+            if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+                nextIdx = (idx + 1) % tabs.length;
+            } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+                nextIdx = (idx - 1 + tabs.length) % tabs.length;
+            } else if (e.key === "Home") {
+                nextIdx = 0;
+            } else if (e.key === "End") {
+                nextIdx = tabs.length - 1;
+            }
+            if (nextIdx !== -1) {
+                e.preventDefault();
+                tabs[nextIdx].focus();
+                tabs[nextIdx].click();
+            }
+        });
+    });
+});
